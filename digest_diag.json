@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 67,
+ "unique": 47,
  "transcripts_probe": "200",
- "fallback_events": 67,
+ "fallback_events": 47,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    16
+    14
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LVS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7372495', 'primaryIds': ['006C9Y-E', 'LVS-US'], 'allIds': ['006C9Y-E', 'LVS-US'], 'reportId': '3050770', 'eventId': '1203214781', 'eventDate': '2024-05-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Las Vegas Sands Corp.(LVS-US), Bernstein Strategic Decisions Conference, 29-May-2024 11:00 AM ET', 'storyDateTime': '2024-05-30T09:46:11Z', 'uploadDateTime': '2024-06-21T21:59:24Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA'"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'INVX-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7372495', 'primaryIds': ['006C9Y-E', 'LVS-US'], 'allIds': ['006C9Y-E', 'LVS-US'], 'reportId': '3050770', 'eventId': '1203214781', 'eventDate': '2024-05-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Las Vegas Sands Corp.(LVS-US), Bernstein Strategic Decisions Conference, 29-May-2024 11:00 AM ET', 'storyDateTime': '2024-05-30T09:46:11Z', 'uploadDateTime': '2024-06-21T21:59:24Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:ENTMT', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?",
-  "empty_doc_rows": 43
+  "empty_doc_rows": 55,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7286599', 'primaryIds': ['000T5Q-E', 'PTEN-US'], 'allIds': ['000T5Q-E', 'PTEN-US'], 'reportId': '3017928', 'eventId': '1203133508', 'eventDate': '2024-05-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Patterson-UTI Energy, Inc.(PTEN-US), Q1 2024 Earnings Call, 2-May-2024 10:00 AM ET', 'storyDateTime': '2024-05-02T14:28:11Z', 'uploadDateTime': '2024-05-03T15:50:11Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:OIL', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.factset"
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 67,
+ "to_process": 47,
  "no_transcript": 0,
- "scored": 67
+ "scored": 47
 }
