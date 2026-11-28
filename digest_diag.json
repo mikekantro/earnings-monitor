@@ -1,14 +1,14 @@
 {
  "stage": "calendar",
  "window": [
-  "2024-04-01T00:00:00Z",
-  "2024-06-30T23:59:59Z"
+  "2024-01-01T00:00:00Z",
+  "2024-03-31T23:59:59Z"
  ],
- "universe": 97,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 84,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 84,
  "targeted": {
   "chunks": [
    [
@@ -17,7 +17,11 @@
    ],
    [
     50,
-    47
+    50
+   ],
+   [
+    100,
+    16
    ]
   ],
   "sample": {
@@ -26,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'BRK.B-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7408890', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2990097', 'eventId': '1203061457', 'eventDate': '2024-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 4-May-2024 5:00 PM ET', 'storyDateTime': '2024-05-04T17:00:00Z', 'uploadDateTime': '2024-07-18T00:16:17Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'S"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EHAB-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7191588', 'primaryIds': ['0HSLHR-E', 'EHAB-US'], 'allIds': ['0HSLHR-E', 'EHAB-US'], 'reportId': '2984576', 'eventId': '1203049877', 'eventDate': '2024-03-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Enhabit, Inc.(EHAB-US), Q4 2023 Earnings Call, 7-March-2024 10:00 AM ET', 'storyDateTime': '2024-03-07T18:34:11Z', 'uploadDateTime': '2024-03-09T04:16:19Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7408890', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2990097', 'eventId': '1203061457', 'eventDate': '2024-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 4-May-2024 5:00 PM ET', 'storyDateTime': '2024-05-04T17:00:00Z', 'uploadDateTime': '2024-07-18T00:16:17Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:INS', 'CN:US'], 'transcriptsUrl': 'http",
-  "empty_doc_rows": 71
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7191588', 'primaryIds': ['0HSLHR-E', 'EHAB-US'], 'allIds': ['0HSLHR-E', 'EHAB-US'], 'reportId': '2984576', 'eventId': '1203049877', 'eventDate': '2024-03-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Enhabit, Inc.(EHAB-US), Q4 2023 Earnings Call, 7-March-2024 10:00 AM ET', 'storyDateTime': '2024-03-07T18:34:11Z', 'uploadDateTime': '2024-03-09T04:16:19Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/tr",
+  "empty_doc_rows": 26
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 84,
  "no_transcript": 0,
- "scored": 0
+ "scored": 84
 }
