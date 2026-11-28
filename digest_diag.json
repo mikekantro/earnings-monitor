@@ -4,11 +4,11 @@
   "2024-04-01T00:00:00Z",
   "2024-06-30T23:59:59Z"
  ],
- "universe": 103,
+ "universe": 97,
  "raw_events": 0,
- "unique": 6,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 6,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
@@ -17,28 +17,25 @@
    ],
    [
     50,
-    50
-   ],
-   [
-    100,
-    3
+    47
    ]
   ],
   "sample": {
    "keys": [
-    "error",
-    "requestId"
+    "documents",
+    "requestId",
+    "transcriptResponseType"
    ],
-   "raw": "{'requestId': 'WOLF.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'BRK.B-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7408890', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2990097', 'eventId': '1203061457', 'eventDate': '2024-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 4-May-2024 5:00 PM ET', 'storyDateTime': '2024-05-04T17:00:00Z', 'uploadDateTime': '2024-07-18T00:16:17Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'S"
   },
-  "sample_doc": "{'requestId': 'WOLF.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7408890', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2990097', 'eventId': '1203061457', 'eventDate': '2024-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 4-May-2024 5:00 PM ET', 'storyDateTime': '2024-05-04T17:00:00Z', 'uploadDateTime': '2024-07-18T00:16:17Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:INS', 'CN:US'], 'transcriptsUrl': 'http",
   "empty_doc_rows": 71
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 6,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 6
+ "scored": 0
 }
