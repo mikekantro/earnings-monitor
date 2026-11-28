@@ -1,23 +1,27 @@
 {
  "stage": "calendar",
  "window": [
-  "2024-07-01T00:00:00Z",
-  "2024-09-30T23:59:59Z"
+  "2024-04-01T00:00:00Z",
+  "2024-06-30T23:59:59Z"
  ],
- "universe": 94,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 87,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 87,
  "targeted": {
   "chunks": [
    [
     0,
-    50
+    52
    ],
    [
     50,
-    44
+    50
+   ],
+   [
+    100,
+    17
    ]
   ],
   "sample": {
@@ -26,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'INVA-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7541234', 'primaryIds': ['05XCS7-E', 'INVA-US'], 'allIds': ['05XCS7-E', 'INVA-US'], 'reportId': '3095091', 'eventId': '1203341366', 'eventDate': '2024-09-18', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), Cantor Global Healthcare Conference, 18-September-2024 3:40 PM ET', 'storyDateTime': '2024-09-18T15:40:00Z', 'uploadDateTime': '2024-10-05T03:38:04Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_M"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CHX-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7541234', 'primaryIds': ['05XCS7-E', 'INVA-US'], 'allIds': ['05XCS7-E', 'INVA-US'], 'reportId': '3095091', 'eventId': '1203341366', 'eventDate': '2024-09-18', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), Cantor Global Healthcare Conference, 18-September-2024 3:40 PM ET', 'storyDateTime': '2024-09-18T15:40:00Z', 'uploadDateTime': '2024-10-05T03:38:04Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/trans",
-  "empty_doc_rows": 79
+  "empty_doc_rows": 24,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7295964', 'primaryIds': ['0FDV7W-E', 'BLD-US'], 'allIds': ['0FDV7W-E', 'BLD-US'], 'reportId': '3020436', 'eventId': '1203138238', 'eventDate': '2024-05-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: TopBuild Corp.(BLD-US), Q1 2024 Earnings Call, 7-May-2024 9:00 AM ET', 'storyDateTime': '2024-05-07T14:36:10Z', 'uploadDateTime': '2024-05-08T05:51:11Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:CONST', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transc"
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 87,
  "no_transcript": 0,
- "scored": 0
+ "scored": 84
 }
