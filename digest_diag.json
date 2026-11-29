@@ -4,42 +4,20 @@
   "2023-10-01T00:00:00Z",
   "2023-12-31T23:59:59Z"
  ],
- "universe": 105,
+ "universe": 91,
  "raw_events": 0,
- "unique": 14,
- "transcripts_probe": "200",
- "fallback_events": 14,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    5
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'AVID-US', 'documents': []}"
-  },
-  "empty_doc_rows": 68,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7019215', 'primaryIds': ['001DD1-E', 'CALM-US'], 'allIds': ['001DD1-E', 'CALM-US'], 'reportId': '2939435', 'eventId': '1202937215', 'eventDate': '2023-11-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Stephens Investment Conference, 15-November-2023 11:00 AM ET', 'storyDateTime': '2023-11-15T12:40:07Z', 'uploadDateTime': '2023-11-25T03:56:22Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&ke"
- },
+ "unique": 0,
+ "transcripts_probe": "403",
+ "fallback_events": 0,
+ "targeted": {},
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
- "to_process": 14,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 14
+ "scored": 0
 }
