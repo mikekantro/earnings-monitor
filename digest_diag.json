@@ -4,11 +4,11 @@
   "2024-01-01T00:00:00Z",
   "2024-03-31T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 101,
  "raw_events": 0,
- "unique": 32,
+ "unique": 10,
  "transcripts_probe": "200",
- "fallback_events": 32,
+ "fallback_events": 10,
  "targeted": {
   "chunks": [
    [
@@ -18,10 +18,6 @@
    [
     50,
     50
-   ],
-   [
-    100,
-    19
    ]
   ],
   "sample": {
@@ -30,16 +26,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CVGW-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MCRI-US', 'documents': []}"
   },
-  "empty_doc_rows": 65,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7146790', 'primaryIds': ['0DKCKK-E', 'SWAV-US'], 'allIds': ['0DKCKK-E', 'SWAV-US'], 'reportId': '2967521', 'eventId': '1203009420', 'eventDate': '2024-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Shockwave Medical, Inc.(SWAV-US), Q4 2023 Earnings Call, 15-February-2024 4:30 PM ET', 'storyDateTime': '2024-02-15T21:10:13Z', 'uploadDateTime': '2024-02-19T09:17:24Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.fact"
+  "empty_doc_rows": 66,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7156588', 'primaryIds': ['0S5372-E', 'CHRD-US'], 'allIds': ['0S5372-E', 'CHRD-US'], 'reportId': '2990900', 'eventId': '1203063562', 'eventDate': '2024-02-21', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Chord Energy Corp.(CHRD-US), Enerplus Corp. and Chord Energy Corp. Merger Call, 21-February-2024 6:00 PM ET', 'storyDateTime': '2024-02-23T04:28:10Z', 'uploadDateTime': '2024-02-23T04:27:13Z', 'eventType': 'SpecialSituation', 'categories': ['SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA', 'RN:AM', 'RN:NA', 'IN:OIL', 'CN:US', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:"
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 32,
+ "to_process": 10,
  "no_transcript": 0,
- "scored": 32
+ "scored": 10
 }
