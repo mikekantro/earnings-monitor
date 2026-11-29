@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 84,
+ "unique": 58,
  "transcripts_probe": "200",
- "fallback_events": 84,
+ "fallback_events": 58,
  "targeted": {
   "chunks": [
    [
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CLDT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6995004', 'primaryIds': ['00C8W1-E', 'CLDT-US'], 'allIds': ['00C8W1-E', 'CLDT-US'], 'reportId': '2920645', 'eventId': '1202890005', 'eventDate': '2023-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Chatham Lodging Trust(CLDT-US), Q3 2023 Earnings Call, 2-November-2023 10:00 AM ET', 'storyDateTime': '2023-11-06T19:40:08Z', 'uploadDateTime': '2023-11-11T04:14:30Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FBNC-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6995004', 'primaryIds': ['00C8W1-E', 'CLDT-US'], 'allIds': ['00C8W1-E', 'CLDT-US'], 'reportId': '2920645', 'eventId': '1202890005', 'eventDate': '2023-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Chatham Lodging Trust(CLDT-US), Q3 2023 Earnings Call, 2-November-2023 10:00 AM ET', 'storyDateTime': '2023-11-06T19:40:08Z', 'uploadDateTime': '2023-11-11T04:14:30Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.facts",
-  "empty_doc_rows": 26
+  "empty_doc_rows": 50,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6974993', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2721140', 'eventId': '1202391560', 'eventDate': '2023-10-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q3 2023 Earnings Call, 31-October-2023 8:30 AM ET', 'storyDateTime': '2023-10-31T11:30:07Z', 'uploadDateTime': '2023-11-04T03:37:55Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset."
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 84,
+ "to_process": 58,
  "no_transcript": 0,
- "scored": 84
+ "scored": 58
 }
