@@ -1,14 +1,14 @@
 {
  "stage": "calendar",
  "window": [
-  "2024-01-01T00:00:00Z",
-  "2024-03-31T23:59:59Z"
+  "2023-10-01T00:00:00Z",
+  "2023-12-31T23:59:59Z"
  ],
- "universe": 91,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 84,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 84,
  "targeted": {
   "chunks": [
    [
@@ -17,7 +17,11 @@
    ],
    [
     50,
-    41
+    50
+   ],
+   [
+    100,
+    18
    ]
   ],
   "sample": {
@@ -26,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CHD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7160300', 'primaryIds': ['000DQG-E', 'CHD-US'], 'allIds': ['000DQG-E', 'CHD-US'], 'reportId': '2979178', 'eventId': '1203037974', 'eventDate': '2024-02-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-February-2024 3:00 PM ET', 'storyDateTime': '2024-02-22T20:24:07Z', 'uploadDateTime': '2024-02-24T04:06:38Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CLDT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6995004', 'primaryIds': ['00C8W1-E', 'CLDT-US'], 'allIds': ['00C8W1-E', 'CLDT-US'], 'reportId': '2920645', 'eventId': '1202890005', 'eventDate': '2023-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Chatham Lodging Trust(CLDT-US), Q3 2023 Earnings Call, 2-November-2023 10:00 AM ET', 'storyDateTime': '2023-11-06T19:40:08Z', 'uploadDateTime': '2023-11-11T04:14:30Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7160300', 'primaryIds': ['000DQG-E', 'CHD-US'], 'allIds': ['000DQG-E', 'CHD-US'], 'reportId': '2979178', 'eventId': '1203037974', 'eventDate': '2024-02-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-February-2024 3:00 PM ET', 'storyDateTime': '2024-02-22T20:24:07Z', 'uploadDateTime': '2024-02-24T04:06:38Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v",
-  "empty_doc_rows": 66
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6995004', 'primaryIds': ['00C8W1-E', 'CLDT-US'], 'allIds': ['00C8W1-E', 'CLDT-US'], 'reportId': '2920645', 'eventId': '1202890005', 'eventDate': '2023-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Chatham Lodging Trust(CLDT-US), Q3 2023 Earnings Call, 2-November-2023 10:00 AM ET', 'storyDateTime': '2023-11-06T19:40:08Z', 'uploadDateTime': '2023-11-11T04:14:30Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.facts",
+  "empty_doc_rows": 26
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 84,
  "no_transcript": 0,
- "scored": 0
+ "scored": 84
 }
