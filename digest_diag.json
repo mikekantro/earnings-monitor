@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 58,
+ "unique": 45,
  "transcripts_probe": "200",
- "fallback_events": 58,
+ "fallback_events": 45,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    14
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HELE-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7068178', 'primaryIds': ['0018J2-E', 'HELE-US'], 'allIds': ['0018J2-E', 'HELE-US'], 'reportId': '2966234', 'eventId': '1203001317', 'eventDate': '2024-01-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Helen of Troy Ltd.(HELE-US), ICR Conference, 9-January-2024 2:30 PM ET', 'storyDateTime': '2024-01-09T18:34:06Z', 'uploadDateTime': '2024-01-10T02:53:23Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:CONPRD', 'CN:BM', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN']"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SPTN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7146081', 'primaryIds': ['0018QC-E', 'SPTN-US'], 'allIds': ['0018QC-E', 'SPTN-US'], 'reportId': '2980136', 'eventId': '1203039649', 'eventDate': '2024-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: SpartanNash Co.(SPTN-US), Q4 2023 Earnings Call, 15-February-2024 8:30 AM ET', 'storyDateTime': '2024-02-15T10:50:14Z', 'uploadDateTime': '2024-02-17T04:21:24Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME',"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7068178', 'primaryIds': ['0018J2-E', 'HELE-US'], 'allIds': ['0018J2-E', 'HELE-US'], 'reportId': '2966234', 'eventId': '1203001317', 'eventDate': '2024-01-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Helen of Troy Ltd.(HELE-US), ICR Conference, 9-January-2024 2:30 PM ET', 'storyDateTime': '2024-01-09T18:34:06Z', 'uploadDateTime': '2024-01-10T02:53:23Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:CONPRD', 'CN:BM', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key=U2FsdGV",
-  "empty_doc_rows": 48
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7146081', 'primaryIds': ['0018QC-E', 'SPTN-US'], 'allIds': ['0018QC-E', 'SPTN-US'], 'reportId': '2980136', 'eventId': '1203039649', 'eventDate': '2024-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: SpartanNash Co.(SPTN-US), Q4 2023 Earnings Call, 15-February-2024 8:30 AM ET', 'storyDateTime': '2024-02-15T10:50:14Z', 'uploadDateTime': '2024-02-17T04:21:24Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:FDTOB', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com",
+  "empty_doc_rows": 57
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 58,
+ "to_process": 45,
  "no_transcript": 0,
- "scored": 58
+ "scored": 45
 }
