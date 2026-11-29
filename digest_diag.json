@@ -7,14 +7,32 @@
  "universe": 91,
  "raw_events": 0,
  "unique": 0,
- "transcripts_probe": "403",
+ "transcripts_probe": "200",
  "fallback_events": 0,
- "targeted": {},
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    41
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CHD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7160300', 'primaryIds': ['000DQG-E', 'CHD-US'], 'allIds': ['000DQG-E', 'CHD-US'], 'reportId': '2979178', 'eventId': '1203037974', 'eventDate': '2024-02-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-February-2024 3:00 PM ET', 'storyDateTime': '2024-02-22T20:24:07Z', 'uploadDateTime': '2024-02-24T04:06:38Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7160300', 'primaryIds': ['000DQG-E', 'CHD-US'], 'allIds': ['000DQG-E', 'CHD-US'], 'reportId': '2979178', 'eventId': '1203037974', 'eventDate': '2024-02-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-February-2024 3:00 PM ET', 'storyDateTime': '2024-02-22T20:24:07Z', 'uploadDateTime': '2024-02-24T04:06:38Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v",
+  "empty_doc_rows": 66
+ },
  "errors": [
-  "calendar 403 x1",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
  "to_process": 0,
