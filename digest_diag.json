@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 58,
+ "unique": 44,
  "transcripts_probe": "200",
- "fallback_events": 58,
+ "fallback_events": 44,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    19
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FBNC-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'RILY-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7048402', 'primaryIds': ['07NF2M-E', 'RILY-US'], 'allIds': ['07NF2M-E', 'RILY-US'], 'reportId': '2949842', 'eventId': '1202963120', 'eventDate': '2023-12-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: B. Riley Financial, Inc.(RILY-US), Investor Day, 13-December-2023 10:00 AM ET', 'storyDateTime': '2023-12-18T14:18:06Z', 'uploadDateTime': '2023-12-20T01:47:28Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP'"
   },
-  "empty_doc_rows": 50,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6974993', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2721140', 'eventId': '1202391560', 'eventDate': '2023-10-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q3 2023 Earnings Call, 31-October-2023 8:30 AM ET', 'storyDateTime': '2023-10-31T11:30:07Z', 'uploadDateTime': '2023-11-04T03:37:55Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset."
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7048402', 'primaryIds': ['07NF2M-E', 'RILY-US'], 'allIds': ['07NF2M-E', 'RILY-US'], 'reportId': '2949842', 'eventId': '1202963120', 'eventDate': '2023-12-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: B. Riley Financial, Inc.(RILY-US), Investor Day, 13-December-2023 10:00 AM ET', 'storyDateTime': '2023-12-18T14:18:06Z', 'uploadDateTime': '2023-12-20T01:47:28Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://a",
+  "empty_doc_rows": 58
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 58,
+ "to_process": 44,
  "no_transcript": 0,
- "scored": 58
+ "scored": 44
 }
