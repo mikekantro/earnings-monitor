@@ -1,39 +1,19 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-10-01T00:00:00Z",
-  "2023-12-31T23:59:59Z"
+  "2026-11-18T00:00:00Z",
+  "2026-11-30T23:59:59Z"
  ],
- "universe": 91,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 0,
+ "unique": 46,
  "transcripts_probe": "200",
- "fallback_events": 0,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    50
-   ],
-   [
-    50,
-    41
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "error",
-    "requestId"
-   ],
-   "raw": "{'requestId': 'BRKL.XX1-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
-  },
-  "sample_doc": "{'requestId': 'BRKL.XX1-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
-  "empty_doc_rows": 68
- },
+ "fallback_events": 46,
+ "targeted": {},
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
+ "already_scored": 46,
  "to_process": 0,
  "no_transcript": 0,
  "scored": 0
