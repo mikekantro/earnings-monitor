@@ -1,20 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-18T00:00:00Z",
-  "2026-11-30T23:59:59Z"
+  "2023-07-01T00:00:00Z",
+  "2023-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 120,
  "raw_events": 0,
- "unique": 46,
+ "unique": 88,
  "transcripts_probe": "200",
- "fallback_events": 46,
- "targeted": {},
+ "fallback_events": 88,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    15
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ETRN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6808268', 'primaryIds': ['0JW5LT-E', 'ETRN-US'], 'allIds': ['0JW5LT-E', 'ETRN-US'], 'reportId': '2878214', 'eventId': '1202789124', 'eventDate': '2023-08-01', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Equitrans Midstream Corp.(ETRN-US), Q2 2023 Earnings Call, 1-August-2023 10:30 AM ET', 'storyDateTime': '2023-08-01T15:42:15Z', 'uploadDateTime': '2023-08-06T04:44:43Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6808268', 'primaryIds': ['0JW5LT-E', 'ETRN-US'], 'allIds': ['0JW5LT-E', 'ETRN-US'], 'reportId': '2878214', 'eventId': '1202789124', 'eventDate': '2023-08-01', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Equitrans Midstream Corp.(ETRN-US), Q2 2023 Earnings Call, 1-August-2023 10:30 AM ET', 'storyDateTime': '2023-08-01T15:42:15Z', 'uploadDateTime': '2023-08-06T04:44:43Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.facts",
+  "empty_doc_rows": 24
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x2"
  ],
- "already_scored": 46,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 88,
  "no_transcript": 0,
- "scored": 0
+ "scored": 88
 }
