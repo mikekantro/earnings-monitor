@@ -6245,7 +6245,34 @@
    "quote": "Introducing JD, our first AI assistant, is now in use around the world. Growers can ask questions about their fields and machines in plain language and get answers drawn from their own operations history.",
    "metric": "6,000 users in 76 countries, 10,000 conversations in first week",
    "event_date": "2026-11-25"
+  },
+  {
+   "ticker": "BOX",
+   "company": "Box, Inc.",
+   "category": "product",
+   "headline": "Box embeds AI agents, agentic workflows, and AI-powered content retrieval into its platform sold to enterprise customers.",
+   "quote": "we announced major advancements across our AI platform, agentic workflows and security and governance with many of the most advanced capabilities as a part of the Enterprise Advanced Plan.",
+   "metric": "retrieval accuracy improved by over 20%, token consumption reduced by roughly 90%, answers delivered 4x faster",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "HQY",
+   "company": "HealthEquity, Inc.",
+   "category": "efficiency",
+   "headline": "HealthEquity uses agentic AI in next-gen app and self-service, cutting service cost per account 10% YoY",
+   "quote": "more than 63% of phone and chat contacts were handled through self service and automation, up from 56% in Q2, an improvement of nearly 8 percentage points in just one quarter. Service cost per account declined 10% year over year.",
+   "metric": "Service cost per account declined 10% YoY; 63% of contacts handled via self-service/automation",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "CPRT",
+   "company": "Copart, Inc.",
+   "category": "revenue",
+   "headline": "Copart using AI to match buyers to vehicles, lower costs via automation, and improve accuracy across its marketplace.",
+   "quote": "we can increase demand, matching buyers to the right vehicles, from awareness to membership to bidding to buying. We're looking at every opportunity we can to sync buyers and vehicles through AI.",
+   "metric": null,
+   "event_date": "2026-12-01"
   }
  ],
- "updated": "2026-12-01T08:26:20"
+ "updated": "2026-12-01T23:46:00"
 }
