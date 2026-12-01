@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 88,
+ "unique": 64,
  "transcripts_probe": "200",
- "fallback_events": 88,
+ "fallback_events": 64,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    15
+    17
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ETRN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6808268', 'primaryIds': ['0JW5LT-E', 'ETRN-US'], 'allIds': ['0JW5LT-E', 'ETRN-US'], 'reportId': '2878214', 'eventId': '1202789124', 'eventDate': '2023-08-01', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Equitrans Midstream Corp.(ETRN-US), Q2 2023 Earnings Call, 1-August-2023 10:30 AM ET', 'storyDateTime': '2023-08-01T15:42:15Z', 'uploadDateTime': '2023-08-06T04:44:43Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GDEN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6807876', 'primaryIds': ['0027XT-E', 'GDEN-US'], 'allIds': ['0027XT-E', 'GDEN-US'], 'reportId': '2875843', 'eventId': '1202784082', 'eventDate': '2023-07-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Golden Entertainment, Inc.(GDEN-US), Q2 2023 Earnings Call, 31-July-2023 4:00 PM ET', 'storyDateTime': '2023-08-01T09:06:10Z', 'uploadDateTime': '2023-08-06T04:22:37Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6808268', 'primaryIds': ['0JW5LT-E', 'ETRN-US'], 'allIds': ['0JW5LT-E', 'ETRN-US'], 'reportId': '2878214', 'eventId': '1202789124', 'eventDate': '2023-08-01', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Equitrans Midstream Corp.(ETRN-US), Q2 2023 Earnings Call, 1-August-2023 10:30 AM ET', 'storyDateTime': '2023-08-01T15:42:15Z', 'uploadDateTime': '2023-08-06T04:44:43Z', 'eventType': 'Earnings', 'categories': ['SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.facts",
-  "empty_doc_rows": 24
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6807876', 'primaryIds': ['0027XT-E', 'GDEN-US'], 'allIds': ['0027XT-E', 'GDEN-US'], 'reportId': '2875843', 'eventId': '1202784082', 'eventDate': '2023-07-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Golden Entertainment, Inc.(GDEN-US), Q2 2023 Earnings Call, 31-July-2023 4:00 PM ET', 'storyDateTime': '2023-08-01T09:06:10Z', 'uploadDateTime': '2023-08-06T04:22:37Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:ENTMT'], 'transcriptsUrl': 'https://api.fact",
+  "empty_doc_rows": 46
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 88,
+ "to_process": 64,
  "no_transcript": 0,
- "scored": 88
+ "scored": 64
 }
