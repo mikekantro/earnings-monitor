@@ -1,45 +1,20 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-07-01T00:00:00Z",
-  "2023-09-30T23:59:59Z"
+  "2026-11-19T00:00:00Z",
+  "2026-12-01T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 64,
+ "unique": 42,
  "transcripts_probe": "200",
- "fallback_events": 64,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    17
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GDEN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6807876', 'primaryIds': ['0027XT-E', 'GDEN-US'], 'allIds': ['0027XT-E', 'GDEN-US'], 'reportId': '2875843', 'eventId': '1202784082', 'eventDate': '2023-07-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Golden Entertainment, Inc.(GDEN-US), Q2 2023 Earnings Call, 31-July-2023 4:00 PM ET', 'storyDateTime': '2023-08-01T09:06:10Z', 'uploadDateTime': '2023-08-06T04:22:37Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6807876', 'primaryIds': ['0027XT-E', 'GDEN-US'], 'allIds': ['0027XT-E', 'GDEN-US'], 'reportId': '2875843', 'eventId': '1202784082', 'eventDate': '2023-07-31', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Golden Entertainment, Inc.(GDEN-US), Q2 2023 Earnings Call, 31-July-2023 4:00 PM ET', 'storyDateTime': '2023-08-01T09:06:10Z', 'uploadDateTime': '2023-08-06T04:22:37Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:ENTMT'], 'transcriptsUrl': 'https://api.fact",
-  "empty_doc_rows": 46
- },
+ "fallback_events": 42,
+ "targeted": {},
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
- "to_process": 64,
+ "already_scored": 42,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 64
+ "scored": 0
 }
