@@ -1,5 +1,5 @@
 """Email the owner when a workflow run fails. Called from an `if: failure()` step."""
-import json, os, smtplib, sys, urllib.request
+import json, os, smtplib, sys
 from email.mime.text import MIMEText
 
 user = os.environ.get("GMAIL_USER") or ""
@@ -15,13 +15,9 @@ url = f"https://github.com/{repo}/actions/runs/{run_id}"
 
 failed = []
 try:
-    req = urllib.request.Request(
-        f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/jobs",
-        headers={"Authorization": f"Bearer {os.environ.get('GH_TOKEN','')}",
-                 "Accept": "application/vnd.github+json"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        for j in json.load(r).get("jobs", []):
-            failed += [s["name"] for s in j.get("steps", []) if s.get("conclusion") == "failure"]
+    for sid, st in json.loads(os.environ.get("STEPS_JSON") or "{}").items():
+        if st.get("outcome") == "failure":
+            failed.append(sid.replace("_", " "))
 except Exception as e:
     print("notify_failure: could not read step list:", type(e).__name__)
 

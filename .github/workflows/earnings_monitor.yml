@@ -35,17 +35,21 @@ jobs:
 
     steps:
       - name: Checkout repository
+        id: checkout_repository
         uses: actions/checkout@v4
 
       - name: Set up Python
+        id: set_up_python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        id: install_dependencies
         run: pip install -r requirements.txt
 
       - name: Run earnings monitor
+        id: run_earnings_monitor
         env:
           ANTHROPIC_API_KEY:  ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_USER:         ${{ secrets.GMAIL_USER }}
@@ -61,6 +65,7 @@ jobs:
         run: python src/earnings_monitor.py
 
       - name: Commit updated data files
+        id: commit_updated_data_files
         if: always()
         run: |
           git config user.name  "earnings-monitor-bot"
@@ -77,5 +82,5 @@ jobs:
           GMAIL_USER:     ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASS: ${{ secrets.GMAIL_APP_PASS }}
           ALERT_TO:       ${{ secrets.EMAIL_TO }}
-          GH_TOKEN:       ${{ github.token }}
+          STEPS_JSON:     ${{ toJSON(steps) }}
         run: python3 scripts/notify_failure.py

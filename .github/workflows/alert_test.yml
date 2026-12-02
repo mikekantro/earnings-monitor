@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: TEST ONLY - deliberate failure (nothing is broken)
+        id: test_only_deliberate_failure
         run: exit 1
       - name: Email owner if the run failed
         if: failure()
@@ -18,5 +19,5 @@ jobs:
           GMAIL_USER:     ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASS: ${{ secrets.GMAIL_APP_PASS }}
           ALERT_TO:       ${{ secrets.EMAIL_TO }}
-          GH_TOKEN:       ${{ github.token }}
+          STEPS_JSON:     ${{ toJSON(steps) }}
         run: python3 scripts/notify_failure.py

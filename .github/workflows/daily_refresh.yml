@@ -18,19 +18,23 @@ jobs:
 
     steps:
       - name: Checkout
+        id: checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Set up Python
+        id: set_up_python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        id: install_dependencies
         run: pip install requests anthropic numpy
 
       - name: Refund sweep (resumed — only new reporters)
+        id: refund_sweep
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -39,6 +43,7 @@ jobs:
         run: timeout --signal=INT 11m python scripts/refund_watch_run.py --start 2026-07-15 --scores pmi_scores.json --resume
 
       - name: Buildout sweep (resume)
+        id: buildout_sweep
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -49,6 +54,7 @@ jobs:
             --out buildout_highlights.json --model claude-haiku-4-5-20251001 --resume
 
       - name: AI sweep (resumed — only new reporters)
+        id: ai_sweep
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -57,15 +63,18 @@ jobs:
         run: timeout --signal=INT 11m python scripts/ai_watch_run.py --start 2026-07-15 --scores pmi_scores.json --out ai_highlights_q2.json --model claude-haiku-4-5-20251001 --resume
 
       - name: Industry map (self-heal; no-op when fully mapped)
+        id: industry_map
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/industry_map.py
 
       - name: Rebuild dashboards
+        id: rebuild_dashboards
         run: python scripts/build_dashboards.py
 
       - name: Desk alert (morning run only)
+        id: desk_alert
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 3 * * 1-5'
         continue-on-error: true
         env:
@@ -86,6 +95,7 @@ jobs:
           git push
 
       - name: Deploy to website (pull trigger)
+        id: deploy_to_website
         env:
           DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
         run: |
@@ -99,6 +109,7 @@ jobs:
           python3 -c "import json;d=json.load(open('deploy_result.json'));assert d['ok'],d;print('DEPLOY OK:',len(d['files']),'files')"
 
       - name: Configure AWS credentials
+        id: configure_aws_credentials
         if: ${{ !cancelled() && steps.commitpush.outcome == 'success' }}
         uses: aws-actions/configure-aws-credentials@v4
         with:
@@ -106,6 +117,7 @@ jobs:
           aws-region: us-east-1
 
       - name: Publish to Strategy Portal (S3)
+        id: publish_to_strategy_portal
         if: ${{ !cancelled() && steps.commitpush.outcome == 'success' }}
         shell: bash
         run: |
@@ -124,5 +136,5 @@ jobs:
           GMAIL_USER:     ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASS: ${{ secrets.GMAIL_APP_PASS }}
           ALERT_TO:       ${{ secrets.EMAIL_TO }}
-          GH_TOKEN:       ${{ github.token }}
+          STEPS_JSON:     ${{ toJSON(steps) }}
         run: python3 scripts/notify_failure.py
