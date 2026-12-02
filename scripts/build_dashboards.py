@@ -35,8 +35,21 @@ rng = np.random.default_rng(31)
 def die(msg):
     print(f"BUILD FAILED: {msg}", file=sys.stderr); sys.exit(1)
 
+_NUMF = ("composite","new_orders","output","employment","prices","supply_chains","demand_breadth","confidence")
 def load(p):
-    with open(p) as f: return json.load(f)
+    with open(p) as f: d = json.load(f)
+    # scores must be numbers: a model occasionally returns them as strings, and one such
+    # record must not stop the whole site from building
+    if isinstance(d, dict) and isinstance(d.get("scores"), list):
+        for r in d["scores"]:
+            if not isinstance(r, dict): continue
+            for k in _NUMF:
+                v = r.get(k)
+                if isinstance(v, str):
+                    try: r[k] = float(v) if "." in v else int(v)
+                    except ValueError: r[k] = None
+        d["scores"] = [r for r in d["scores"] if isinstance(r, dict) and isinstance(r.get("composite"), (int, float))]
+    return d
 
 def sub1(s, pattern, repl, label, flags=0):
     out, n = re.subn(pattern, repl, s, count=1, flags=flags)
