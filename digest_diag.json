@@ -1,20 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-19T00:00:00Z",
-  "2026-12-01T23:59:59Z"
+  "2023-07-01T00:00:00Z",
+  "2023-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 120,
  "raw_events": 0,
- "unique": 31,
+ "unique": 47,
  "transcripts_probe": "200",
- "fallback_events": 31,
- "targeted": {},
+ "fallback_events": 47,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    16
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CALM-US', 'documents': []}"
+  },
+  "empty_doc_rows": 59,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6866714', 'primaryIds': ['000BV4-E', 'OSG-US'], 'allIds': ['000BV4-E', 'OSG-US'], 'reportId': '2881079', 'eventId': '1202796446', 'eventDate': '2023-08-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ambac Financial Group, Inc.(AMBC-US), Q2 2023 Earnings Call, 8-August-2023 8:30 AM ET', 'storyDateTime': '2023-08-08T13:18:11Z', 'uploadDateTime': '2023-09-05T17:17:23Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:INS', 'CN:US'], 'transcriptsUrl': 'https://api.factse"
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x2"
  ],
- "already_scored": 25,
- "to_process": 6,
+ "already_scored": 0,
+ "to_process": 47,
  "no_transcript": 0,
- "scored": 6
+ "scored": 47
 }
