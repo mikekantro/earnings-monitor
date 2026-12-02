@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   run-earnings-monitor:
@@ -68,3 +69,13 @@ jobs:
           git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
           git pull --rebase origin main
           git push
+
+      - name: Email owner if the run failed
+        if: failure()
+        continue-on-error: true
+        env:
+          GMAIL_USER:     ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASS: ${{ secrets.GMAIL_APP_PASS }}
+          ALERT_TO:       ${{ secrets.EMAIL_TO }}
+          GH_TOKEN:       ${{ github.token }}
+        run: python3 scripts/notify_failure.py

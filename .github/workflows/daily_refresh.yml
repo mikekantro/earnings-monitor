@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
   id-token: write
 
 jobs:
@@ -116,3 +117,12 @@ jobs:
             echo "published $f"
           done
 
+      - name: Email owner if the run failed
+        if: failure()
+        continue-on-error: true
+        env:
+          GMAIL_USER:     ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASS: ${{ secrets.GMAIL_APP_PASS }}
+          ALERT_TO:       ${{ secrets.EMAIL_TO }}
+          GH_TOKEN:       ${{ github.token }}
+        run: python3 scripts/notify_failure.py
