@@ -16,7 +16,7 @@ url = f"https://github.com/{repo}/actions/runs/{run_id}"
 failed = []
 try:
     for sid, st in json.loads(os.environ.get("STEPS_JSON") or "{}").items():
-        if st.get("outcome") == "failure":
+        if st.get("conclusion") == "failure":
             failed.append(sid.replace("_", " "))
 except Exception as e:
     print("notify_failure: could not read step list:", type(e).__name__)
