@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 39,
+ "unique": 24,
  "transcripts_probe": "200",
- "fallback_events": 39,
+ "fallback_events": 24,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    19
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EXPD-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MLAB-US', 'documents': []}"
   },
-  "empty_doc_rows": 63,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6886408', 'primaryIds': ['0K9RPQ-E', 'SNCY-US'], 'allIds': ['0K9RPQ-E', 'SNCY-US'], 'reportId': '2901691', 'eventId': '1202850061', 'eventDate': '2023-09-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sun Country Airlines Holdings, Inc.(SNCY-US), TD Cowen Global Transportation Conference, 6-September-2023 10:55 AM ET', 'storyDateTime': '2023-09-07T07:14:11Z', 'uploadDateTime': '2023-09-16T03:50:05Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'ht"
+  "empty_doc_rows": 74,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6765755', 'primaryIds': ['002XNG-E', 'TCBI-US'], 'allIds': ['002XNG-E', 'TCBI-US'], 'reportId': '2872910', 'eventId': '1202778450', 'eventDate': '2023-07-20', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q2 2023 Earnings Call, 20-July-2023 9:00 AM ET', 'storyDateTime': '2023-07-20T15:04:09Z', 'uploadDateTime': '2023-07-25T10:18:02Z', 'eventType': 'Earnings', 'categories': ['IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA'], 'transcriptsUrl': '"
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 39,
+ "to_process": 24,
  "no_transcript": 0,
- "scored": 39
+ "scored": 24
 }
