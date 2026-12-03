@@ -1,21 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-21T00:00:00Z",
-  "2026-12-03T23:59:59Z"
+  "2023-07-01T00:00:00Z",
+  "2023-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 108,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
- "targeted": {},
+ "unique": 11,
+ "transcripts_probe": "200",
+ "fallback_events": 11,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    7
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'THO-US', 'documents': []}"
+  },
+  "empty_doc_rows": 75,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6808252', 'primaryIds': ['00122H-E', 'WIRE-US'], 'allIds': ['00122H-E', 'WIRE-US'], 'reportId': '2878185', 'eventId': '1202789090', 'eventDate': '2023-07-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Encore Wire Corp. (Delaware)(WIRE-US), Q2 2023 Earnings Call, 26-July-2023 11:00 AM ET', 'storyDateTime': '2023-07-26T16:12:09Z', 'uploadDateTime': '2023-08-06T04:43:52Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api."
+ },
  "errors": [
-  "calendar 403 x16",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 11,
  "no_transcript": 0,
- "scored": 0
+ "scored": 11
 }
