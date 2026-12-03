@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T17:34:40.548943",
+ "generated": "2026-12-03T02:12:38.473894",
  "window": [
   "2026-07-15",
-  "2026-12-02"
+  "2026-12-03"
  ],
  "highlights": [
   {
@@ -7720,6 +7720,54 @@
    "quote": "Introducing JD, our first AI assistant, is now in use around the world. Growers can ask questions about their fields and machines in a plain language and get answers drawn from their own operations history.",
    "metric": "6,000 users in 76 countries, 10,000 conversations in first week",
    "event_date": "2026-11-25"
+  },
+  {
+   "ticker": "BOX",
+   "company": "Box, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Box embeds AI agents, agentic workflows, and content intelligence into its Intelligent Content Management platform sold to enterprises.",
+   "quote": "customers continue to adopt our Intelligent Content Management platform to transform their AI-driven workflows around content.",
+   "metric": "Context Retrieval improved retrieval accuracy by over 20%, reduced token consumption by roughly 90%, delivering answers four times faster",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "CPRT",
+   "company": "Copart, Inc.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Copart exploring AI to lower costs via automation, increase buyer demand, and improve accuracy in vehicle matching.",
+   "quote": "it's obvious that we can lower costs through automation, and we are looking at that currently, but we can increase demand, matching buyers to the right vehicles, from awareness to membership to bidding to buying.",
+   "metric": null,
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "HQY",
+   "company": "HealthEquity, Inc.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "HealthEquity uses agentic AI in next-gen app and self-service automation; service cost per account down 10% YoY",
+   "quote": "more than 63% of phone and chat contacts were handled through self-service and automation, up from 56% in Q2, an improvement of nearly 8 percentage points in just one quarter. Service cost per account declined 10% year-over-year.",
+   "metric": "Service cost per account declined 10% YoY; self-service contacts rose from 56% to 63%",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "OKTA",
+   "company": "Okta, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Okta sells AI agent identity security products (Okta for AI Agents, Agent SSO) and more than doubled its AI customer base in Q3.",
+   "quote": "we're building on this early momentum and more than doubled our total AI customer base in Q3 including large deals with some of the world's leading technology and healthcare companies.",
+   "metric": "AI customer base more than doubled in Q3; new products (including AI-related) represented over 30% of bookings",
+   "event_date": "2026-12-01"
   }
  ]
 }

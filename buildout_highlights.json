@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T17:34:37.325990",
+ "generated": "2026-12-03T02:12:18.531926",
  "window": [
   "2026-07-15",
-  "2026-12-02"
+  "2026-12-03"
  ],
  "highlights": [
   {
@@ -3604,6 +3604,16 @@
    "direction": "accelerating",
    "headline": "Deere & Co. cites data center investment as a driver of strong North American construction equipment demand.",
    "event_date": "2026-11-25"
+  },
+  {
+   "ticker": "MRVL",
+   "company": "Marvell Technology, Inc.",
+   "channel": "networking_compute",
+   "quote": "connectivity and AI connectivity was the next major unlock for data center performance and data center TAM growth... The interconnect TAM, as a portion of that, was like 60% to 65% compounded growth.",
+   "metric": "35% CapEx growth per year compounded from 2025 to 2030; interconnect TAM growing 60-65% compounded",
+   "direction": "accelerating",
+   "headline": "Marvell Technology cites AI connectivity demand as driver of interconnect TAM growth and data-center performance expansion.",
+   "event_date": "2026-12-02"
   }
  ]
 }

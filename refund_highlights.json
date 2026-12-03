@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T17:34:33.941706",
+ "generated": "2026-12-03T02:11:51.951665",
  "window": [
   "2026-07-15",
-  "2026-12-02"
+  "2026-12-03"
  ],
  "highlights": [
   {
@@ -2092,6 +2092,18 @@
    "quote_receiving": "our net earnings per share was $0.83, which includes an estimated $0.15 benefit from tariff refunds received in the quarter",
    "quote_customers": "",
    "event_date": "2026-11-24"
+  },
+  {
+   "ticker": "VSTS",
+   "company": "Vestis Corp.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$9 million",
+   "headline": "Vestis received $9M in tariff refunds in Q4, recorded as reduction in rental merchandise carrying value; used cash flows to repay debt.",
+   "quote_receiving": "Fourth quarter adjusted free cash flow also benefited from $9 million of tariff refunds, which were primarily recorded as a reduction in the carrying value of rental merchandise and service on the balance sheet.",
+   "quote_customers": "",
+   "event_date": "2026-12-01"
   }
  ]
 }

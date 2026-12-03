@@ -1434,6 +1434,7 @@
   "VGNT",
   "VLO",
   "VSH",
+  "VSTS",
   "WAB",
   "WHD",
   "WMT",
@@ -1657,6 +1658,7 @@
   "MOG.A",
   "MPWR",
   "MRSH",
+  "MRVL",
   "MS",
   "MSFT",
   "MTRN",
@@ -1864,6 +1866,7 @@
   "BLKB",
   "BMY",
   "BNY",
+  "BOX",
   "BR",
   "BRKR",
   "BRO",
@@ -1909,6 +1912,7 @@
   "COR",
   "COTY",
   "CPRI",
+  "CPRT",
   "CRC",
   "CRH",
   "CROX",
@@ -2040,6 +2044,7 @@
   "HOS",
   "HPE",
   "HPQ",
+  "HQY",
   "HRI",
   "HSIC",
   "HSTM",
@@ -2151,6 +2156,7 @@
   "OC",
   "OFG",
   "OII",
+  "OKTA",
   "OLED",
   "OMC",
   "ONB",
@@ -2363,5 +2369,5 @@
   "ZBRA",
   "ZD"
  ],
- "last_run": "2026-12-02"
+ "last_run": "2026-12-03"
 }
