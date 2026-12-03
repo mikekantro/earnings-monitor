@@ -6317,7 +6317,34 @@
    "quote": "agentic search for engagement has also slowed in the same timeframe",
    "metric": null,
    "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "DG",
+   "company": "Dollar General Corp.",
+   "category": "efficiency",
+   "headline": "Dollar General building agentic AI operating systems to optimize workflows and improve productivity across the enterprise.",
+   "quote": "we are building agentic operating system for the enterprise, which are focused on reshaping and optimizing our workflows to improve productivity throughout the organization.",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "SAIC",
+   "company": "Science Applications International Corp.",
+   "category": "efficiency",
+   "headline": "SAIC replacing legacy manual processes with secure agentic workflows to lower delivery costs and free cleared engineering talent.",
+   "quote": "We're evolving this footprint by replacing legacy manual processes with secure agentic workflows. This lowers delivery costs, frees up cleared engineering talent",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "BF.B",
+   "company": "Brown-Forman Corp.",
+   "category": "efficiency",
+   "headline": "Brown-Forman using AI to improve advertising spend efficiency and get more from marketing budgets.",
+   "quote": "we are utilizing AI and other things to really take advantage of the leverage opportunities and make our spend more efficient",
+   "metric": null,
+   "event_date": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T14:42:22"
+ "updated": "2026-12-03T19:29:37"
 }
