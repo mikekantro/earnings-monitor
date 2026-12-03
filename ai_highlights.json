@@ -6272,7 +6272,52 @@
    "quote": "we can increase demand, matching buyers to the right vehicles, from awareness to membership to bidding to buying. We're looking at every opportunity we can to sync buyers and vehicles through AI.",
    "metric": null,
    "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "KR",
+   "company": "The Kroger Co.",
+   "category": "revenue",
+   "headline": "Kroger AI shopping assistant used by more than 2 million customers to support eCommerce growth",
+   "quote": "More than 2 million customers have used our Kroger AI shopping assistant.",
+   "metric": "2 million customers",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce, Inc.",
+   "category": "product",
+   "headline": "Salesforce sells AI/agentic products (Agentforce, Marketing Cloud AI, Commerce Cloud) powering 35B conversations in Cyber Week",
+   "quote": "Agentforce powered more than 35 billion conversations and actions, incredible. That was nearly double from last year.",
+   "metric": "Bookings for AI products in Q3 up 180% YoY; Flex Credits consumed up ~150% QoQ; 35B Agentforce conversations in Cyber Week",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "CXM",
+   "company": "Sprinklr, Inc.",
+   "category": "product",
+   "headline": "Sprinklr embeds agentic AI with customer context graph in its Unified-CXM platform sold to enterprises",
+   "quote": "Our differentiation is combining agentic AI with rich customer data and workflows in our Unified-CXM platform.",
+   "metric": "AI-native SKU ARR up ~50% full year 2027; 220+ active AI engagements",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "M",
+   "company": "Macy's, Inc.",
+   "category": "revenue",
+   "headline": "Bloomingdale's scaled AI chat on its digital site for personalized product discovery; Macy's investing in AI discoverability and agentic commerce",
+   "quote": "we scaled our AI chat functionality on the Bloomingdale's digital site which guides product discovery through personalized conversational assistance.",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "SIG",
+   "company": "Signet Jewelers Ltd.",
+   "category": "efficiency",
+   "headline": "Signet monitors agentic/AI search trends and adapts marketing strategy across search channels including AI-driven engines.",
+   "quote": "agentic search for engagement has also slowed in the same timeframe",
+   "metric": null,
+   "event_date": "2026-12-03"
   }
  ],
- "updated": "2026-12-03T05:25:41"
+ "updated": "2026-12-03T14:42:22"
 }
