@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:12:38.473894",
+ "generated": "2026-12-03T14:44:35.505873",
  "window": [
   "2026-07-15",
   "2026-12-03"
@@ -222,18 +222,6 @@
    "event_date": "2026-07-30"
   },
   {
-   "ticker": "CRM",
-   "company": "Salesforce, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Salesforce launches Claudeforce (with Anthropic) and sells Agentforce AI agents; ARR hits $1.5B with 70% account growth.",
-   "quote": "Agentforce ARR, it hit $1.5 billion. Our ARR for AI and data is about to cross $4 billion. And the number of accounts with agents in production grew 70% over last quarter.",
-   "metric": "Agentforce ARR $1.5B; AI and data ARR ~$4B; accounts with agents in production up 70% quarter-over-quarter",
-   "event_date": "2026-08-26"
-  },
-  {
    "ticker": "SNPS",
    "company": "Synopsys, Inc.",
    "category": "product",
@@ -268,18 +256,6 @@
    "quote": "we enhanced our on-site shopping agent, Ulta AI, with new features and broader placement of a high-performing discovery experience. These efforts are delivering encouraging results, driving meaningful increases in site traffic and improved conversion.",
    "metric": null,
    "event_date": "2026-08-27"
-  },
-  {
-   "ticker": "NTAP",
-   "company": "NetApp, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "NetApp sells AI-ready storage infrastructure and won ~350 AI/data lake deals in Q1, with customers moving from PoC to production AI workloads.",
-   "quote": "In Q1, we won approximately 350 AI and data lake modernization deals, up significantly from a year ago. Importantly, deal sizes are increasing as customers move from proof-of-concept to production.",
-   "metric": "350 AI and data lake modernization deals in Q1",
-   "event_date": "2026-09-02"
   },
   {
    "ticker": "APP",
@@ -375,18 +351,6 @@
    "headline": "CrowdStrike embeds AI into its security platform, including AI EDR, seeing 79x uptake increase in 3 months post-launch.",
    "quote": "what we've seen with AI EDR is 79x increase in uptake just after three months, a massive adoption.",
    "metric": "79x increase in AI EDR uptake after three months",
-   "event_date": "2026-09-02"
-  },
-  {
-   "ticker": "CXM",
-   "company": "Sprinklr, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Sprinklr embeds agentic AI in its unified CX platform, with 200+ AI engagements underway across its customer base.",
-   "quote": "With more than 200 AI engagements underway across our customer set, our agentic AI capabilities are helping our customers improve productivity, enhance customer experiences and accelerate results.",
-   "metric": "200+ AI engagements underway",
    "event_date": "2026-09-02"
   },
   {
@@ -7768,6 +7732,66 @@
    "quote": "we're building on this early momentum and more than doubled our total AI customer base in Q3 including large deals with some of the world's leading technology and healthcare companies.",
    "metric": "AI customer base more than doubled in Q3; new products (including AI-related) represented over 30% of bookings",
    "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "CRM",
+   "company": "Salesforce, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Salesforce embeds AI/agentic capabilities across its CRM, Commerce, Marketing, and Data products sold to enterprise customers",
+   "quote": "Agentforce powered more than 35 billion conversations and actions, incredible. That was nearly double from last year.",
+   "metric": "35 billion conversations and actions during Cyber Week; bookings for AI products up 180% year-over-year; Flex Credits consumed up ~150% quarter-over-quarter",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "CXM",
+   "company": "Sprinklr, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Sprinklr embeds agentic AI and customer context graph into its Unified-CXM platform sold to enterprises",
+   "quote": "Our differentiation is combining agentic AI with rich customer data and workflows in our Unified-CXM platform. Our customer context graph brings together signals from across Sprinklr",
+   "metric": "220 active AI engagements underway around the globe",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "KR",
+   "company": "The Kroger Co.",
+   "category": "revenue",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Kroger AI shopping assistant used by more than 2 million customers, supporting eCommerce growth",
+   "quote": "More than 2 million customers have used our Kroger AI shopping assistant.",
+   "metric": "2 million customers used Kroger AI shopping assistant",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "M",
+   "company": "Macy's, Inc.",
+   "category": "revenue",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Macy's scaled AI chat on Bloomingdale's site for personalized product discovery and is investing in AI discoverability for Macy's brand.",
+   "quote": "we scaled our AI chat functionality on the Bloomingdale's digital site which guides product discovery through personalized conversational assistance.",
+   "metric": null,
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "SIG",
+   "company": "Signet Jewelers Ltd.",
+   "category": "revenue",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Signet monitors agentic/AI search trends and adapts marketing strategy to maintain relevance and drive e-commerce conversion",
+   "quote": "agentic search for engagement has also slowed in the same timeframe",
+   "metric": null,
+   "event_date": "2026-12-02"
   }
  ]
 }

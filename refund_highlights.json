@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:11:51.951665",
+ "generated": "2026-12-03T14:43:29.713015",
  "window": [
   "2026-07-15",
   "2026-12-03"
@@ -138,18 +138,6 @@
    "event_date": "2026-08-05"
   },
   {
-   "ticker": "FIVE",
-   "company": "Five Below, Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "invest_in_price",
-   "amount": "$170 million",
-   "headline": "Five Below received $170M in pre-tax IEEPA tariff refunds; plans to redeploy into customer experience, digital platform, and product.",
-   "quote_receiving": "approximately $1.2 billion in cash, cash equivalents and investments, inclusive of $170 million in pre-tax IEEPA tariff refunds.",
-   "quote_customers": "",
-   "event_date": "2026-09-02"
-  },
-  {
    "ticker": "GIII",
    "company": "G-III Apparel Group Ltd.",
    "receiving": true,
@@ -210,18 +198,6 @@
    "event_date": "2026-09-03"
   },
   {
-   "ticker": "PVH",
-   "company": "PVH Corp.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$107 million",
-   "headline": "PVH received $107 million in tariff refunds in Q2, contributing ~510 bps to gross margin and ~$1.80 to EPS.",
-   "quote_receiving": "we received the tariff refunds we discussed last quarter, which contributed $107 million and approximately 510 basis points benefit to gross margin.",
-   "quote_customers": "",
-   "event_date": "2026-09-03"
-  },
-  {
    "ticker": "TTC",
    "company": "The Toro Co.",
    "receiving": true,
@@ -244,18 +220,6 @@
    "quote_receiving": "Non-GAAP EPS increased 4% to $1.15, including approximately $0.03 from tariff refunds",
    "quote_customers": "",
    "event_date": "2026-09-09"
-  },
-  {
-   "ticker": "KR",
-   "company": "The Kroger Co.",
-   "receiving": true,
-   "to_customers": true,
-   "disposition": "invest_in_price",
-   "amount": null,
-   "headline": "Kroger received modest tariff refunds in Q2, fully reinvested back into customer value; neutral impact to gross margin.",
-   "quote_receiving": "We did receive tariff refunds in the quarter, but they were not a meaningful driver of results and they were fully reinvested back in value.",
-   "quote_customers": "if we get tariffs, we'll spend it. If we don't get tariffs, we won't spend it. So overall, it was a neutral impact to gross margin because we reinvested that money back.",
-   "event_date": "2026-09-11"
   },
   {
    "ticker": "AZO",
@@ -2104,6 +2068,54 @@
    "quote_receiving": "Fourth quarter adjusted free cash flow also benefited from $9 million of tariff refunds, which were primarily recorded as a reduction in the carrying value of rental merchandise and service on the balance sheet.",
    "quote_customers": "",
    "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "CBRL",
+   "company": "Cracker Barrel Old Country Store, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$15 million",
+   "headline": "Cracker Barrel noted $15 million in tariff refunds benefited retail COGS in Q4 fiscal 2026.",
+   "quote_receiving": "in the fourth quarter of fiscal 2026, retail COGS benefited from $15 million in tariff refunds",
+   "quote_customers": "",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "M",
+   "company": "Macy's, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "invest_in_price",
+   "amount": "$120 million",
+   "headline": "Macy's received ~$120M IEEPA tariff refund; passed ~$20M to bottom line, remainder invested in marketing, value proposition, and store pilots.",
+   "quote_receiving": "we received nearly $120 million of spend \u2013 of refund and we want to take a long-term focus on how we were deploying it.",
+   "quote_customers": "",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "PVH",
+   "company": "PVH Corp.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$1.80 per share (approximately, full year EPS impact); received in Q2",
+   "headline": "PVH received a one-time tariff refund in Q2; ~$1.80 EPS benefit flagged as non-recurring, not passed to customers.",
+   "quote_receiving": "the full year EPS outlook includes approximately $1.80 from the tariff refund received in Q2. The benefit is non-recurring",
+   "quote_customers": "",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "SIG",
+   "company": "Signet Jewelers Ltd.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$50 million (full year); $70 million expected over FY2027-2028",
+   "headline": "Signet received ~$50M in tariff refunds for fiscal year; expects ~$70M more over FY2027-2028; refunds retained by company.",
+   "quote_receiving": "approximately $50 million of refunds on tariffs previously paid, which is not even half of the incremental IEEPA tariff expense this year",
+   "quote_customers": "",
+   "event_date": "2026-12-02"
   }
  ]
 }

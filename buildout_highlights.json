@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:12:18.531926",
+ "generated": "2026-12-03T14:44:11.726578",
  "window": [
   "2026-07-15",
   "2026-12-03"
@@ -64,16 +64,6 @@
    "direction": "accelerating",
    "headline": "Coherent Corp. cites AI data-center optical networking infrastructure expansion as primary driver of 40% segment revenue growth and accelerating momentum in fiscal 2026.",
    "event_date": "2026-08-12"
-  },
-  {
-   "ticker": "DCI",
-   "company": "Donaldson Co., Inc.",
-   "channel": "power_energy",
-   "quote": "The data center side, things like power generation are doing very, very well. And we all see that.",
-   "metric": "power generation is about mid-single-digits, roughly 5% of total revenue",
-   "direction": "accelerating",
-   "headline": "Donaldson cites data-center power generation demand as a strong driver of its Industrial segment filtration business.",
-   "event_date": "2026-09-15"
   },
   {
    "ticker": "EQT",
@@ -3613,6 +3603,26 @@
    "metric": "35% CapEx growth per year compounded from 2025 to 2030; interconnect TAM growing 60-65% compounded",
    "direction": "accelerating",
    "headline": "Marvell Technology cites AI connectivity demand as driver of interconnect TAM growth and data-center performance expansion.",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "DCI",
+   "company": "Donaldson Co., Inc.",
+   "channel": "equipment_components",
+   "quote": "market demand for our power generation solutions remains strong, supported by data center investments. Customers are requesting quotes for multi-unit orders into fiscal 2028",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Donaldson cites data center investments as driver of power generation demand with multi-unit orders extending into fiscal 2028.",
+   "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "NTAP",
+   "company": "NetApp, Inc.",
+   "channel": "equipment_components",
+   "quote": "we're seeing increased spending on the AI and aging data infrastructure modernization, which also is basically an indication that some of our customers are reallocating or allocating more of their budgets towards data infrastructure, especially with the importance of data in the age of AI.",
+   "metric": "450 deals on the AI side",
+   "direction": "accelerating",
+   "headline": "NetApp cites AI-driven data infrastructure modernization and increased customer budget allocation as drivers of storage demand and revenue growth.",
    "event_date": "2026-12-02"
   }
  ]
