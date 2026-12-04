@@ -6344,7 +6344,52 @@
    "quote": "we are utilizing AI and other things to really take advantage of the leverage opportunities and make our spend more efficient",
    "metric": null,
    "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "PATH",
+   "company": "UiPath, Inc.",
+   "category": "product",
+   "headline": "UiPath embeds AI agents, Cartographer, and coding agents into its automation platform sold to enterprise customers",
+   "quote": "AI was part of 17 of our top 20 deals. This is driven by long-standing customers who are expanding across our platforms.",
+   "metric": "AI in 17 of top 20 deals",
+   "event_date": "2026-12-04"
+  },
+  {
+   "ticker": "GWRE",
+   "company": "Guidewire Software, Inc.",
+   "category": "product",
+   "headline": "Guidewire embeds AI in insurance core products (ProNavigator, Concierge) and reports 30-50% faster migrations using AI tooling.",
+   "quote": "We have seen significantly improved project velocity, leveraging the AI tooling we've developed, 30% to 50% faster technical migrations and, in some cases, 30% improvements in net new implementations.",
+   "metric": "30%-50% faster technical migrations; 30% improvement in net new implementations",
+   "event_date": "2026-12-04"
+  },
+  {
+   "ticker": "VEEV",
+   "company": "Veeva Systems, Inc.",
+   "category": "product",
+   "headline": "Veeva embeds AI in products sold to pharma customers: Vault AI for application users and Falcon agentic labor platform",
+   "quote": "Vault AI is to help our users use the Vault applications. Falcon, that's something brand new for us. That's agentic labor. And that's completely different.",
+   "metric": null,
+   "event_date": "2026-12-04"
+  },
+  {
+   "ticker": "DOCU",
+   "company": "DocuSign, Inc.",
+   "category": "product",
+   "headline": "DocuSign embeds AI agents, Iris assistant, and MCP server into IAM platform sold to enterprise customers",
+   "quote": "we've embedded agentic capabilities directly into IAM, including the Iris assistant, pre-built agents, and custom agents built in the Agent Studio to automate complex multi-step contract workflows",
+   "metric": "Monthly active accounts increased more than 10x from July to October; MCP tool calls increased over 7x",
+   "event_date": "2026-12-04"
+  },
+  {
+   "ticker": "ULTA",
+   "company": "Ulta Beauty, Inc.",
+   "category": "revenue",
+   "headline": "Ulta Beauty scales its on-site AI shopping agent and ChatGPT plugin to increase conversion and lead in AI-enabled commerce",
+   "quote": "we continue to scale Ulta AI, our on-site shopping agent. Together, these efforts are increasing conversion and positioning Ulta Beauty to lead in the next generation and AI enabled commerce.",
+   "metric": null,
+   "event_date": "2026-12-04"
   }
  ],
- "updated": "2026-12-03T19:29:37"
+ "updated": "2026-12-04T05:55:15"
 }
