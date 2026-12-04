@@ -1,20 +1,10 @@
 {
- "generated": "2026-12-04T04:15:16.445167",
+ "generated": "2026-12-04T22:10:30.703059",
  "window": [
   "2026-07-15",
   "2026-12-04"
  ],
  "highlights": [
-  {
-   "ticker": "AGX",
-   "company": "Argan, Inc.",
-   "channel": "data_center_construction",
-   "quote": "Our Industrial segment is also seeing strong demand, highlighted by a data center contract we were awarded in November 2025 for the fabrication of thermal expansion and energy storage tanks.",
-   "metric": "$125 million data center project",
-   "direction": "accelerating",
-   "headline": "Argan cites data-center construction demand driving Industrial segment growth and new North Carolina fabrication facility investment.",
-   "event_date": "2026-09-02"
-  },
   {
    "ticker": "AVGO",
    "company": "Broadcom Inc.",
@@ -3624,6 +3614,16 @@
    "direction": "accelerating",
    "headline": "NetApp cites AI-driven data infrastructure modernization and increased customer budget allocation as drivers of storage demand and revenue growth.",
    "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "AGX",
+   "company": "Argan, Inc.",
+   "channel": "power_energy",
+   "quote": "With the onshoring of manufacturing, electrification of the economy, and the development of data centers, demand for our capabilities across all three operating segments is high. This is particularly evident in our Power segment, where our current backlog includes four gas-fired power plants in the United States totaling over 4.1 gigawatts.",
+   "metric": "4.1 gigawatts of gas-fired power plants in backlog",
+   "direction": "accelerating",
+   "headline": "Argan cites electrification and data-center development driving high demand for power generation and infrastructure construction capabilities.",
+   "event_date": "2026-12-03"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:15:30.809985",
+ "generated": "2026-12-04T22:10:51.589152",
  "window": [
   "2026-07-15",
   "2026-12-04"
@@ -234,18 +234,6 @@
    "event_date": "2026-08-26"
   },
   {
-   "ticker": "ULTA",
-   "company": "Ulta Beauty, Inc.",
-   "category": "revenue",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Ulta Beauty uses AI shopping agent, AI-powered inventory tools, and Google Gemini partnership to drive site traffic and conversion.",
-   "quote": "we enhanced our on-site shopping agent, Ulta AI, with new features and broader placement of a high-performing discovery experience. These efforts are delivering encouraging results, driving meaningful increases in site traffic and improved conversion.",
-   "metric": null,
-   "event_date": "2026-08-27"
-  },
-  {
    "ticker": "APP",
    "company": "Applovin Corp.",
    "category": "revenue",
@@ -366,18 +354,6 @@
    "event_date": "2026-08-11"
   },
   {
-   "ticker": "GWRE",
-   "company": "Guidewire Software, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Guidewire embeds AI assistant ProNavigator into ClaimCenter and PolicyCenter, winning 28 customers in FY2026",
-   "quote": "embedding AI-driven assistance directly into the core workflows of ClaimCenter and PolicyCenter is precisely what our customer base needs right now",
-   "metric": "28 ProNavigator wins for the full year; 14 wins in Q4",
-   "event_date": "2026-09-03"
-  },
-  {
    "ticker": "HTZ",
    "company": "Hertz Global Holdings, Inc.",
    "category": "efficiency",
@@ -459,18 +435,6 @@
    "headline": "Oxford Industries is advancing data analytics and AI capabilities as part of an IT infrastructure reassessment.",
    "quote": "we have transitions underway that will support a reassessment of our IT infrastructure with an eye toward simplifying our tech stack and advancing our data analytics and AI capabilities across the enterprise.",
    "metric": null,
-   "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "PATH",
-   "company": "UiPath, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "UiPath embeds AI agents, coding agents, and IDP into its automation platform sold to enterprise customers.",
-   "quote": "18 of our top 20 deals this quarter included AI, demonstrating how increasingly central AI has become to our largest customer engagement.",
-   "metric": "18 of top 20 deals included AI; coding agents reduced effort by nearly 60%",
    "event_date": "2026-09-03"
   },
   {
@@ -606,18 +570,6 @@
    "event_date": "2026-09-03"
   },
   {
-   "ticker": "VEEV",
-   "company": "Veeva Systems, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Veeva is developing Veeva Falcon, an agentic AI labor product for life sciences customers, with strong early interest.",
-   "quote": "Falcon is agentic labor. That's something different than we've done before, right? We've done cloud software, data, consulting. Now, we have this fourth thing, agentic labor.",
-   "metric": null,
-   "event_date": "2026-08-26"
-  },
-  {
    "ticker": "VRRM",
    "company": "Verra Mobility Corp.",
    "category": "efficiency",
@@ -640,18 +592,6 @@
    "quote": "We generated $14 million of AI revenue in the quarter and our pipeline is expanding across models, channels and verticals. We remain well on track to deliver our full-year AI revenue goals.",
    "metric": "$14M AI revenue in Q1 FY2027; full-year target >$50M; AI recurring revenue growing 2-3x year-over-year",
    "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "COO",
-   "company": "The Cooper Cos., Inc.",
-   "category": "efficiency",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "CooperVision deploying AI-driven targeting and analytics tools to improve commercial execution globally",
-   "quote": "we're investing in expanded sales coverage, increased customer marketing programs and enhanced commercial execution capabilities, including AI-driven targeting and analytics tools",
-   "metric": null,
-   "event_date": "2026-09-09"
   },
   {
    "ticker": "ADBE",
@@ -7802,6 +7742,66 @@
    "margin_metric": null,
    "headline": "SAIC replacing legacy manual processes with secure agentic workflows to lower delivery costs and free cleared engineering talent",
    "quote": "We're evolving this footprint by replacing legacy manual processes with secure agentic workflows. This lowers delivery costs, frees up cleared engineering talent",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "DOCU",
+   "company": "DocuSign, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "DocuSign embeds AI agents in IAM platform; monthly active agentic accounts up 10x from July to October.",
+   "quote": "Monthly active accounts have increased more than 10x from July to October, and customers are seeing significant efficiency gains.",
+   "metric": "Monthly active agentic accounts up 10x (July\u2013October); MCP tool calls up 7x; MCP accounts tripled",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "GWRE",
+   "company": "Guidewire Software, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Guidewire embeds AI (ProNavigator, Concierge) in its insurance cloud platform, with AI tooling cutting migration times 30-50%.",
+   "quote": "We have seen significantly improved project velocity, leveraging the AI tooling we've developed, 30% to 50% faster technical migrations and, in some cases, 30% improvements in net new implementations.",
+   "metric": "30%-50% faster technical migrations; 30% improvement in net new implementations",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "PATH",
+   "company": "UiPath, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "UiPath embeds AI agents, Cartographer, and coding agents into its automation platform sold to enterprise customers.",
+   "quote": "AI was part of 17 of our top 20 deals. This is driven by long-standing customers who are expanding across our platforms.",
+   "metric": "AI was part of 17 of top 20 deals",
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "ULTA",
+   "company": "Ulta Beauty, Inc.",
+   "category": "revenue",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Ulta Beauty scales its on-site AI shopping agent and ChatGPT plugin to increase conversion and lead in AI-enabled commerce.",
+   "quote": "we continue to scale Ulta AI, our on-site shopping agent. Together, these efforts are increasing conversion and positioning Ulta Beauty to lead in the next generation and AI enabled commerce.",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "VEEV",
+   "company": "Veeva Systems, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Veeva embeds AI in products sold to pharma customers: Vault AI for application users and Falcon for agentic labor in MLR and Clinical.",
+   "quote": "Vault AI is to help our users use the Vault applications. Falcon, that's something brand new for us. That's agentic labor. And that's completely different.",
    "metric": null,
    "event_date": "2026-12-03"
   }

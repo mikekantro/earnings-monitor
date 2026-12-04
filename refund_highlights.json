@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:14:50.894775",
+ "generated": "2026-12-04T22:09:57.243821",
  "window": [
   "2026-07-15",
   "2026-12-04"
@@ -196,18 +196,6 @@
    "quote_receiving": "$0.06 from tariff refunds",
    "quote_customers": "",
    "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "COO",
-   "company": "The Cooper Cos., Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "approximately $0.03 EPS",
-   "headline": "Cooper Cos. received tariff refunds adding ~$0.03 to non-GAAP EPS in Q3; lower refunds expected in Q4.",
-   "quote_receiving": "Non-GAAP EPS increased 4% to $1.15, including approximately $0.03 from tariff refunds",
-   "quote_customers": "",
-   "event_date": "2026-09-09"
   },
   {
    "ticker": "AZO",
