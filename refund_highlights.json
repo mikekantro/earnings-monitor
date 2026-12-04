@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T16:49:37.779690",
+ "generated": "2026-12-04T04:14:50.894775",
  "window": [
   "2026-07-15",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "highlights": [
   {
@@ -88,18 +88,6 @@
    "quote_receiving": "where we have potential, we are pursuing recoveries for selected tariffs like everybody else",
    "quote_customers": "",
    "event_date": "2026-08-20"
-  },
-  {
-   "ticker": "DG",
-   "company": "Dollar General Corp.",
-   "receiving": true,
-   "to_customers": true,
-   "disposition": "invest_in_price",
-   "amount": null,
-   "headline": "Dollar General received tariff refund payments in Q2, reinvesting substantial portion in lower prices, promotions, and customer-facing initiatives.",
-   "quote_receiving": "we also received tariff refund payments during the quarter and reinvested a substantial portion, primarily to further enhance the overall value proposition for our customers",
-   "quote_customers": "we delivered additional savings through both targeted promotional activities, particularly around the important summer holidays and lower everyday prices",
-   "event_date": "2026-08-27"
   },
   {
    "ticker": "BRC",
@@ -2116,6 +2104,18 @@
    "quote_receiving": "approximately $50 million of refunds on tariffs previously paid, which is not even half of the incremental IEEPA tariff expense this year",
    "quote_customers": "",
    "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "DG",
+   "company": "Dollar General Corp.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "invest_in_price",
+   "amount": null,
+   "headline": "Dollar General received tariff refunds in Q3; net impact on operating margin was essentially neutral after reinvestment primarily in customer value initiatives.",
+   "quote_receiving": "This increase was primarily attributable to a lower LIFO provision, tariff refunds and lower damages, partially offset by increases in transportation costs and markdowns.",
+   "quote_customers": "",
+   "event_date": "2026-12-03"
   }
  ]
 }

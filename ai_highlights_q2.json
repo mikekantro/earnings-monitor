@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T16:49:40.024927",
+ "generated": "2026-12-04T04:15:30.809985",
  "window": [
   "2026-07-15",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "highlights": [
   {
@@ -232,18 +232,6 @@
    "quote": "we showcased the fully autonomous, long-running design verification agent that can orchestrate the entire chip verification cycle and deliver up to 50x faster time to validated RTL",
    "metric": "50x faster time to validated RTL; 40% reduction in debug cycle time; 30+ active customer engagements",
    "event_date": "2026-08-26"
-  },
-  {
-   "ticker": "DG",
-   "company": "Dollar General Corp.",
-   "category": "efficiency",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Dollar General building Agentic AI operating systems to optimize workflows and improve enterprise productivity.",
-   "quote": "we are building Agentic operating systems for the enterprise, focused on reshaping and optimizing our workflows to improve productivity throughout the organization.",
-   "metric": null,
-   "event_date": "2026-08-27"
   },
   {
    "ticker": "ULTA",
@@ -568,18 +556,6 @@
    "quote": "we've seen, you know, the cohort relative to those that early on had not adopted, now, it's widely adopted throughout the organization. An improvement in both volume and yield.",
    "metric": "5x improvement sequentially in terms of the output of that tool from Q1 to Q2",
    "event_date": "2026-08-11"
-  },
-  {
-   "ticker": "SAIC",
-   "company": "Science Applications International Corp.",
-   "category": "efficiency",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "SAIC deploying Agentic AI tools under Project ORBIT to scale capacity without adding headcount",
-   "quote": "Agentic AI tools can scale capacity without adding head count, whether it's training air traffic controllers or generating actionable intelligence.",
-   "metric": null,
-   "event_date": "2026-08-31"
   },
   {
    "ticker": "SDGR",
@@ -7792,6 +7768,42 @@
    "quote": "agentic search for engagement has also slowed in the same timeframe",
    "metric": null,
    "event_date": "2026-12-02"
+  },
+  {
+   "ticker": "BF.B",
+   "company": "Brown-Forman Corp.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Brown-Forman uses AI to improve advertising spend efficiency, maintaining investment levels while extracting more value.",
+   "quote": "we are utilizing AI and other things to really take advantage of the leverage opportunities and make our spend more efficient, which allows us to keep our spend at the recent historical levels",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "DG",
+   "company": "Dollar General Corp.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Dollar General building agentic AI operating system to optimize enterprise workflows and improve productivity.",
+   "quote": "we are building agentic operating system for the enterprise, which are focused on reshaping and optimizing our workflows to improve productivity throughout the organization.",
+   "metric": null,
+   "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "SAIC",
+   "company": "Science Applications International Corp.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "SAIC replacing legacy manual processes with secure agentic workflows to lower delivery costs and free cleared engineering talent",
+   "quote": "We're evolving this footprint by replacing legacy manual processes with secure agentic workflows. This lowers delivery costs, frees up cleared engineering talent",
+   "metric": null,
+   "event_date": "2026-12-03"
   }
  ]
 }
