@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:46:05.175104",
+ "generated": "2026-12-08T04:51:54.047541",
  "window": [
   "2026-07-15",
   "2026-12-08"
@@ -46,16 +46,6 @@
    "event_date": "2026-09-03"
   },
   {
-   "ticker": "COHR",
-   "company": "Coherent Corp.",
-   "channel": "equipment_components",
-   "quote": "Our broad photonic technology platform is foundational to the performance and scalability of AI data centers. AI runs on compute, but it scales on optical connectivity. Coherent is at the center of an extraordinary expansion in optical networking infrastructure, driven by the rapid growth of AI ... Our Datacenter and Communications segment continues to be the primary driver of our growth and accounted for 79% of total company revenue in fiscal Q4. Segment revenue increased 40% for full year fiscal 2026.",
-   "metric": "Datacenter and Communications segment revenue increased 40% for full year fiscal 2026; Q4 segment revenue growth accelerated to 59% year-over-year",
-   "direction": "accelerating",
-   "headline": "Coherent Corp. cites AI data-center optical networking infrastructure expansion as primary driver of 40% segment revenue growth and accelerating momentum in fiscal 2026.",
-   "event_date": "2026-08-12"
-  },
-  {
    "ticker": "EQT",
    "company": "EQT Corp.",
    "channel": "power_energy",
@@ -74,16 +64,6 @@
    "direction": "accelerating",
    "headline": "Insteel Industries cites data center-related project delays affecting shipments, expects acceleration in Q4 as a key growth driver for engineered structural mesh products.",
    "event_date": "2026-07-16"
-  },
-  {
-   "ticker": "LUMN",
-   "company": "Lumen Technologies, Inc. (Louisiana)",
-   "channel": "hyperscaler_platform",
-   "quote": "As enterprise moves to inference, the network is the bottleneck. It's not energy, it's not GPUs, it's the network. And we've just created the unlock to make all of that work in a much more efficient way.",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Lumen Technologies cites AI inference demand and hyperscaler infrastructure buildout as key driver of its network connectivity and PCF products.",
-   "event_date": "2026-09-10"
   },
   {
    "ticker": "ORCL",
@@ -106,26 +86,6 @@
    "event_date": "2026-07-29"
   },
   {
-   "ticker": "POWI",
-   "company": "Power Integrations, Inc.",
-   "channel": "equipment_components",
-   "quote": "Recent discussions with hyperscalers confirm that power continues to be a major challenge for them, and we're excited about the opportunities for Power Integrations' technology to be a key part of the solution. The biggest component of our projected $1 billion data center SAM is the main power path to the GPU ... we are working closely with customers to define and develop solutions using our unique 1250-volt GaN",
-   "metric": "$1 billion data center SAM",
-   "direction": "accelerating",
-   "headline": "Power Integrations cites $1B data center SAM opportunity driven by AI infrastructure power demands, with design activity underway for GPU main power path and auxiliary power solutions.",
-   "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "QCOM",
-   "company": "QUALCOMM, Inc.",
-   "channel": "equipment_components",
-   "quote": "we issue warrants against purchases of up to $60 billion from Amazon for data center products over the next 10 years ... this makes our number very high confidence. It also positions us for fiscal 2028 to deliver strong year-over-year growth",
-   "metric": "$60 billion in purchases over 10 years; $5 billion revenue in fiscal 2027; $15 billion target in fiscal 2029",
-   "direction": "accelerating",
-   "headline": "Qualcomm links hyperscaler AI-infrastructure demand\u2014via a $60B Amazon custom-silicon and optical-connectivity agreement plus engagements with Meta and others\u2014to its data-center revenue targets of $5B in FY2027 and $15B in FY2029.",
-   "event_date": "2026-09-08"
-  },
-  {
    "ticker": "RRC",
    "company": "Range Resources Corp.",
    "channel": "power_energy",
@@ -134,16 +94,6 @@
    "direction": "accelerating",
    "headline": "Range Resources cites in-basin power and data-center demand as a driver of future production growth and capacity planning in the Marcellus.",
    "event_date": "2026-07-22"
-  },
-  {
-   "ticker": "RUN",
-   "company": "Sunrun, Inc.",
-   "channel": "hyperscaler_platform",
-   "quote": "our large scale of dispatchable resources and development engine that is growing this fleet at a rapid pace is opening the doors to monetize these resources through utility partnerships, direct energy market participation, retail electricity providers, and large load users such as datacenter hyperscalers.",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Sunrun cites datacenter hyperscaler demand for its distributed power resources as a driver of monetization conversations and commercial opportunities.",
-   "event_date": "2026-08-05"
   },
   {
    "ticker": "RXO",
@@ -166,16 +116,6 @@
    "event_date": "2026-09-10"
   },
   {
-   "ticker": "SITM",
-   "company": "SiTime Corp.",
-   "channel": "equipment_components",
-   "quote": "we are in GPU, the TPU, the CPU. We are along with the switches, we're sitting next to the NIC cards, we're in the smart cables, we are in the pluggable optical modules. And the new generations of these products are moving fast ... the revenue opportunities are growing dramatically in that segment.",
-   "metric": "optical module business 'probably $0.5 billion for us' in a couple of years; SAM grown from ~$800M to ~$3B",
-   "direction": "accelerating",
-   "headline": "SiTime links AI-infrastructure demand\u2014GPUs, switches, NIC cards, optical modules, and hyperscaler deployments\u2014to rapidly growing revenue opportunities in its CED/data-center segment.",
-   "event_date": "2026-09-09"
-  },
-  {
    "ticker": "SNPS",
    "company": "Synopsys, Inc.",
    "channel": "equipment_components",
@@ -194,26 +134,6 @@
    "direction": "accelerating",
    "headline": "Toro cites data-center infrastructure buildout as a driver for underground construction and drilling demand, citing a Frederick, Maryland project example.",
    "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "VECO",
-   "company": "Veeco Instruments, Inc.",
-   "channel": "equipment_components",
-   "quote": "AI-driven investments are accelerating demand for enabling semiconductor technologies at an unprecedented pace. Veeco is uniquely positioned at the intersection of the fastest-growing segments of WFE, high-performance computing, advanced packaging and silicon photonics ... the accelerating investment in AI infrastructure and high-performance computing is driving a fundamental shift in leading edge enabling technologies.",
-   "metric": "$200 million in advanced packaging orders for wet processing and lithography systems",
-   "direction": "accelerating",
-   "headline": "Veeco Instruments cites accelerating AI infrastructure investment driving demand for its semiconductor equipment across high-performance computing, advanced packaging, and silicon photonics.",
-   "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "VIAV",
-   "company": "Viavi Solutions, Inc.",
-   "channel": "equipment_components",
-   "quote": "when you're doing these very big switches, you always ask yourself, what's the cost of failure that one of those port pairs doesn't work? Well, the cost of failure, you switch back. So, I mean, they test everything to the nth degree, making sure that everything leaves the factory, every connection works, and that requires significant investment in test infrastructure.",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Viavi Solutions cites growing test infrastructure demand from hyperscalers building optical circuit switches for data centers as a driver of its testing equipment sales.",
-   "event_date": "2026-08-17"
   },
   {
    "ticker": "PENG",
@@ -3624,6 +3544,106 @@
    "direction": "accelerating",
    "headline": "Argan cites electrification and data-center development driving high demand for power generation and infrastructure construction capabilities.",
    "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "AYI",
+   "company": "Acuity, Inc.",
+   "channel": "data_center_construction",
+   "quote": "Within our luminaires portfolio, we are introducing new products... In the fourth quarter, we expanded the BLT family from Lithonia Lighting with a purpose-built luminaire for data centers.",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Acuity Brands Lighting cited strong data-center demand in 2026 and introduced a purpose-built luminaire for data centers as part of its product vitality strategy.",
+   "event_date": "2026-10-01"
+  },
+  {
+   "ticker": "COHR",
+   "company": "Coherent Corp.",
+   "channel": "equipment_components",
+   "quote": "we view ourselves as the photonic leader in building out the datacenter. You can view us as the picks and shovels of the datacenter buildout, basically.",
+   "metric": "$2.4 billion in Q1, on track to do $3 billion per quarter in fiscal 2027 and $4 billion line of sight for 2028",
+   "direction": "accelerating",
+   "headline": "Coherent Corp. cites datacenter buildout and optical connectivity expansion as driver of rapid revenue growth in photonics equipment.",
+   "event_date": "2026-11-23"
+  },
+  {
+   "ticker": "LUMN",
+   "company": "Lumen Technologies, Inc.",
+   "channel": "networking_compute",
+   "quote": "new wavelength installs from AI companies in the last 12 months grew more than fivefold compared to the prior 12 month period and drove more than one-third of our new 400 gig wave installs",
+   "metric": "$13.5 billion cumulative PCF business; strategic sales up 30% year-over-year",
+   "direction": "accelerating",
+   "headline": "Lumen Technologies reports that AI-driven demand for high-capacity wavelength networking\u2014including hyperscaler private interconnect for AI model training\u2014drove a fivefold increase in AI-company wavelength installs and contributed to over $13.5 billion in cumulative PCF deals.",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "POWI",
+   "company": "Power Integrations, Inc.",
+   "channel": "data_center_construction",
+   "quote": "Our high-power gate drivers are an attractive solution for driving switching modules in silicon carbide-based SSTs, while GaN-based SSTs are an emerging application for our high-voltage GaN technology ... Attach rates of battery storage systems to data centers are projected to rise rapidly in the years ahead and we are well-positioned to capitalize with our successful high-power gate drivers.",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Power Integrations cites data-center energy infrastructure buildout (battery storage, solid-state transformers, 800-volt architectures) as driver of GaN and gate-driver demand and design wins.",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "PRGS",
+   "company": "Progress Software Corp.",
+   "channel": "equipment_components",
+   "quote": "As the infrastructure gets more complex, as they bring in more compute infrastructure to deal with AI workloads, all of this leads to additional capacity needs when it comes to our observability products or our security products",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Progress Software cites AI-driven compute infrastructure buildout as a driver of increased capacity demand for its infrastructure management and security products.",
+   "event_date": "2026-09-30"
+  },
+  {
+   "ticker": "QCOM",
+   "company": "QUALCOMM, Inc.",
+   "channel": "equipment_components",
+   "quote": "We needed to build those assets from mobile into, kind of, a higher performance compute to be able to get into the data center with that and connectivity.",
+   "metric": "$5 billion for the fiscal 2027",
+   "direction": "accelerating",
+   "headline": "Qualcomm cites AI-infrastructure demand (data center compute buildout) as a driver of its data center revenue growth, projecting $5B in fiscal 2027 revenue from hyperscaler engagements.",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "RUN",
+   "company": "Sunrun, Inc.",
+   "channel": "power_energy",
+   "quote": "Sunrun can deliver the speed-to-power solutions America needs to support AI growth, while strengthening energy affordability and reliability, and creating new economic opportunities for customers and communities across the country.",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Sunrun cites AI growth as a demand driver for its distributed power and energy infrastructure solutions.",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "SNX",
+   "company": "TD SYNNEX Corp.",
+   "channel": "equipment_components",
+   "quote": "One area we are particularly encouraged by is the growing number of enterprises moving from AI experimentation towards production scale, centralized AI factory deployments. This quarter, TD SYNNEX and Mark III Systems signed an agreement to support NVIDIA AI factory powered by Vera Rubin NVL72 systems.",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "TD SYNNEX Distribution cites accelerating enterprise AI factory deployments as a driver of data center infrastructure demand and channel growth.",
+   "event_date": "2026-09-24"
+  },
+  {
+   "ticker": "VECO",
+   "company": "Veeco Instruments, Inc.",
+   "channel": "equipment_components",
+   "quote": "AI infrastructure investment is driving a broad wave of technology transitions, including more advanced logic and memory architectures, greater packaging complexity and increasing requirements for high-speed optical connectivity. These trends are creating significant tailwinds across our differentiated portfolio of ion beam deposition, annealing, advanced packaging and epitaxy technologies.",
+   "metric": "Path to exceed $1 billion in revenue for the full year 2027",
+   "direction": "accelerating",
+   "headline": "Veeco Instruments cites AI-infrastructure-driven semiconductor technology transitions as a driver of demand for its equipment across logic, memory, packaging, and photonics.",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "WOR",
+   "company": "Worthington Enterprises, Inc.",
+   "channel": "equipment_components",
+   "quote": "we've got some really fantastic, purpose-built engineered solutions around the liquid cooling that goes into a lot of the new chipsets and the data center stuff ... these are the picks and the shovels that data centers are using to cool and to keep things running the way they're supposed to.",
+   "metric": "$13 million in Q1 of fiscal 2027; historically ASME tank market ~$200 million, data center market could be 10 times that in next few years",
+   "direction": "accelerating",
+   "headline": "Worthington Enterprises cites data-center liquid cooling demand as driver of ASME tank revenue growth, with Q1 FY2027 sales of $13 million and expectations of sequential growth through fiscal 2027.",
+   "event_date": "2026-11-12"
   }
  ]
 }

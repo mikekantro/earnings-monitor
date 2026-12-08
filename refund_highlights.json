@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:46:02.333540",
+ "generated": "2026-12-08T04:46:53.832525",
  "window": [
   "2026-07-15",
   "2026-12-08"
@@ -52,30 +52,6 @@
    "quote_receiving": "this repayment scheme was mandated by the Court of International Trade. And at the end of June, the Trump administration appealed that ruling, so the adjudication of the legality of the IEEPA tariffs has a long way to run.",
    "quote_customers": "",
    "event_date": "2026-07-16"
-  },
-  {
-   "ticker": "MSI",
-   "company": "Motorola Solutions, Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$60 million",
-   "headline": "Motorola Solutions received $60M IEEPA tariff refunds in Q2, adding $0.25 to non-GAAP EPS; no pass-through to customers mentioned.",
-   "quote_receiving": "a $60 million benefit from the IEEPA refunds recorded during the quarter",
-   "quote_customers": "",
-   "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "SCHL",
-   "company": "Scholastic Corp.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": null,
-   "headline": "Scholastic received tariff-related refunds in fiscal 2026 that reduced tariff costs; does not expect material refunds in fiscal 2027.",
-   "quote_receiving": "reduce tariff-related costs versus our initial estimate through targeted mitigation actions and refunds received during the year, as well as the suspension of tariffs earlier than initially assumed.",
-   "quote_customers": "",
-   "event_date": "2026-07-23"
   },
   {
    "ticker": "NDSN",
@@ -150,18 +126,6 @@
    "event_date": "2026-09-03"
   },
   {
-   "ticker": "NVST",
-   "company": "Envista Holdings Corp.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$13 million",
-   "headline": "Envista received $13M in IEEPA tariff refunds in Q2 2026, boosting free cash flow but excluded from adjusted earnings.",
-   "quote_receiving": "the $13 million recovery related to IEEPA tariffs paid in 2025",
-   "quote_customers": "",
-   "event_date": "2026-08-05"
-  },
-  {
    "ticker": "OLLI",
    "company": "Ollie's Bargain Outlet Holdings, Inc.",
    "receiving": true,
@@ -196,18 +160,6 @@
    "quote_receiving": "$0.06 from tariff refunds",
    "quote_customers": "",
    "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "AZO",
-   "company": "AutoZone, Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$96 million",
-   "headline": "AutoZone received $96 million in IEEPA tariff refunds in Q4 FY2026, boosting EPS by $4.43 and gross margin by ~76 basis points.",
-   "quote_receiving": "we saw a $96 million or $4.43 a share benefit from the refunds of IEEPA tariffs",
-   "quote_customers": "",
-   "event_date": "2026-09-22"
   },
   {
    "ticker": "MKC",
@@ -2104,6 +2056,78 @@
    "quote_receiving": "This increase was primarily attributable to a lower LIFO provision, tariff refunds and lower damages, partially offset by increases in transportation costs and markdowns.",
    "quote_customers": "",
    "event_date": "2026-12-03"
+  },
+  {
+   "ticker": "AYI",
+   "company": "Acuity, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$45 million",
+   "headline": "Acuity received $45M in tariff refunds in Q4 fiscal 2026 ($32M ABL, $13M AIS); both adjusted out of results.",
+   "quote_receiving": "This quarter, we received $32 million in tariff refunds and had a $15 million special charge that resulted from certain actions related to productivity improvements",
+   "quote_customers": "",
+   "event_date": "2026-10-01"
+  },
+  {
+   "ticker": "BROS",
+   "company": "Dutch Bros, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$4 million",
+   "headline": "Dutch Bros collected approximately $4 million in tariff refunds in Q3 2026, benefiting beverage, food and packaging costs by ~30 bps.",
+   "quote_receiving": "primarily driven by the collection of approximately $4 million in tariff refunds, partially offset by the costs associated with the new food program.",
+   "quote_customers": "",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "CAVA",
+   "company": "Cava Group, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": null,
+   "headline": "Cava recovered some tariff costs in Q3 2026, benefiting food, beverage and packaging costs by ~10 basis points vs prior year.",
+   "quote_receiving": "we were successful in identifying opportunities to recover some of those tariffs and the third quarter reflects some of that benefit in the quarter itself",
+   "quote_customers": "",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "ELF",
+   "company": "e.l.f. Beauty, Inc.",
+   "receiving": true,
+   "to_customers": true,
+   "disposition": "invest_in_price",
+   "amount": "$52 million",
+   "headline": "e.l.f. Beauty received $52M in tariff refunds in H1 fiscal 2027, reinvesting via lower prices on a subset of SKUs and increased marketing.",
+   "quote_receiving": "our outlook assumes we fully reinvest the $52 million of tariff refunds received in the first half through lower prices on a subset of our portfolio and increased marketing investments",
+   "quote_customers": "we are taking the $52 million that we've gotten from tariff refunds and we've invested a portion of that into pricing",
+   "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "MSI",
+   "company": "Motorola Solutions, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$75 million",
+   "headline": "Motorola Solutions notes it will not have a repeat of a $75 million tariff refund in the coming year.",
+   "quote_receiving": "we don't have a repeat $75 million tariff refund either",
+   "quote_customers": "",
+   "event_date": "2026-12-01"
+  },
+  {
+   "ticker": "NVST",
+   "company": "Envista Holdings Corp.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$16 million",
+   "headline": "Envista received ~$16M in IEEPA tariff refunds in Q3 2025, covering essentially all IEEPA tariffs paid in 2025.",
+   "quote_receiving": "Q3 free cash flow was $63 million, including roughly $16 million in tariff refunds, offset by $14 million of net CapEx. We have now received refunds for essentially all IEEPA tariffs paid in 2025",
+   "quote_customers": "",
+   "event_date": "2026-11-04"
   }
  ]
 }
