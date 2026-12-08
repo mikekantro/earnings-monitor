@@ -1,20 +1,49 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-25T00:00:00Z",
-  "2026-12-07T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-08T23:59:59Z"
  ],
  "universe": 1506,
  "raw_events": 0,
- "unique": 30,
+ "unique": 106,
  "transcripts_probe": "200",
- "fallback_events": 30,
- "targeted": {},
+ "fallback_events": 106,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    50
+   ],
+   [
+    150,
+    41
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ALGT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8969373', 'primaryIds': ['0088V7-E', 'ALGT-US'], 'allIds': ['0088V7-E', 'ALGT-US'], 'reportId': '3574368', 'eventId': '1204547660', 'eventDate': '2026-12-07', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Allegiant Travel Co.(ALGT-US), Investor Day, 7-December-2026 12:00 PM ET', 'storyDateTime': '2026-12-07T16:42:18Z', 'uploadDateTime': '2026-12-07T16:41:35Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'LN:EN', 'DT:AN_GEN', 'DT:CORP', 'DT:"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8969373', 'primaryIds': ['0088V7-E', 'ALGT-US'], 'allIds': ['0088V7-E', 'ALGT-US'], 'reportId': '3574368', 'eventId': '1204547660', 'eventDate': '2026-12-07', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Allegiant Travel Co.(ALGT-US), Investor Day, 7-December-2026 12:00 PM ET', 'storyDateTime': '2026-12-07T16:42:18Z', 'uploadDateTime': '2026-12-07T16:41:35Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'LN:EN', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/",
+  "empty_doc_rows": 80
+ },
  "errors": [
   "calendar 403 x16"
  ],
- "already_scored": 30,
- "to_process": 0,
+ "already_scored": 35,
+ "to_process": 71,
  "no_transcript": 0,
- "scored": 0
+ "scored": 71
 }

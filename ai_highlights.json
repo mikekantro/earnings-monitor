@@ -6389,7 +6389,313 @@
    "quote": "we continue to scale Ulta AI, our on-site shopping agent. Together, these efforts are increasing conversion and positioning Ulta Beauty to lead in the next generation and AI enabled commerce.",
    "metric": null,
    "event_date": "2026-12-04"
+  },
+  {
+   "ticker": "SDGR",
+   "company": "Schr\u00f6dinger, Inc.",
+   "category": "efficiency",
+   "headline": "Schr\u00f6dinger's agentic AI co-scientist Bunsen now handles ~80% of internal high-throughput calculations on its compute cluster.",
+   "quote": "Within Schr\u00f6dinger, Bunsen has rapidly become the primary interface for discovery workflows and now handles approximately 80% of our high throughput calculations on our internal compute cluster.",
+   "metric": "~80% of high-throughput calculations",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "BIO",
+   "company": "Bio-Rad Laboratories, Inc.",
+   "category": "product",
+   "headline": "Bio-Rad launched ChemiDoc Pro imaging system with an AI-trained analytical algorithm for Western blot image analysis.",
+   "quote": "Its analytical algorithm was developed using AI trained on thousands of Western blot images with the objective of improving the consistency and reliability of image analysis and image interpretation.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "MTN",
+   "company": "Vail Resorts, Inc.",
+   "category": "efficiency",
+   "headline": "Vail Resorts deploying AI in corporate functions for efficiency and developing a virtual concierge AI agent for guests.",
+   "quote": "we do see a huge opportunity to bring AI into a lot of the kind of behind the scenes work that we do in many corporate functions and other areas, where there's an opportunity for us to gain efficiency",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "PAYX",
+   "company": "Paychex, Inc.",
+   "category": "efficiency",
+   "headline": "Paychex WISE AI engine increased automated payroll processing by ~20% and prevented ~90% of payroll errors in pilot",
+   "quote": "WISE agentic payroll continues to enhance operational efficiency, increasing automated payroll processing by nearly 20% from January through August",
+   "metric": "~20% increase in automated payroll processing; ~90% of payroll errors prevented",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "LZ",
+   "company": "LegalZoom.com, Inc.",
+   "category": "revenue",
+   "headline": "LegalZoom uses AI integrations (Claude, ChatGPT) for Virtual Mail and AI channels driving higher-converting traffic",
+   "quote": "customers can now manage their physical mail through LegalZoom Virtual Mail integrations in Claude and ChatGPT, asking what has arrived, finding tax and financial documents",
+   "metric": "Traffic from AI platforms grew almost 50% quarter-over-quarter",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "PRGS",
+   "company": "Progress Software Corp.",
+   "category": "product",
+   "headline": "Progress Software embeds AI capabilities in its data platform products, including agentic RAG, intelligent decisioning, and AI-powered workflows sold to customers.",
+   "quote": "Progress already provides critical elements of the AI-enabled data architecture, including ontology management, unstructured data management, semantic analysis, agentic RAG, intelligent decisioning and AI-powered automated workflows.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "AYI",
+   "company": "Acuity, Inc.",
+   "category": "efficiency",
+   "headline": "Acuity redesigning core processes using agentic AI and LLMs to boost associate productivity and scale expertise.",
+   "quote": "We are increasing associate productivity through LLMs and agentic workflow development so that our associates can spend more time applying judgment and creating value.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "HUBS",
+   "company": "HubSpot, Inc.",
+   "category": "product",
+   "headline": "HubSpot embeds AI agents and Breeze Assistant in its platform, delivering outcomes like 2M support resolutions and 76% more qualified leads.",
+   "quote": "customers using prospecting agent are seeing 76% more qualified leads and 80% more meetings than those who don't.",
+   "metric": "2 million support issues resolved in Q3; monthly credit consumption up 2.5x YTD; agentic actions up 5x YTD",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "CNXC",
+   "company": "Concentrix Corp.",
+   "category": "product",
+   "headline": "Concentrix deploys iX Suite AI platform driving $1.3B net revenue from traditional service compression and 30+ bps margin expansion",
+   "quote": "$1.3 billion of net revenue resulting from the compression of our traditional services using our iX Suite AI platform",
+   "metric": "30 bps margin expansion year-over-year; 63% QoQ growth in net new logo sales involving AI",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "MSI",
+   "company": "Motorola Solutions, Inc.",
+   "category": "product",
+   "headline": "Motorola Solutions embeds 'Assist AI' across its public safety workflow products, integrating 911, CAD, body cameras, and radios.",
+   "quote": "our purpose-built Assist AI amplifies the integration across these technologies, streamlining the end-to-end emergency workflow from incoming 911 calls, all the way through case closure.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "FICO",
+   "company": "Fair Isaac Corp.",
+   "category": "efficiency",
+   "headline": "FICO using AI-driven efficiencies in FICO Platform and AI tools to boost workforce productivity, contributing to restructuring of Professional Services roles.",
+   "quote": "investing in AI tools that make our teams more productive",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "DAVE",
+   "company": "Dave, Inc.",
+   "category": "efficiency",
+   "headline": "Dave uses AI to generate ad creative at scale, reducing production time from months to seconds.",
+   "quote": "AI is able to create tens of thousands of creators within minutes... previously, it took us several months to make one ad, and now we can make ads within a matter of seconds",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "CRVL",
+   "company": "CorVel Corp.",
+   "category": "efficiency",
+   "headline": "CorVel deploys AI-assisted claims summarization embedded in adjuster workflows to reduce manual activity and boost capacity.",
+   "quote": "AI-assisted claims summarization has been deployed and replaced claims adjusters, with additional capabilities under development to support plans of action, reserve analysis, claim documentation, and communication summaries.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "NWSA",
+   "company": "News Corp.",
+   "category": "efficiency",
+   "headline": "Realtor.com credited AI integration with converting revenue growth into meaningful bottom line expansion.",
+   "quote": "Damian and the team have exhibited exceptional discipline in their operational focus and AI integration, and that approach has converted revenue growth into meaningful bottom line expansion.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "APP",
+   "company": "Applovin Corp.",
+   "category": "revenue",
+   "headline": "AppLovin's next-gen AI models drove 55% YoY revenue growth, with gaming up ~50% YoY on partial rollout.",
+   "quote": "we partially rolled out the next generation of our models, built on the architectural changes I described last quarter. Performance was strong, advertisers saw more spend deploying profitably",
+   "metric": "55% YoY revenue growth; gaming up ~50% YoY",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "EXPE",
+   "company": "Expedia Group, Inc.",
+   "category": "efficiency",
+   "headline": "Expedia uses AI in marketing, servicing, and product dev; agentic voice on Vrbo resolves 15%+ of inbound contacts",
+   "quote": "in servicing, we released our agentic voice experience on Vrbo, and already in the first two months, it's effectively resolving over 15% of inbound contacts, driving higher satisfaction scores at a lower cost",
+   "metric": "15% of inbound contacts resolved",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "NVST",
+   "company": "Envista Holdings Corp.",
+   "category": "product",
+   "headline": "Envista launches AI-assisted canal segmentation in new Endo Module for DTX Studio dental software product",
+   "quote": "This module uses AI-assisted canal segmentation to identify and characterize precise tooth anatomy. Resulting insights help customers with clinical decision-making, treatment planning, and patient communications.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "SEZL",
+   "company": "Sezzle, Inc.",
+   "category": "efficiency",
+   "headline": "Sezzle reports AI handles 40% of support contacts without humans; engineering output up 43% YoY with AI; AI cost per unit down 27%",
+   "quote": "40% of support contacts now end with our AI agent without requiring any human involvement and we're seeing strong consumer satisfaction from those interactions",
+   "metric": "40% of support contacts resolved by AI; 43% YoY increase in code changes per engineer; AI costs per unit of work down 27% sequentially",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "WOR",
+   "company": "Worthington Enterprises, Inc.",
+   "category": "efficiency",
+   "headline": "Worthington Enterprises using AI-enabled tools alongside automation to improve productivity",
+   "quote": "We're also continuing to improve productivity through automation, AI-enabled tools and other transformation initiatives.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "MLKN",
+   "company": "MillerKnoll, Inc.",
+   "category": "efficiency",
+   "headline": "MillerKnoll adapting marketing strategy to AI search shifts, evolving digital roadmap to optimize traffic from AI-driven search.",
+   "quote": "moving very quickly to evolve our digital product roadmap and our brand marketing strategies to ensure that we get the best results we can out of AI search",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "VCYT",
+   "company": "Veracyte, Inc.",
+   "category": "product",
+   "headline": "Veracyte developing DPAI algorithm combining molecular and digital pathology AI insights for prostate cancer care.",
+   "quote": "DPAI represents another opportunity to build on this strategy by bringing molecular and digital pathology insights together to better inform prostate cancer care.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "PAYC",
+   "company": "Paycom Software, Inc.",
+   "category": "product",
+   "headline": "Paycom's AI solution IWant usage up 65% YoY; Forrester cites 400%+ ROI and thousands of hours saved for clients",
+   "quote": "IWant usage is up approximately 65% today versus the end of 2025. Our AI is creating meaningful value for our clients and without any incremental cost to them.",
+   "metric": "65% usage growth; >400% ROI per Forrester; saves 3,600 employee hours, 600 manager hours, 60 executive hours annually",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "LOPE",
+   "company": "Grand Canyon Education, Inc.",
+   "category": "efficiency",
+   "headline": "GCE working with Meta and AI companies to adapt lead generation and enrollment marketing strategies.",
+   "quote": "We're working really hard with Meta and with other AI companies and we're starting to \u2013 we're not going to talk a lot about exactly what we're doing because I think it's pretty creative.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "PRSU",
+   "company": "Pursuit Attractions & Hospitality, Inc.",
+   "category": "revenue",
+   "headline": "Pursuit launching new pursuit.com website optimized for AI discovery to drive direct bookings and cross-selling",
+   "quote": "It's mobile-first, optimized for modern search and AI discovery, and makes it easier to build itineraries, combine stays and experiences, and book directly in one checkout.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "ELF",
+   "company": "e.l.f. Beauty, Inc.",
+   "category": "efficiency",
+   "headline": "e.l.f. Beauty plans cash investment in AI and automation as part of technology spending priorities.",
+   "quote": "We expect our cash priorities to support the growth of all of our brands, technology investment, including AI and automation, as well as investment in infrastructure",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "COST",
+   "company": "Costco Wholesale Corp.",
+   "category": "revenue",
+   "headline": "Costco reports triple-digit growth in site traffic from AI search for second consecutive quarter, with highest conversion rate of all traffic sources.",
+   "quote": "Traffic to our site from AI search grew triple digits for the second consecutive quarter and continues to show the highest conversion rate of all site traffic.",
+   "metric": "triple-digit growth in AI search traffic (two consecutive quarters)",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "RELY",
+   "company": "Remitly Global, Inc.",
+   "category": "efficiency",
+   "headline": "Remitly uses AI/ML for fraud detection, pricing, engineering, and support; virtual agent cut handling time 22%; token costs down 55%",
+   "quote": "the widespread use of AI internally, which has driven significant improvement in operating efficiency, particularly in fraud detection, engineering and other support functions.",
+   "metric": "22% reduction in average handling time; 55% reduction in per token costs in Q3",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "SNX",
+   "company": "TD SYNNEX Corp.",
+   "category": "revenue",
+   "headline": "TD SYNNEX embeds AI agents in digital platforms PartnerFirst and Digital Bridge to help customers identify opportunities and simplify purchasing.",
+   "quote": "Through solutions such as PartnerFirst and Digital Bridge, enhanced with AI agents embedded throughout the customer experience, we help customers identify opportunities, simplify purchasing decisions",
+   "metric": "nearly twice the pace of similar customers",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "WU",
+   "company": "The Western Union Co.",
+   "category": "efficiency",
+   "headline": "Western Union implemented AI in treasury, customer care, HR, and tech engineering to cut costs and reduce manual effort.",
+   "quote": "we have successfully implemented AI in our treasury funding operations, our customer care Q&A function, HR support, and in technology engineering, improving performance, and reducing manual effort.",
+   "metric": "$80M in run-rate operating expense savings (AI cited as a contributor)",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "QNST",
+   "company": "QuinStreet, Inc.",
+   "category": "efficiency",
+   "headline": "QuinStreet applies AI across its business to improve productivity and impact, with more applications planned.",
+   "quote": "We are applying AI across our business to improve productivity and impact with impressive results, and we foresee much, much more to come.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "MCK",
+   "company": "McKesson Corp.",
+   "category": "efficiency",
+   "headline": "McKesson cites investments in robotic process automation and large language models/AI as driving operating leverage gains.",
+   "quote": "years of investment in technologies, whether that's physical distribution, or robotic process automation, or now large language models and AI that are translating from the gross profit leverage ratios",
+   "metric": "150 bps operating leverage",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "DLX",
+   "company": "Deluxe Corp.",
+   "category": "product",
+   "headline": "Deluxe's Data segment uses AI-supported data analytics and marketing offerings, driving 15.4% revenue growth in Q3.",
+   "quote": "continuing to reflect the demonstrated strength of our AI-supported data analytics and marketing offerings and continued demand from customers across verticals",
+   "metric": "15.4% revenue growth in Data segment Q3",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "GTM",
+   "company": "ZoomInfo Technologies, Inc.",
+   "category": "product",
+   "headline": "ZoomInfo launches GTM One platform with multi-player go-to-market AI agents for sales, marketing and operations teams.",
+   "quote": "GTM One, which launches this quarter and introduces the market to real, multi-player go-to-market AI, one platform where sales, marketing and operations run on the same data and context, with agents that work across all of it.",
+   "metric": null,
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "CPAY",
+   "company": "Corpay, Inc.",
+   "category": "efficiency",
+   "headline": "Corpay uses AI conversational assistants, IT productivity tools, and a proprietary 'super dealer clone' agent for cross-border hedging recommendations.",
+   "quote": "we've developed some really cool proprietary AI agents. I'll call out one, our super dealer clone in our cross-border business. It analyzes and recommends hedging solutions across our global client base",
+   "metric": null,
+   "event_date": "2026-12-08"
   }
  ],
- "updated": "2026-12-04T05:55:15"
+ "updated": "2026-12-08T04:44:37"
 }
