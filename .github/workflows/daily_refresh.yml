@@ -129,6 +129,17 @@ jobs:
             echo "published $f"
           done
 
+      - name: Publish data to Strategy Portal (S3)
+        if: ${{ !cancelled() && steps.commitpush.outcome == 'success' }}
+        shell: bash
+        run: |
+          for f in docs/research/data/*.json; do
+            python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$f"
+            aws s3 cp "$f" "s3://strat-portal-web/site/insights/earnings-intelligence/data/$(basename "$f")" \
+              --content-type "application/json" --cache-control "max-age=60" --only-show-errors
+            echo "published $f"
+          done
+
       - name: Email owner if the run failed
         if: failure()
         continue-on-error: true

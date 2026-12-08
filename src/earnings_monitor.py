@@ -769,38 +769,11 @@ EMAIL_TEMPLATE = """<!DOCTYPE html>
 
 
 # ── Earnings PMI Scoring System ───────────────────────────────────────────────
-PMI_SCORE_PROMPT = """You are a macro economist scoring an earnings report for a PMI-style indicator.
-
-Score this company's earnings report across 6 macro sub-indices, each from 0 to 100.
-50 = neutral, >50 = expansionary/positive, <50 = contractionary/negative.
-
-Sub-indices to score:
-1. NEW_ORDERS: Forward guidance strength, bookings, backlog, demand pipeline
-2. OUTPUT: Revenue beat/miss vs expectations, volume growth vs prior year
-3. EMPLOYMENT: Hiring trends, headcount changes, wage/labor cost commentary
-4. PRICES: Pricing power, margin direction, ability to pass through input costs
-5. SUPPLY_CHAINS: Inventory levels, lead times, supplier commentary, logistics
-6. DEMAND_BREADTH: Geographic demand signals — US, China, Europe, emerging markets
-
-Also provide:
-- COMPOSITE: Weighted average (New Orders 30%, Output 25%, Employment 15%, Prices 15%, Supply 10%, Breadth 5%)
-- SECTOR: The company's primary sector (e.g. Technology, Financials, Consumer Discretionary, Industrials, Healthcare, Energy, Materials, Utilities, Real Estate, Communication Services, Consumer Staples)
-- CONFIDENCE: Your confidence in this scoring 1-3 (1=low data, 2=moderate, 3=high)
-- KEY_SIGNAL: One sentence describing the single most important macro signal from this report
-
-Respond ONLY with valid JSON, no other text:
-{
-  "new_orders": 0-100,
-  "output": 0-100,
-  "employment": 0-100,
-  "prices": 0-100,
-  "supply_chains": 0-100,
-  "demand_breadth": 0-100,
-  "composite": 0-100,
-  "sector": "string",
-  "confidence": 1-3,
-  "key_signal": "string"
-}"""
+# The rubric lives in src/pmi_prompt.py so the dashboard builder can publish exactly
+# what the model is told (definitions and weights).
+import sys as _sys_pp
+_sys_pp.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pmi_prompt import PMI_SCORE_PROMPT
 
 
 def score_earnings(ticker: str, name: str, analysis_html: str,
@@ -835,6 +808,23 @@ SEC FILING EXCERPT:
         # Strip markdown code fences if present
         raw = re.sub(r"```json|```", "", raw).strip()
         scores = json.loads(raw)
+        # The composite is computed here from the six sub-indexes (same weights as the
+        # prompt); the model's own arithmetic drifts by a point or more. Its figure is
+        # kept as composite_model. Keep in step with scripts/pmi_calc.py.
+        _W = {"new_orders": 0.30, "output": 0.25, "employment": 0.15,
+              "prices": 0.15, "supply_chains": 0.10, "demand_breadth": 0.05}
+        _num = _den = 0.0; _n = 0
+        for _k, _w in _W.items():
+            _v = scores.get(_k)
+            if isinstance(_v, str):
+                try: _v = scores[_k] = float(_v) if "." in _v else int(_v)
+                except ValueError: _v = None
+            if isinstance(_v, (int, float)) and not isinstance(_v, bool):
+                _num += _w * _v; _den += _w; _n += 1
+        if _n >= 4:
+            if isinstance(scores.get("composite"), (int, float)):
+                scores["composite_model"] = scores["composite"]
+            scores["composite"] = int(_num / _den + 0.5)
         scores["ticker"] = ticker
         scores["name"]   = name
         scores["date"]   = date.today().isoformat()
