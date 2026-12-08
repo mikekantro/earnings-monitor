@@ -6695,7 +6695,25 @@
    "quote": "we've developed some really cool proprietary AI agents. I'll call out one, our super dealer clone in our cross-border business. It analyzes and recommends hedging solutions across our global client base",
    "metric": null,
    "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "WLY",
+   "company": "John Wiley & Sons, Inc.",
+   "category": "revenue",
+   "headline": "Wiley raises full-year AI revenue projection to $60M, driven by content licensing and AI platforms like Scholar Gateway and Applied Research Intelligence.",
+   "quote": "AI revenue was $26 million in the quarter and $40 million for the first half, enabling us to raise our full year AI revenue projection to $60 million.",
+   "metric": "$60M full-year AI revenue projection; $150M+ AI revenue since 2024",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "UNFI",
+   "company": "United Natural Foods, Inc.",
+   "category": "efficiency",
+   "headline": "UNFI extends premium AI model access to one-third of corporate and sales staff to boost productivity; adds AI capabilities to supplier insights platform.",
+   "quote": "we have extended access to premium AI models across one third of our corporate associates and sales workforce. This is an important step towards simplifying work, improving productivity",
+   "metric": null,
+   "event_date": "2026-12-08"
   }
  ],
- "updated": "2026-12-08T04:44:37"
+ "updated": "2026-12-08T16:34:51"
 }
