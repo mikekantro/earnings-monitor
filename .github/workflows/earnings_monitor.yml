@@ -57,7 +57,8 @@ jobs:
           EMAIL_TO:           ${{ secrets.EMAIL_TO }}
           FACTSET_USERNAME:   ${{ secrets.FACTSET_USERNAME }}
           FACTSET_API_KEY:    ${{ secrets.FACTSET_API_KEY }}
-          DIGEST_START:       ${{ inputs.digest_start }}
+          # evening run sweeps the whole season for anyone missed earlier (outages, late transcripts)
+          DIGEST_START:       ${{ inputs.digest_start || (github.event.schedule == '7 18 * * 1-5' && '2026-09-15' || '') }}
           DIGEST_END:         ${{ inputs.digest_end }}
           SCORES_FILE:        ${{ inputs.scores_file }}
           SEASON_LABEL:       ${{ inputs.season_label }}
