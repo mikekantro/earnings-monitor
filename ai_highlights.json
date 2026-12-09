@@ -6713,7 +6713,25 @@
    "quote": "we have extended access to premium AI models across one third of our corporate associates and sales workforce. This is an important step towards simplifying work, improving productivity",
    "metric": null,
    "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "AVAV",
+   "company": "AeroVironment, Inc.",
+   "category": "efficiency",
+   "headline": "AeroVironment cites AI-RAD project execution improvements reducing R&D spend and notes Q3 ramp-up in AI-RAD G&A expenses.",
+   "quote": "This R&D target is below our original estimate, driven by improved AI-RAD project execution and an increase in customer funded efforts.",
+   "metric": null,
+   "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "SNPS",
+   "company": "Synopsys, Inc.",
+   "category": "product",
+   "headline": "Synopsys embeds AI into EDA tools and Autopilot platform, enabling customers like Renesas (20x verification gains) and AMD (14% PPA gains).",
+   "quote": "Renesas is seeing up to 20x productivity gain in verification. In Q4, we also introduced GPT Synopsys, a specialized model combining OpenAI's frontier intelligence with Synopsys trusted EDA.",
+   "metric": "20x productivity gain in verification (Renesas); 14% PPA gains (AMD)",
+   "event_date": "2026-12-09"
   }
  ],
- "updated": "2026-12-08T16:34:51"
+ "updated": "2026-12-09T03:34:51"
 }

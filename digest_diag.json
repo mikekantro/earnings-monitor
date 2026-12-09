@@ -1,20 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-26T00:00:00Z",
-  "2026-12-08T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-09T23:59:59Z"
  ],
  "universe": 1506,
  "raw_events": 0,
- "unique": 38,
+ "unique": 48,
  "transcripts_probe": "200",
- "fallback_events": 38,
- "targeted": {},
+ "fallback_events": 48,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    8
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'RCUS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8959902', 'primaryIds': ['0GHP99-E', 'RCUS-US'], 'allIds': ['0GHP99-E', 'RCUS-US'], 'reportId': '3582743', 'eventId': '1204570196', 'eventDate': '2026-12-01', 'transcriptType': 'NearRealTime', 'headline': 'NEAR-REAL-TIME TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Evercore HealthCONx Conference, 1-December-2026 3:50 PM ET', 'storyDateTime': '2026-12-01T16:32:19Z', 'uploadDateTime': '2026-12-01T16:31:22Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:BIOTEC', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF',"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8959902', 'primaryIds': ['0GHP99-E', 'RCUS-US'], 'allIds': ['0GHP99-E', 'RCUS-US'], 'reportId': '3582743', 'eventId': '1204570196', 'eventDate': '2026-12-01', 'transcriptType': 'NearRealTime', 'headline': 'NEAR-REAL-TIME TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Evercore HealthCONx Conference, 1-December-2026 3:50 PM ET', 'storyDateTime': '2026-12-01T16:32:19Z', 'uploadDateTime': '2026-12-01T16:31:22Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:BIOTEC', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.c",
+  "empty_doc_rows": 75
+ },
  "errors": [
   "calendar 403 x16"
  ],
- "already_scored": 38,
- "to_process": 0,
+ "already_scored": 44,
+ "to_process": 4,
  "no_transcript": 0,
- "scored": 0
+ "scored": 4
 }
