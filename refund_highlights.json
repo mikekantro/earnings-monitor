@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:56:35.775874",
+ "generated": "2026-12-09T16:39:48.070421",
  "window": [
   "2026-07-15",
   "2026-12-09"
@@ -88,18 +88,6 @@
    "quote_receiving": "GAAP gross profit was $28.3 million in Q2, representing a gross margin of 59%, which included at a onetime $2.8 million tariff refund received during the quarter.",
    "quote_customers": "",
    "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "LULU",
-   "company": "lululemon athletica, Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$134.5 million",
-   "headline": "Lululemon received $134.5M IEEPA tariff refund in Q2, adding 560 bps to gross margin and $0.86 to EPS.",
-   "quote_receiving": "This result includes $134.5 million pre-tax benefit from IEEPA tariff refunds, which added 560 basis points to operating margin.",
-   "quote_customers": "",
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "OXM",
@@ -2114,6 +2102,18 @@
    "amount": "$0.15\u2013$0.16 EPS impact",
    "headline": "Ollie's received a tariff refund in fiscal 2026 worth ~$0.15\u2013$0.16 EPS; reinvested portion in price in Q3/Q4.",
    "quote_receiving": "we're thinking about a non-algo year, but that's against the unusual comparison with the tariff refund in 2027. So from a mathematical perspective, it does mute the earnings growth",
+   "quote_customers": "",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "LULU",
+   "company": "lululemon athletica, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "retain",
+   "amount": "$85.5 million",
+   "headline": "Lululemon received $85.5M in IEEPA tariff refunds in Q3, adding 360bps to gross margin and $0.56 to EPS.",
+   "quote_receiving": "This result includes an $85.5 million pre-tax benefit from IEEPA tariff refunds, which added 360 basis points to operating margin.",
    "quote_customers": "",
    "event_date": "2026-12-08"
   }

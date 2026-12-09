@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:57:24.139903",
+ "generated": "2026-12-09T16:40:10.859991",
  "window": [
   "2026-07-15",
   "2026-12-09"
@@ -66,18 +66,6 @@
    "event_date": "2026-08-10"
   },
   {
-   "ticker": "SNPS",
-   "company": "Synopsys, Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Synopsys embeds agentic AI in EDA tools, delivering up to 50x faster chip verification and 40% debug cycle reduction for customers.",
-   "quote": "we showcased the fully autonomous, long-running design verification agent that can orchestrate the entire chip verification cycle and deliver up to 50x faster time to validated RTL",
-   "metric": "50x faster time to validated RTL; 40% reduction in debug cycle time; 30+ active customer engagements",
-   "event_date": "2026-08-26"
-  },
-  {
    "ticker": "CABO",
    "company": "Cable One, Inc.",
    "category": "efficiency",
@@ -124,18 +112,6 @@
    "quote": "We're also leveraging technology and AI-driven data insights to improve throughput and productivity across our operations to reduce our vehicle turnaround time.",
    "metric": null,
    "event_date": "2026-08-06"
-  },
-  {
-   "ticker": "LULU",
-   "company": "lululemon athletica, Inc.",
-   "category": "efficiency",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "lululemon cites AI-powered systems and automation as part of ongoing enterprise efficiency and cost management initiatives.",
-   "quote": "efficiencies across our supply chain and non-merchandise procurement, and implementation of new technologies, including AI-powered systems and automation.",
-   "metric": null,
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "NABL",
@@ -7911,6 +7887,18 @@
    "headline": "Wiley raised full-year AI revenue projection to $60M, driven by content licensing and AI platforms Scholar Gateway and Applied Research Intelligence.",
    "quote": "AI revenue was $26 million in the quarter and $40 million for the first half, enabling us to raise our full year AI revenue projection to $60 million.",
    "metric": "$60M full-year AI revenue projection; $40M in first half; >$150M since 2024",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "SNPS",
+   "company": "Synopsys, Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Synopsys embeds AI in EDA tools and Autopilot Platform, enabling agentic engineering workflows sold to customers.",
+   "quote": "The Synopsys Autopilot Platform provides an open, interoperable foundation for agentic engineering, and we now have more than 100 active AgentEngineer engagements underway",
+   "metric": "20x productivity gain in verification (Renesas); 14% PPA gains (AMD)",
    "event_date": "2026-12-08"
   }
  ]

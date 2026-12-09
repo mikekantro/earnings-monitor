@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:57:05.667767",
+ "generated": "2026-12-09T16:40:02.883720",
  "window": [
   "2026-07-15",
   "2026-12-09"
@@ -104,16 +104,6 @@
    "direction": "accelerating",
    "headline": "Shenandoah Telecommunications cites hyperscaler data-center connectivity opportunity leveraging existing fiber assets in Ohio and Virginia markets.",
    "event_date": "2026-09-10"
-  },
-  {
-   "ticker": "SNPS",
-   "company": "Synopsys, Inc.",
-   "channel": "equipment_components",
-   "quote": "Design activity is highest among AI and high performance compute customers, developing increasingly specialized chips with multi-die architectures, more complex packaging and system requirements. These are all areas where Synopsys leads.",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Synopsys cites AI-driven demand for advanced chip design and multi-die architectures as a driver of EDA and IP growth.",
-   "event_date": "2026-08-26"
   },
   {
    "ticker": "TTC",
@@ -3653,6 +3643,16 @@
    "metric": "data center sales doubled year-over-year; data center is about mid single-digit of overall sales",
    "direction": "accelerating",
    "headline": "Core & Main reports data-center sales doubled year-over-year, citing continued investment in infrastructure serving these facilities.",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "SNPS",
+   "company": "Synopsys, Inc.",
+   "channel": "equipment_components",
+   "quote": "AI design starts continue to drive demand, particularly for advanced node and multi-die designs, where Synopsys EDA leads ... AI is a major tailwind for EDA. Synopsys' EDA business is driven by design starts, the number of companies designing chips, and chip complexity, all of which are growing meaningfully due to AI.",
+   "metric": "organic EDA growth accelerated in Q4, up 14%, and up 11% for the full year",
+   "direction": "accelerating",
+   "headline": "Synopsys cites AI-driven chip design demand (design starts and complexity) as a major tailwind for its EDA business, with organic growth accelerating to 14% in Q4.",
    "event_date": "2026-12-08"
   }
  ]
