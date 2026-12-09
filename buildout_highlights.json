@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T14:22:46.653364",
+ "generated": "2026-12-09T00:57:05.667767",
  "window": [
   "2026-07-15",
-  "2026-12-08"
+  "2026-12-09"
  ],
  "highlights": [
   {
@@ -14,16 +14,6 @@
    "direction": "accelerating",
    "headline": "Broadcom cites AI data-center infrastructure buildout demand as driver of custom silicon and chip revenue growth, with AI revenue forecast to double annually.",
    "event_date": "2026-09-08"
-  },
-  {
-   "ticker": "BRC",
-   "company": "Brady Corp.",
-   "channel": "data_center_construction",
-   "quote": "we are continuing to benefit from the continued CapEx investment in data centers",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Brady Corp. cites data-center capital expenditure as a driver of wire identification product growth in its Americas business.",
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "CCOI",
@@ -3644,6 +3634,26 @@
    "direction": "accelerating",
    "headline": "Worthington Enterprises cites data-center liquid cooling demand as driver of ASME tank revenue growth, with Q1 FY2027 sales of $13 million and expectations of sequential growth through fiscal 2027.",
    "event_date": "2026-11-12"
+  },
+  {
+   "ticker": "BRC",
+   "company": "Brady Corp.",
+   "channel": "data_center_construction",
+   "quote": "Data center construction continues to fuel demand for Brady's high-performance specialty identification materials, which are essential throughout these large-scale commercial construction projects.",
+   "metric": null,
+   "direction": "accelerating",
+   "headline": "Brady Corporation cites data-center construction as a driver of IDS segment organic sales growth, particularly in wire and safety identification products.",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "CNM",
+   "company": "Core & Main, Inc.",
+   "channel": "data_center_construction",
+   "quote": "Data center sales for the quarter doubled year-over-year, reflecting continued investment in this market. We support the underground water and wastewater infrastructure serving these facilities, along with fire protection systems inside the buildings.",
+   "metric": "data center sales doubled year-over-year; data center is about mid single-digit of overall sales",
+   "direction": "accelerating",
+   "headline": "Core & Main reports data-center sales doubled year-over-year, citing continued investment in infrastructure serving these facilities.",
+   "event_date": "2026-12-08"
   }
  ]
 }

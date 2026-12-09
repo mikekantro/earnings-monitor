@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08T14:22:44.905096",
+ "generated": "2026-12-09T00:56:35.775874",
  "window": [
   "2026-07-15",
-  "2026-12-08"
+  "2026-12-09"
  ],
  "highlights": [
   {
@@ -66,18 +66,6 @@
    "event_date": "2026-08-20"
   },
   {
-   "ticker": "BRC",
-   "company": "Brady Corp.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$4 million",
-   "headline": "Brady Corp. received a ~$4M tariff refund in Q4 FY2026, boosting gross profit margin; no pass-through to customers mentioned.",
-   "quote_receiving": "One favorable item in the fourth quarter of this year was our tariff refund, which benefited our gross profit margin by approximately $4 million, which is net of incremental tariffs incurred.",
-   "quote_customers": "",
-   "event_date": "2026-09-03"
-  },
-  {
    "ticker": "CIEN",
    "company": "Ciena Corp.",
    "receiving": true,
@@ -102,18 +90,6 @@
    "event_date": "2026-08-05"
   },
   {
-   "ticker": "GIII",
-   "company": "G-III Apparel Group Ltd.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "$134 million",
-   "headline": "G-III received ~$134 million in tariff refunds including interest in Q2, boosting cash to $529 million.",
-   "quote_receiving": "Our cash position benefited from the receipt of approximately $134 million in tariff refunds, including interest during the second quarter.",
-   "quote_customers": "",
-   "event_date": "2026-09-02"
-  },
-  {
    "ticker": "LULU",
    "company": "lululemon athletica, Inc.",
    "receiving": true,
@@ -124,18 +100,6 @@
    "quote_receiving": "This result includes $134.5 million pre-tax benefit from IEEPA tariff refunds, which added 560 basis points to operating margin.",
    "quote_customers": "",
    "event_date": "2026-09-03"
-  },
-  {
-   "ticker": "OLLI",
-   "company": "Ollie's Bargain Outlet Holdings, Inc.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "invest_in_price",
-   "amount": "$28 million",
-   "headline": "Ollie's received $28M in IEEPA tariff refunds in Q2 FY2026, boosting gross margin 380 bps; proceeds being deployed into price investments.",
-   "quote_receiving": "Earnings were better than expected, driven by IEEPA tariff refunds received in the quarter",
-   "quote_customers": "",
-   "event_date": "2026-09-02"
   },
   {
    "ticker": "OXM",
@@ -2128,6 +2092,30 @@
    "quote_receiving": "Q3 free cash flow was $63 million, including roughly $16 million in tariff refunds, offset by $14 million of net CapEx. We have now received refunds for essentially all IEEPA tariffs paid in 2025",
    "quote_customers": "",
    "event_date": "2026-11-04"
+  },
+  {
+   "ticker": "ASO",
+   "company": "Academy Sports & Outdoors, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "na",
+   "amount": "$83.7 million",
+   "headline": "Academy Sports received $83.7 million in tariff refunds, noted as non-recurring, referenced from prior quarter earnings presentation.",
+   "quote_receiving": "we got tariff refunds of $83.7 million. That is obviously non-recurring.",
+   "quote_customers": "",
+   "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "OLLI",
+   "company": "Ollie's Bargain Outlet Holdings, Inc.",
+   "receiving": true,
+   "to_customers": false,
+   "disposition": "invest_in_price",
+   "amount": "$0.15\u2013$0.16 EPS impact",
+   "headline": "Ollie's received a tariff refund in fiscal 2026 worth ~$0.15\u2013$0.16 EPS; reinvested portion in price in Q3/Q4.",
+   "quote_receiving": "we're thinking about a non-algo year, but that's against the unusual comparison with the tariff refund in 2027. So from a mathematical perspective, it does mute the earnings growth",
+   "quote_customers": "",
+   "event_date": "2026-12-08"
   }
  ]
 }
