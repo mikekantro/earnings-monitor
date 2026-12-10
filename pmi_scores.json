@@ -25488,6 +25488,22 @@
       "ticker": "PLAB",
       "name": "Photronics, Inc.",
       "date": "2026-12-10"
+    },
+    {
+      "new_orders": 95,
+      "output": 92,
+      "employment": 60,
+      "prices": 82,
+      "supply_chains": 45,
+      "demand_breadth": 78,
+      "composite": 81,
+      "sector": "Technology",
+      "confidence": 3,
+      "key_signal": "Ciena's $10.9B backlog (more than double prior year) with long-term customer commitments extending to 2029 provides the strongest real-dollar evidence of a structural AI-driven optical networking supercycle, with FY2027 guidance of ~$8.6B (+33% YoY) and ~740bps margin expansion confirming durable, accelerating demand.",
+      "composite_model": 83,
+      "ticker": "CIEN",
+      "name": "Ciena Corp.",
+      "date": "2026-12-10"
     }
   ]
 }
