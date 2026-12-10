@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T05:13:23.881309",
+ "generated": "2026-12-10T18:06:39.723367",
  "window": [
   "2026-07-15",
   "2026-12-10"
@@ -208,18 +208,6 @@
    "quote": "We are now evaluating, experimenting and using AI that can help us accelerate software development, automate repetitive work, improve forecasting, identify operational abnormalities, and help employees analyze information more quickly.",
    "metric": null,
    "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "ADBE",
-   "company": "Adobe Inc.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Adobe embeds AI across Acrobat, Firefly, Creative Cloud and Experience Platform, with AI-first ARR exceeding $650M and growing 150%+ YoY.",
-   "quote": "AI-first ending ARR now exceeding $650 million and growing more than 150% year-over-year.",
-   "metric": "$650M AI-first ARR, growing >150% YoY",
-   "event_date": "2026-09-10"
   },
   {
    "ticker": "ORCL",
@@ -7900,6 +7888,30 @@
    "quote": "The Synopsys Autopilot Platform provides an open, interoperable foundation for agentic engineering, and we now have more than 100 active AgentEngineer engagements underway",
    "metric": "20x productivity gain in verification (Renesas); 14% PPA gains (AMD)",
    "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe Inc.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Adobe embeds agentic AI across Creative Cloud, Acrobat, Firefly, and CX Enterprise products sold to customers.",
+   "quote": "Agentic AI makes it easier for more people to use Creative Cloud apps, while giving the world's best creatives greater power, precision and control.",
+   "metric": null,
+   "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "CHWY",
+   "company": "Chewy, Inc.",
+   "category": "efficiency",
+   "margin_claim": true,
+   "margin_quote": "SG&A was $650 million or 18.2% of net sales, compared with 18.9% last year, representing 70 basis points of year-over-year leverage, reflecting better fulfillment center utilization, lower variable cost to serve, head count discipline, and supported by underlying AI-driven efficiencies.",
+   "margin_metric": "70 basis points of SG&A leverage year-over-year",
+   "headline": "Chewy's AI products Cai and Callie target ~$50M in savings; AI-driven efficiencies supported 70bps SG&A leverage in Q3.",
+   "quote": "our AI products, Cai and Callie, which were launched in the second quarter within the self-serve customer care space and across CVCs, continue to drive efficiency and an improved customer experience across customer care, fulfillment, and clinics, supporting our previously stated target of approximately $50 million in AI-related savings in 2027.",
+   "metric": "~$50 million in AI-related savings in 2027",
+   "event_date": "2026-12-09"
   }
  ]
 }

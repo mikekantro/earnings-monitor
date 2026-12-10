@@ -1,20 +1,10 @@
 {
- "generated": "2026-12-10T05:13:22.792719",
+ "generated": "2026-12-10T18:06:23.993204",
  "window": [
   "2026-07-15",
   "2026-12-10"
  ],
  "highlights": [
-  {
-   "ticker": "AVGO",
-   "company": "Broadcom Inc.",
-   "channel": "equipment_components",
-   "quote": "You cannot build up easily an AI data center without a lot of lead time ... we understand what it takes to the supply chain for chips. We understand the need for wafers, leading-edge wafers, and memory, as well as even substrates.",
-   "metric": "$115 billion in 2027, $230 billion in 2028",
-   "direction": "accelerating",
-   "headline": "Broadcom cites AI data-center infrastructure buildout demand as driver of custom silicon and chip revenue growth, with AI revenue forecast to double annually.",
-   "event_date": "2026-09-08"
-  },
   {
    "ticker": "CCOI",
    "company": "Cogent Communications Holdings, Inc.",
@@ -3654,6 +3644,26 @@
    "direction": "accelerating",
    "headline": "Synopsys cites AI-driven chip design demand (design starts and complexity) as a major tailwind for its EDA business, with organic growth accelerating to 14% in Q4.",
    "event_date": "2026-12-08"
+  },
+  {
+   "ticker": "AVGO",
+   "company": "Broadcom Inc.",
+   "channel": "equipment_components",
+   "quote": "AI semiconductor revenue, which grew 245% year-on-year ... XPU demand has been accelerating, which also drives the growth of our AI networking solutions.",
+   "metric": "$22.3 billion AI revenue in Q4; $125 billion AI revenue guidance for fiscal 2027",
+   "direction": "accelerating",
+   "headline": "Broadcom links surging XPU and AI networking demand to 245% year-on-year AI semiconductor revenue growth and raises fiscal 2027 AI revenue guidance to $125 billion.",
+   "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "PLAB",
+   "company": "Photronics, Inc.",
+   "channel": "equipment_components",
+   "quote": "Allen site expansion and upgrade will allow us to benefit from both the reshoring of semiconductor production into the US and node migration trends ... These investments are expected to position Photronics to benefit from macro trends such as node migration and regionalization",
+   "metric": "record high-end IC revenue of $72 million (46% of IC revenue); Allen expansion expected to drive revenue growth at higher end of mainstream category",
+   "direction": "accelerating",
+   "headline": "Photronics cites US semiconductor reshoring and regionalization driving demand for advanced photomasks and capacity expansion at Allen facility.",
+   "event_date": "2026-12-09"
   }
  ]
 }
