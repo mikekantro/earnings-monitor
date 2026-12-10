@@ -1,21 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-11-27T00:00:00Z",
-  "2026-12-09T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-10T23:59:59Z"
  ],
  "universe": 1506,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
- "targeted": {},
+ "unique": 44,
+ "transcripts_probe": "200",
+ "fallback_events": 44,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    2
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'TR-US', 'documents': []}"
+  },
+  "empty_doc_rows": 70,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8852405', 'primaryIds': ['000XKX-E', 'TECH-US'], 'allIds': ['000XKX-E', 'TECH-US'], 'reportId': '3549966', 'eventId': '1204486722', 'eventDate': '2026-09-23', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Bio-Techne Corp.(TECH-US), Extraordinary Shareholders Meeting, 23-September-2026 9:00 AM ET', 'storyDateTime': '2026-09-23T09:00:00Z', 'uploadDateTime': '2026-10-05T12:38:12Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsU"
+ },
  "errors": [
-  "calendar 403 x16",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
- "to_process": 0,
+ "already_scored": 38,
+ "to_process": 6,
  "no_transcript": 0,
- "scored": 0
+ "scored": 6
 }

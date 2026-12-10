@@ -6731,7 +6731,25 @@
    "quote": "Renesas is seeing up to 20x productivity gain in verification. In Q4, we also introduced GPT Synopsys, a specialized model combining OpenAI's frontier intelligence with Synopsys trusted EDA.",
    "metric": "20x productivity gain in verification (Renesas); 14% PPA gains (AMD)",
    "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "ADBE",
+   "company": "Adobe Inc.",
+   "category": "product",
+   "headline": "Adobe embeds agentic AI across Creative Cloud, Acrobat, Firefly, and CX Enterprise products it sells to customers.",
+   "quote": "we announced a host of innovations that transform Creative Cloud tools into agentic workflows, giving creatives more time for their craft.",
+   "metric": null,
+   "event_date": "2026-12-10"
+  },
+  {
+   "ticker": "CHWY",
+   "company": "Chewy, Inc.",
+   "category": "efficiency",
+   "headline": "Chewy's AI products Cai and Callie target ~$50M in savings; AI-driven efficiencies support SG&A leverage",
+   "quote": "our AI products, Cai and Callie, which were launched in the second quarter within the self-serve customer care space and across CVCs, continue to drive efficiency and an improved customer experience across customer care, fulfillment, and clinics, supporting our previously stated target of approximately $50 million in AI-related savings in 2027.",
+   "metric": "$50M AI-related savings targeted in 2027",
+   "event_date": "2026-12-10"
   }
  ],
- "updated": "2026-12-09T03:34:51"
+ "updated": "2026-12-10T07:33:00"
 }
