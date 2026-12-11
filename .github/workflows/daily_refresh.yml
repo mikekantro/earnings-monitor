@@ -33,8 +33,12 @@ jobs:
         id: install_dependencies
         run: pip install requests anthropic numpy
 
-      - name: Refund sweep (resumed — only new reporters)
+      # Tariff refund page was hidden on 2026-12-11 and its sweep stopped. To bring it back:
+      # remove this `if`, restore the tab in docs/research/index.html and the page in
+      # deploy_manifest.json, and set REFUND_PAGE_LIVE = True in scripts/build_dashboards.py.
+      - name: Refund sweep (stopped — page hidden)
         id: refund_sweep
+        if: ${{ false }}
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

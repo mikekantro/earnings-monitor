@@ -727,7 +727,10 @@ if RFIND["gap"] is not None:
 else:
     _rf = '<p class="fp">Too few matched companies this season to test the retention-vs-pricing gap yet.</p>'
 s = _swapm(s, "RFIND", _rf)
-open(p, "w").write(s)
+# The tariff refund page was hidden on 2026-12-11 and its sweep stopped: the page file is left
+# as it was, while the frozen refund records still feed refunds.json and the pricing-page cut.
+REFUND_PAGE_LIVE = False
+if REFUND_PAGE_LIVE: open(p, "w").write(s)
 print(f"refund page: n={RT['n']} ${tot/1000:.1f}B retain={RT['retain_n']}")
 
 # ---------------- employment tracker (numbers only) ----------------
@@ -1383,7 +1386,7 @@ open(_rp, "w").write(s9)
 print(f"  read-through: {_n7} next 7d / {_n14} next 14d, {len(_rt['late'])} overdue, {len(_rt['days'])} dates")
 
 # ---------------- self-check ----------------
-for _pg9 in ["pmi-scorecard","ai-adopters","refund-watch","ai-employment","portfolio","pricing","buildout","read-through"]:
+for _pg9 in (["pmi-scorecard","ai-adopters","ai-employment","portfolio","pricing","buildout","read-through"] + (["refund-watch"] if REFUND_PAGE_LIVE else [])):
     _pp9 = f"{SITE}/{_pg9}/index.html"
     _t9 = open(_pp9).read()
     _t9 = re.sub(r"\n*<!--QTRK-->.*?<!--/QTRK-->\n*", "\n", _t9, flags=re.S)
@@ -1392,7 +1395,7 @@ for _pg9 in ["pmi-scorecard","ai-adopters","refund-watch","ai-employment","portf
     _t9 = _t9[:_k9] + _blk9 + _t9[_k9:]
     open(_pp9, "w").write(_t9)
 
-for page in ["pmi-scorecard","ai-adopters","refund-watch","ai-employment","portfolio","pricing","buildout","read-through"]:
+for page in (["pmi-scorecard","ai-adopters","ai-employment","portfolio","pricing","buildout","read-through"] + (["refund-watch"] if REFUND_PAGE_LIVE else [])):
     t = open(f"{SITE}/{page}/index.html").read()
     if today.split(",")[0].split()[1] not in t and today_short.split()[1] not in t:
         die(f"{page}: today's date missing after build")
