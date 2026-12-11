@@ -26,7 +26,7 @@ on:
 
 permissions:
   contents: write
-  actions: read
+  actions: write
 
 jobs:
   run-earnings-monitor:
@@ -75,6 +75,14 @@ jobs:
           git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
           git pull --rebase origin main
           git push
+
+      - name: Start the historical backfill (after the live run, so live has first call on FactSet)
+        id: start_backfill
+        if: ${{ success() && github.event_name == 'schedule' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pit_backfill.yml --ref main
 
       - name: Email owner if the run failed
         if: failure()
