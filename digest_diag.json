@@ -1,14 +1,14 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-04-01T00:00:00Z",
-  "2023-06-30T23:59:59Z"
+  "2023-01-01T00:00:00Z",
+  "2023-03-31T23:59:59Z"
  ],
  "universe": 6,
  "raw_events": 0,
- "unique": 0,
+ "unique": 6,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 6,
  "targeted": {
   "chunks": [
    [
@@ -22,16 +22,15 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FBNC-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'AAL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6492586', 'primaryIds': ['0D665Z-E', 'AAL-US'], 'allIds': ['0D665Z-E', 'AAL-US'], 'reportId': '2799491', 'eventId': '1202587330', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: American Airlines Group, Inc.(AAL-US), J.P. Morgan Industrials Conference, 14-March-2023 10:30 AM ET', 'storyDateTime': '2023-03-14T12:58:11Z', 'uploadDateTime': '2023-03-14T22:17:26Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', "
   },
-  "empty_doc_rows": 3,
-  "sample_doc": "{'requestId': 'DOC.XX3-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6492586', 'primaryIds': ['0D665Z-E', 'AAL-US'], 'allIds': ['0D665Z-E', 'AAL-US'], 'reportId': '2799491', 'eventId': '1202587330', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: American Airlines Group, Inc.(AAL-US), J.P. Morgan Industrials Conference, 14-March-2023 10:30 AM ET', 'storyDateTime': '2023-03-14T12:58:11Z', 'uploadDateTime': '2023-03-14T22:17:26Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.c"
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 6,
  "no_transcript": 0,
- "scored": 0
+ "scored": 6
 }
