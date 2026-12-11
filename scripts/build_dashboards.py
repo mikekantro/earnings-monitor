@@ -295,7 +295,10 @@ s = sub1(s, r"All \d+ Q3-scored companies", f"All {SC['q2n']} Q3-scored companie
 s = sub1(s, r"<b>\d+%</b>companies above 50", f"<b>{SC['breadth']}%</b>companies above 50", "sc-above50")
 s = sub1(s, r"Q3: \d+ companies scored through [A-Z][a-z]+ \d+, 2026", f"Q3: {SC['q2n']} companies scored through {today}", "sc-date")
 # ---- point-in-time index membership (index_membership.json: period -> ticker -> L/M/S) ----
-_PIT_PER = {"Q1'23":"20230331","Q2'23":"20230630","Q3'23":"20230929","Q4'23":"20231229",
+_PIT_PER = {"Q1'20":"20200331","Q2'20":"20200630","Q3'20":"20200930","Q4'20":"20201231",
+            "Q1'21":"20210331","Q2'21":"20210630","Q3'21":"20210930","Q4'21":"20211231",
+            "Q1'22":"20220331","Q2'22":"20220630","Q3'22":"20220930","Q4'22":"20221230",
+            "Q1'23":"20230331","Q2'23":"20230630","Q3'23":"20230929","Q4'23":"20231229",
             "Q1'24":"20240328","Q2'24":"20240628","Q3'24":"20240930","Q4'24":"20241231",
             "Q1'25":"20250331","Q2'25":"20250630","Q3'25":"20250930","Q4'25":"20251231",
             "Q1'26":"20260331","Q2'26":"20260630","Q3'26":"20260930"}
@@ -309,14 +312,22 @@ def _pit(lbl, S, tier=None):
     if not M: return [] if tier else S
     return [r for r in S if (M.get(r["ticker"]) == tier if tier else r["ticker"] in M)]
 
+# Every archived season, oldest first. A season is shown only once its scores cover at least
+# 60% of that quarter's index members, so a half-filled backfill never appears as a data point.
+_HALL = ([(f"Q{q}'{y}", f"pmi_scores_20{y}q{q}.json") for y in (20, 21, 22, 23, 24, 25) for q in (1, 2, 3, 4)]
+         + [("Q1'26", "pmi_scores_q1_2026.json"), ("Q2'26", "pmi_scores_q2_2026.json")])
+def _season_ready(lbl, f):
+    if not os.path.exists(f"{ROOT}/{f}"): return False
+    M = _MEM.get(_PIT_PER.get(lbl, ""))
+    try: have = {r["ticker"] for r in load(f"{ROOT}/{f}")["scores"]}
+    except Exception: return False
+    if not M: return len(have) >= 4
+    return len(have & set(M)) >= 0.6 * len(M)
+HIST = [(l, f) for l, f in _HALL if _season_ready(l, f)]
+print("  history seasons shown:", HIST[0][0], "to", HIST[-1][0], f"({len(HIST)} archived)")
+
 def _hist_data():
-    _SE=[("Q1'23","pmi_scores_2023q1.json"),("Q2'23","pmi_scores_2023q2.json"),
-         ("Q3'23","pmi_scores_2023q3.json"),("Q4'23","pmi_scores_2023q4.json"),
-         ("Q1'24","pmi_scores_2024q1.json"),("Q2'24","pmi_scores_2024q2.json"),
-         ("Q3'24","pmi_scores_2024q3.json"),("Q4'24","pmi_scores_2024q4.json"),
-         ("Q1'25","pmi_scores_2025q1.json"),("Q2'25","pmi_scores_2025q2.json"),
-         ("Q3'25","pmi_scores_2025q3.json"),("Q4'25","pmi_scores_2025q4.json"),
-         ("Q1'26","pmi_scores_q1_2026.json"),("Q2'26","pmi_scores_q2_2026.json"),("Q3'26",None)]
+    _SE = HIST + [("Q3'26", None)]
     _FL=["composite","new_orders","output","employment","prices","supply_chains","demand_breadth","confidence"]
     import os as _os
     def _rows(sector=None, tier=None):
@@ -352,13 +363,7 @@ s = s[:_a9] + "const HDATA=" + json.dumps(_hist_data(), separators=(",",":")) + 
 
 def _hist_data_ind():
     """Per-industry PMI time series across all archived seasons (same files as _hist_data)."""
-    _SE=[("Q1'23","pmi_scores_2023q1.json"),("Q2'23","pmi_scores_2023q2.json"),
-         ("Q3'23","pmi_scores_2023q3.json"),("Q4'23","pmi_scores_2023q4.json"),
-         ("Q1'24","pmi_scores_2024q1.json"),("Q2'24","pmi_scores_2024q2.json"),
-         ("Q3'24","pmi_scores_2024q3.json"),("Q4'24","pmi_scores_2024q4.json"),
-         ("Q1'25","pmi_scores_2025q1.json"),("Q2'25","pmi_scores_2025q2.json"),
-         ("Q3'25","pmi_scores_2025q3.json"),("Q4'25","pmi_scores_2025q4.json"),
-         ("Q1'26","pmi_scores_q1_2026.json"),("Q2'26","pmi_scores_q2_2026.json"),("Q3'26",None)]
+    _SE = HIST + [("Q3'26", None)]
     _FL=["composite","new_orders","output","employment","prices","supply_chains","demand_breadth","confidence"]
     import os as _os
     _imap = load(f"{ROOT}/industry_map.json")
@@ -1224,10 +1229,7 @@ open(p, "w").write(s)
 
 # ---------------- empirical neutral (pooled median across all seasons) ----------------
 def _empirical_neutral():
-    _SE9=["pmi_scores_2023q1.json","pmi_scores_2023q2.json","pmi_scores_2023q3.json","pmi_scores_2023q4.json",
-          "pmi_scores_2024q1.json","pmi_scores_2024q2.json","pmi_scores_2024q3.json","pmi_scores_2024q4.json",
-          "pmi_scores_2025q1.json","pmi_scores_2025q2.json","pmi_scores_2025q3.json","pmi_scores_2025q4.json",
-          "pmi_scores_q1_2026.json","pmi_scores_q2_2026.json"]
+    _SE9=[f for _, f in HIST]
     import os as _os
     vals=[]
     nf=0
@@ -1267,11 +1269,7 @@ RT_MIN_PEERS, RT_AHEAD, RT_LATE, RT_PEERS_SHOWN = 3, 35, 21, 3
 def _rt_corr(imap):
     """Does the early reporters' move in an industry carry to the late reporters? Pooled over every
     season pair on file: per industry, mean composite change of the first half to report vs the rest."""
-    _SE9 = [("Q1'23","pmi_scores_2023q1.json"),("Q2'23","pmi_scores_2023q2.json"),("Q3'23","pmi_scores_2023q3.json"),
-            ("Q4'23","pmi_scores_2023q4.json"),("Q1'24","pmi_scores_2024q1.json"),("Q2'24","pmi_scores_2024q2.json"),
-            ("Q3'24","pmi_scores_2024q3.json"),("Q4'24","pmi_scores_2024q4.json"),("Q1'25","pmi_scores_2025q1.json"),
-            ("Q2'25","pmi_scores_2025q2.json"),("Q3'25","pmi_scores_2025q3.json"),("Q4'25","pmi_scores_2025q4.json"),
-            ("Q1'26","pmi_scores_q1_2026.json"),("Q2'26","pmi_scores_q2_2026.json")]
+    _SE9 = list(HIST)
     seas = []
     for lbl, f in _SE9:
         try:

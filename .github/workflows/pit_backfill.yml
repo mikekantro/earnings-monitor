@@ -11,6 +11,11 @@ on:
     # more overnight slots; the daily cap, not the slot count, bounds the work.
     - cron: "25 * * * *"
   workflow_dispatch:
+    inputs:
+      season:
+        description: "Work on this season only (e.g. 2022q4); blank = next in queue"
+        required: false
+        default: ""
 
 concurrency:
   group: pit-backfill
@@ -46,6 +51,7 @@ jobs:
           FACTSET_API_KEY:    ${{ secrets.FACTSET_API_KEY }}
           BACKFILL_BUDGET_S:  "2900"
           BACKFILL_DAILY_CAP: "100"
+          BACKFILL_SEASON: ${{ inputs.season }}
           BACKFILL_FORCE:     "1"
         run: python scripts/pit_backfill_step.py
 

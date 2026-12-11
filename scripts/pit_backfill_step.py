@@ -38,7 +38,8 @@ def main():
     except Exception:
         pass
     q = json.load(open(QP))
-    item = next((x for x in q if x.get("targets")), None)
+    _want = (os.environ.get("BACKFILL_SEASON") or "").strip().lower()
+    item = next((x for x in q if x.get("targets") and (not _want or x["key"] == _want)), None)
     if not item:
         print("backfill: queue empty — nothing to do")
         return
