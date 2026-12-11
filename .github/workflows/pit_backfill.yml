@@ -45,7 +45,7 @@ jobs:
           FACTSET_USERNAME:   ${{ secrets.FACTSET_USERNAME }}
           FACTSET_API_KEY:    ${{ secrets.FACTSET_API_KEY }}
           BACKFILL_BUDGET_S:  "2900"
-          BACKFILL_DAILY_CAP: "900"
+          BACKFILL_DAILY_CAP: "100"
           BACKFILL_FORCE:     "1"
         run: python scripts/pit_backfill_step.py
 
