@@ -4,20 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 59,
+ "universe": 21,
  "raw_events": 0,
- "unique": 38,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 38,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    3
+    21
    ]
   ],
   "sample": {
@@ -26,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IBOC-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ITOS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8509161', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2843624', 'eventId': '1202697481', 'eventDate': '2023-06-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Annual General Meeting, 13-June-2023 9:00 AM ET', 'storyDateTime': '2023-06-13T09:00:00Z', 'uploadDateTime': '2026-04-08T04:01:32Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:AN_GEN', 'DT:COR"
   },
-  "empty_doc_rows": 17,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6637258', 'primaryIds': ['000NH4-E', 'KELYA-US'], 'allIds': ['000NH4-E', 'KELYA-US'], 'reportId': '2832559', 'eventId': '1202670631', 'eventDate': '2023-05-11', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Kelly Services, Inc.(KELYA-US), Q1 2023 Earnings Call, 11-May-2023 9:00 AM ET', 'storyDateTime': '2023-05-12T14:26:09Z', 'uploadDateTime': '2023-05-20T08:48:16Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/trans"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8509161', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2843624', 'eventId': '1202697481', 'eventDate': '2023-06-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Annual General Meeting, 13-June-2023 9:00 AM ET', 'storyDateTime': '2023-06-13T09:00:00Z', 'uploadDateTime': '2026-04-08T04:01:32Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'htt",
+  "empty_doc_rows": 17
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 38,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 38
+ "scored": 0
 }
