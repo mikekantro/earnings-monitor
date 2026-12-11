@@ -22209,6 +22209,22 @@
       "ticker": "CMTL",
       "name": "Comtech Telecommunications Corp.",
       "date": "2026-12-11"
+    },
+    {
+      "new_orders": 38,
+      "output": 35,
+      "employment": 42,
+      "prices": 40,
+      "supply_chains": 43,
+      "demand_breadth": 44,
+      "composite": 39,
+      "sector": "Consumer Staples",
+      "confidence": 2,
+      "key_signal": "Weather-driven demand destruction in Garden combined with consumer trade-down to private label in Pet signals broad consumer wallet compression and elevated seasonal demand fragility across the lawn, garden, and pet supply chain.",
+      "composite_model": 38,
+      "ticker": "CENTA",
+      "name": "Central Garden & Pet Co.",
+      "date": "2026-12-11"
     }
   ]
 }
