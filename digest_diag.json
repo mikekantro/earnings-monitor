@@ -1,23 +1,19 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-09-15T00:00:00Z",
-  "2026-12-11T23:59:59Z"
+  "2023-04-01T00:00:00Z",
+  "2023-06-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 23,
  "raw_events": 0,
- "unique": 44,
+ "unique": 17,
  "transcripts_probe": "200",
- "fallback_events": 44,
+ "fallback_events": 17,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    50
+    23
    ]
   ],
   "sample": {
@@ -26,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FCFS-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DVAX-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6675499', 'primaryIds': ['00339Z-E', 'DVAX-US'], 'allIds': ['00339Z-E', 'DVAX-US'], 'reportId': '2855536', 'eventId': '1202731610', 'eventDate': '2023-06-12', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Dynavax Technologies Corp.(DVAX-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 2:20 PM ET', 'storyDateTime': '2023-06-13T14:10:10Z', 'uploadDateTime': '2023-06-13T14:06:13Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'DT:EVT"
   },
-  "empty_doc_rows": 69,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8915732', 'primaryIds': ['067DXX-E', 'UAA-US'], 'allIds': ['067DXX-E', 'UAA-US'], 'reportId': '3561973', 'eventId': '1204518791', 'eventDate': '2026-11-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Under Armour, Inc.(UAA-US), Q2 2027 Earnings Call, 6-November-2026 8:30 AM ET', 'storyDateTime': '2026-11-06T12:26:20Z', 'uploadDateTime': '2026-11-06T14:45:12Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:CONPRD', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6675499', 'primaryIds': ['00339Z-E', 'DVAX-US'], 'allIds': ['00339Z-E', 'DVAX-US'], 'reportId': '2855536', 'eventId': '1202731610', 'eventDate': '2023-06-12', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Dynavax Technologies Corp.(DVAX-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 2:20 PM ET', 'storyDateTime': '2023-06-13T14:10:10Z', 'uploadDateTime': '2023-06-13T14:06:13Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/tr",
+  "empty_doc_rows": 3
  },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 43,
- "to_process": 1,
+ "already_scored": 0,
+ "to_process": 17,
  "no_transcript": 0,
- "scored": 1
+ "scored": 17
 }
