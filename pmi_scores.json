@@ -25504,6 +25504,22 @@
       "ticker": "CIEN",
       "name": "Ciena Corp.",
       "date": "2026-12-10"
+    },
+    {
+      "new_orders": 28,
+      "output": 32,
+      "employment": 45,
+      "prices": 22,
+      "supply_chains": 50,
+      "demand_breadth": 30,
+      "composite": 33,
+      "sector": "Consumer Discretionary",
+      "confidence": 3,
+      "key_signal": "Mortgage rate spike to mid-7% triggered a near-20% drop in purchase applications and an accelerating demand cliff for luxury home goods, with RH's own demand trend deteriorating to -14.7% YoY in November \u2014 confirming a sharp, rate-driven collapse in housing-linked discretionary spending with no near-term recovery path.",
+      "composite_model": 31,
+      "ticker": "RH",
+      "name": "RH",
+      "date": "2026-12-11"
     }
   ]
 }
