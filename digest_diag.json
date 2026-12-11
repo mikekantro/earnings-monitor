@@ -6,9 +6,9 @@
  ],
  "universe": 7,
  "raw_events": 0,
- "unique": 0,
+ "unique": 7,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 7,
  "targeted": {
   "chunks": [
    [
@@ -22,16 +22,15 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GHC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6934902', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2821661', 'eventId': '1202646984', 'eventDate': '2023-05-04', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 4-May-2023 8:30 AM ET', 'storyDateTime': '2023-05-04T08:30:00Z', 'uploadDateTime': '2023-10-18T07:09:25Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HAYN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6598429', 'primaryIds': ['001735-E', 'HAYN-US'], 'allIds': ['001735-E', 'HAYN-US'], 'reportId': '2830881', 'eventId': '1202666812', 'eventDate': '2023-05-05', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Haynes International, Inc.(HAYN-US), Q2 2023 Earnings Call, 5-May-2023 9:00 AM ET', 'storyDateTime': '2023-05-05T20:38:08Z', 'uploadDateTime': '2023-05-06T06:56:46Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:METAL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GE"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6934902', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2821661', 'eventId': '1202646984', 'eventDate': '2023-05-04', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 4-May-2023 8:30 AM ET', 'storyDateTime': '2023-05-04T08:30:00Z', 'uploadDateTime': '2023-10-18T07:09:25Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/transcript",
-  "empty_doc_rows": 3
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6598429', 'primaryIds': ['001735-E', 'HAYN-US'], 'allIds': ['001735-E', 'HAYN-US'], 'reportId': '2830881', 'eventId': '1202666812', 'eventDate': '2023-05-05', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Haynes International, Inc.(HAYN-US), Q2 2023 Earnings Call, 5-May-2023 9:00 AM ET', 'storyDateTime': '2023-05-05T20:38:08Z', 'uploadDateTime': '2023-05-06T06:56:46Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:METAL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factse"
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 7,
  "no_transcript": 0,
- "scored": 0
+ "scored": 7
 }
