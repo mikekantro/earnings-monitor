@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:16:55.473865",
+ "generated": "2026-12-11T19:30:27.787454",
  "window": [
   "2026-07-15",
   "2026-12-11"
@@ -7912,6 +7912,18 @@
    "quote": "our AI products, Cai and Callie, which were launched in the second quarter within the self-serve customer care space and across CVCs, continue to drive efficiency and an improved customer experience across customer care, fulfillment, and clinics, supporting our previously stated target of approximately $50 million in AI-related savings in 2027.",
    "metric": "~$50 million in AI-related savings in 2027",
    "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "RH",
+   "company": "RH",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "RH uses AI across business functions to drive cost savings, faster decision-making, and operational efficiency",
+   "quote": "we've got many parts of our business that are going to be positively impacted from a cost savings point of view based on what we're doing with AI",
+   "metric": "$40M\u2013$60M cost savings (AI is one contributor among several)",
+   "event_date": "2026-12-10"
   }
  ]
 }
