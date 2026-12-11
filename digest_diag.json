@@ -4,16 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 25,
+ "universe": 7,
  "raw_events": 0,
- "unique": 18,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 18,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    21
+    7
    ]
   ],
   "sample": {
@@ -22,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FUN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6598049', 'primaryIds': ['0XYZF8-E', 'FUN.XX1-US'], 'allIds': ['0XYZF8-E', 'FUN.XX1-US'], 'reportId': '2818490', 'eventId': '1202638040', 'eventDate': '2023-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cedar Fair LP(FUN-US), Q1 2023 Earnings Call, 4-May-2023 10:00 AM ET', 'storyDateTime': '2023-05-04T16:36:08Z', 'uploadDateTime': '2023-05-06T05:15:33Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:ENTMT', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GHC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6934902', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2821661', 'eventId': '1202646984', 'eventDate': '2023-05-04', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 4-May-2023 8:30 AM ET', 'storyDateTime': '2023-05-04T08:30:00Z', 'uploadDateTime': '2023-10-18T07:09:25Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6598049', 'primaryIds': ['0XYZF8-E', 'FUN.XX1-US'], 'allIds': ['0XYZF8-E', 'FUN.XX1-US'], 'reportId': '2818490', 'eventId': '1202638040', 'eventDate': '2023-05-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cedar Fair LP(FUN-US), Q1 2023 Earnings Call, 4-May-2023 10:00 AM ET', 'storyDateTime': '2023-05-04T16:36:08Z', 'uploadDateTime': '2023-05-06T05:15:33Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:ENTMT', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6934902', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2821661', 'eventId': '1202646984', 'eventDate': '2023-05-04', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 4-May-2023 8:30 AM ET', 'storyDateTime': '2023-05-04T08:30:00Z', 'uploadDateTime': '2023-10-18T07:09:25Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/transcript",
   "empty_doc_rows": 3
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 18,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 18
+ "scored": 0
 }
