@@ -122,6 +122,11 @@ def main():
                 "window": (diag.get("window") or [""])[0][:10], "rc": rc, "err": err_tail})
     json.dump(log[-200:], open(LOG, "w"), indent=1)
     left = sum(len(x.get("targets") or []) for x in q)
+    # Tell the workflow whether to start another run: only when THIS run scored something.
+    # (Reading the last log entry instead looped forever once the cap was reached, because
+    # a capped run exits early without writing a log entry.)
+    if gained and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as _go: _go.write("chain=1\n")
     print(f"backfill: {item['key']} +{len(gained)} scored, {len(item['targets'])} left in season"
           f"{' (retired; ' + str(len(remaining)) + ' unavailable)' if exhausted else ''}; {left} left overall")
 

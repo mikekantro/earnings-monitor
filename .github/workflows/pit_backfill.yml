@@ -42,6 +42,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Backfill one step
+        id: step
         env:
           ANTHROPIC_API_KEY:  ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_USER:         ${{ secrets.GMAIL_USER }}
@@ -66,12 +67,10 @@ jobs:
           git push
 
       # GitHub's scheduler skips most hourly slots, so a productive run starts the next
-      # one itself. A run that scored nothing (cap reached, throttled, queue empty) ends
+      # one itself, but only if it scored something itself. A run that scored nothing (cap reached, throttled, queue empty) ends
       # the chain; the hourly schedule restarts it.
       - name: Chain next run
-        if: success()
+        if: ${{ success() && steps.step.outputs.chain == '1' }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          N=$(python -c "import json;l=json.load(open('backfill_log.json'));print(int(l[-1].get('scored') or 0) if l else 0)")
-          if [ "$N" -gt 0 ]; then gh workflow run pit_backfill.yml --ref main; echo "chained (last run scored $N)"; else echo "not chaining"; fi
+        run: gh workflow run pit_backfill.yml --ref main
