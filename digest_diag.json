@@ -1,37 +1,20 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-04-01T00:00:00Z",
-  "2023-06-30T23:59:59Z"
+  "2026-11-29T00:00:00Z",
+  "2026-12-11T23:59:59Z"
  ],
- "universe": 25,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 18,
+ "unique": 39,
  "transcripts_probe": "200",
- "fallback_events": 18,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    25
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'JACK-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6683436', 'primaryIds': ['002Q2Z-E', 'JACK-US'], 'allIds': ['002Q2Z-E', 'JACK-US'], 'reportId': '2861281', 'eventId': '1202741727', 'eventDate': '2023-06-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Jack in the Box, Inc.(JACK-US), Oppenheimer Consumer Growth & E-Commerce Conference, 14-June-2023 10:30 AM ET', 'storyDateTime': '2023-06-14T20:08:07Z', 'uploadDateTime': '2023-06-17T06:54:52Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:ENTMT', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'D"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6683436', 'primaryIds': ['002Q2Z-E', 'JACK-US'], 'allIds': ['002Q2Z-E', 'JACK-US'], 'reportId': '2861281', 'eventId': '1202741727', 'eventDate': '2023-06-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Jack in the Box, Inc.(JACK-US), Oppenheimer Consumer Growth & E-Commerce Conference, 14-June-2023 10:30 AM ET', 'storyDateTime': '2023-06-14T20:08:07Z', 'uploadDateTime': '2023-06-17T06:54:52Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:ENTMT', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/",
-  "empty_doc_rows": 6
- },
+ "fallback_events": 39,
+ "targeted": {},
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
- "to_process": 18,
+ "already_scored": 38,
+ "to_process": 1,
  "no_transcript": 0,
- "scored": 18
+ "scored": 1
 }

@@ -25520,6 +25520,22 @@
       "ticker": "RH",
       "name": "RH",
       "date": "2026-12-11"
+    },
+    {
+      "new_orders": 32,
+      "output": 45,
+      "employment": 42,
+      "prices": 44,
+      "supply_chains": 48,
+      "demand_breadth": 28,
+      "composite": 40,
+      "sector": "Industrials",
+      "confidence": 3,
+      "key_signal": "US window shipments declined ~5% over the past 12 months with a further 3.4% decline forecast for 2027, signaling sustained volume contraction across the fenestration supply chain amid the worst housing market conditions in over a decade.",
+      "composite_model": 38,
+      "ticker": "NX",
+      "name": "Quanex Building Products Corp.",
+      "date": "2026-12-11"
     }
   ]
 }
