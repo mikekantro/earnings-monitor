@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T18:06:23.993204",
+ "generated": "2026-12-11T07:16:51.876093",
  "window": [
   "2026-07-15",
-  "2026-12-10"
+  "2026-12-11"
  ],
  "highlights": [
   {
@@ -14,16 +14,6 @@
    "direction": "accelerating",
    "headline": "Cogent Communications cites AI training as a significant new use case driving demand for its Wavelength optical transport services.",
    "event_date": "2026-09-08"
-  },
-  {
-   "ticker": "CIEN",
-   "company": "Ciena Corp.",
-   "channel": "networking_compute",
-   "quote": "AI is currently driving and will continue to drive significant increases in both bandwidth connectivity demand and network traffic growth ... optics have become the indispensable element for next-generation AI architectures.",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Ciena cites AI-driven demand for high-speed optical connectivity as critical driver of its networking and interconnects business growth.",
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "EQT",

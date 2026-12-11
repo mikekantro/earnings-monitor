@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T18:05:56.798769",
+ "generated": "2026-12-11T07:16:39.586336",
  "window": [
   "2026-07-15",
-  "2026-12-10"
+  "2026-12-11"
  ],
  "highlights": [
   {
@@ -64,18 +64,6 @@
    "quote_receiving": "where we have potential, we are pursuing recoveries for selected tariffs like everybody else",
    "quote_customers": "",
    "event_date": "2026-08-20"
-  },
-  {
-   "ticker": "CIEN",
-   "company": "Ciena Corp.",
-   "receiving": true,
-   "to_customers": false,
-   "disposition": "retain",
-   "amount": "70 basis points",
-   "headline": "Ciena received a one-time tariff refund accounting adjustment worth ~70 bps of gross margin in Q3; not expected to recur.",
-   "quote_receiving": "What we saw in Q3 was kind of a one-time accounting adjustment for those tariff refunds that we don't expect to continue moving forward, and that gave us about 70 basis points of uplift.",
-   "quote_customers": "",
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "CTKB",
