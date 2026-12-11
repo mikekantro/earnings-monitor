@@ -4,16 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 24,
+ "universe": 23,
  "raw_events": 0,
- "unique": 1,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 1,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    24
+    23
    ]
   ],
   "sample": {
@@ -22,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'COKE-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'BRK.B-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6613887', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2790764', 'eventId': '1202566210', 'eventDate': '2023-05-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 6-May-2023 5:30 PM ET', 'storyDateTime': '2023-05-08T20:34:07Z', 'uploadDateTime': '2023-05-11T06:44:15Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:INS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:E"
   },
-  "empty_doc_rows": 14,
-  "sample_doc": "{'requestId': 'BRKL.XX1-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6613887', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '2790764', 'eventId': '1202566210', 'eventDate': '2023-05-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 6-May-2023 5:30 PM ET', 'storyDateTime': '2023-05-08T20:34:07Z', 'uploadDateTime': '2023-05-11T06:44:15Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:INS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'http",
+  "empty_doc_rows": 14
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 1,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 1
+ "scored": 0
 }
