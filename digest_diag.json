@@ -4,31 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 21,
+ "universe": 38,
  "raw_events": 0,
  "unique": 0,
- "transcripts_probe": "200",
+ "transcripts_probe": "403",
  "fallback_events": 0,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    21
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ITOS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8509161', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2843624', 'eventId': '1202697481', 'eventDate': '2023-06-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Annual General Meeting, 13-June-2023 9:00 AM ET', 'storyDateTime': '2023-06-13T09:00:00Z', 'uploadDateTime': '2026-04-08T04:01:32Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:AN_GEN', 'DT:COR"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8509161', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2843624', 'eventId': '1202697481', 'eventDate': '2023-06-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Annual General Meeting, 13-June-2023 9:00 AM ET', 'storyDateTime': '2023-06-13T09:00:00Z', 'uploadDateTime': '2026-04-08T04:01:32Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'htt",
-  "empty_doc_rows": 17
- },
+ "targeted": {},
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
  "to_process": 0,
