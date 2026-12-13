@@ -6,19 +6,40 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
- "targeted": {},
+ "unique": 92,
+ "transcripts_probe": "200",
+ "fallback_events": 92,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    14
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NKTR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6681112', 'primaryIds': ['0011X6-E', 'NKTR-US'], 'allIds': ['0011X6-E', 'NKTR-US'], 'reportId': '2860548', 'eventId': '1202740173', 'eventDate': '2023-06-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nektar Therapeutics(NKTR-US), Goldman Sachs Global Healthcare Conference, 14-June-2023 4:20 PM ET', 'storyDateTime': '2023-06-15T20:50:11Z', 'uploadDateTime': '2023-06-16T09:05:09Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'IN:PHARM', 'RN"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6681112', 'primaryIds': ['0011X6-E', 'NKTR-US'], 'allIds': ['0011X6-E', 'NKTR-US'], 'reportId': '2860548', 'eventId': '1202740173', 'eventDate': '2023-06-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nektar Therapeutics(NKTR-US), Goldman Sachs Global Healthcare Conference, 14-June-2023 4:20 PM ET', 'storyDateTime': '2023-06-15T20:50:11Z', 'uploadDateTime': '2023-06-16T09:05:09Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'IN:PHARM', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v",
+  "empty_doc_rows": 14
+ },
  "errors": [
-  "calendar 403 x2",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 100: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 92,
  "no_transcript": 0,
- "scored": 0
+ "scored": 92
 }
