@@ -4,16 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 33,
+ "universe": 29,
  "raw_events": 0,
- "unique": 4,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 4,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    32
+    29
    ]
   ],
   "sample": {
@@ -22,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'UHT-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'QURE-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6689595', 'primaryIds': ['0CDXXJ-E', 'QURE-US'], 'allIds': ['0CDXXJ-E', 'QURE-US'], 'reportId': '2864833', 'eventId': '1202750987', 'eventDate': '2023-06-21', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: uniQure NV(QURE-US), AMT-130 Phase I/II Clinical Trial Results Call, 21-June-2023 8:30 AM ET', 'storyDateTime': '2023-06-21T16:26:08Z', 'uploadDateTime': '2023-06-21T16:23:31Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:NL"
   },
-  "empty_doc_rows": 16,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6576484', 'primaryIds': ['0YPSJF-E', 'SK3-IE'], 'allIds': ['0YPSJF-E', 'SK3-IE'], 'reportId': '2825787', 'eventId': '1202656031', 'eventDate': '2023-04-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Smurfit Kappa Group Plc(SK3-IE), Q1 2023 Sales and Revenue Call - Trading Update, 28-April-2023 3:00 AM ET', 'storyDateTime': '2023-04-28T08:16:01Z', 'uploadDateTime': '2023-04-29T04:36:54Z', 'eventType': 'SalesRevenue', 'categories': ['LN:EN', 'DT:EVTS', 'DT:EV_GEN', 'DT:FILNS_TS_TR', 'DT:S&R', 'CN:IE', 'RN:EU', 'RN:WE', 'SB:EVTS', 'SB:EV_GEN'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6689595', 'primaryIds': ['0CDXXJ-E', 'QURE-US'], 'allIds': ['0CDXXJ-E', 'QURE-US'], 'reportId': '2864833', 'eventId': '1202750987', 'eventDate': '2023-06-21', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: uniQure NV(QURE-US), AMT-130 Phase I/II Clinical Trial Results Call, 21-June-2023 8:30 AM ET', 'storyDateTime': '2023-06-21T16:26:08Z', 'uploadDateTime': '2023-06-21T16:23:31Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:NL', 'IN:BIOTEC', 'IN:HLTH', 'RN:BX', 'RN:EU', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS'",
+  "empty_doc_rows": 16
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 4,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 4
+ "scored": 0
 }
