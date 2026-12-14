@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 95,
+ "unique": 83,
  "transcripts_probe": "200",
- "fallback_events": 95,
+ "fallback_events": 83,
  "targeted": {
   "chunks": [
    [
@@ -21,25 +21,24 @@
    ],
    [
     100,
-    20
+    19
    ]
   ],
   "sample": {
    "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
+    "error",
+    "requestId"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ECL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6495993', 'primaryIds': ['000HXM-E', 'ECL-US'], 'allIds': ['000HXM-E', 'ECL-US'], 'reportId': '2798890', 'eventId': '1202585941', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ecolab, Inc.(ECL-US), J.P. Morgan Industrials Conference, 14-March-2023 2:00 PM ET', 'storyDateTime': '2023-03-14T21:28:11Z', 'uploadDateTime': '2023-03-16T04:48:39Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CHEMS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB"
+   "raw": "{'requestId': 'CIR.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6495993', 'primaryIds': ['000HXM-E', 'ECL-US'], 'allIds': ['000HXM-E', 'ECL-US'], 'reportId': '2798890', 'eventId': '1202585941', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ecolab, Inc.(ECL-US), J.P. Morgan Industrials Conference, 14-March-2023 2:00 PM ET', 'storyDateTime': '2023-03-14T21:28:11Z', 'uploadDateTime': '2023-03-16T04:48:39Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CHEMS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&ke",
-  "empty_doc_rows": 16
+  "sample_doc": "{'requestId': 'CIR.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
+  "empty_doc_rows": 25
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 95,
+ "to_process": 83,
  "no_transcript": 0,
- "scored": 89
+ "scored": 83
 }
