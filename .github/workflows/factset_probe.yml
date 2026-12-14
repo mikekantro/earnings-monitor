@@ -9,6 +9,10 @@ on:
         description: "Identifiers to send as-is (CUSIP, entity id), comma-separated"
         required: false
         default: ""
+      light:
+        description: "1 = two queries per ticker instead of five"
+        required: false
+        default: ""
       start:
         description: "Window start (YYYY-MM-DD)"
         required: false
@@ -35,6 +39,7 @@ jobs:
           FACTSET_API_KEY:  ${{ secrets.FACTSET_API_KEY }}
           PROBE_IDS:     ${{ inputs.ids }}
           PROBE_RAW_IDS: ${{ inputs.raw_ids }}
+          PROBE_LIGHT:   ${{ inputs.light }}
           PROBE_START:   ${{ inputs.start }}
           PROBE_END:     ${{ inputs.end }}
         run: python scripts/factset_probe.py

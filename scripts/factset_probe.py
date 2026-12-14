@@ -33,9 +33,13 @@ def ask(label, data):
     return out
 
 res = {"at": datetime.datetime.utcnow().isoformat(timespec="minutes"), "window": [start, end], "ids": {}}
+LIGHT = bool(os.environ.get("PROBE_LIGHT"))
 for t in ids:
     v = []
     v.append(ask("as the digest asks (primaryId, dates)", {"ids": [f"{t}-US"], "primaryId": True, "startDate": start, "endDate": end, "dateType": "storyDateTime"}))
+    if LIGHT:
+        v.append(ask("no dates", {"ids": [f"{t}-US"], "primaryId": True}))
+        res["ids"][t] = v; continue
     v.append(ask("any mention (dates)", {"ids": [f"{t}-US"], "primaryId": False, "startDate": start, "endDate": end, "dateType": "storyDateTime"}))
     v.append(ask("event dates", {"ids": [f"{t}-US"], "primaryId": True, "startDate": start, "endDate": end, "dateType": "eventDate"}))
     v.append(ask("no dates", {"ids": [f"{t}-US"], "primaryId": True}))
