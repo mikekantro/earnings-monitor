@@ -9105,6 +9105,22 @@
       "ticker": "GNW",
       "name": "Genworth Financial, Inc.",
       "date": "2026-12-14"
+    },
+    {
+      "new_orders": 38,
+      "output": 42,
+      "employment": 28,
+      "prices": 38,
+      "supply_chains": 35,
+      "demand_breadth": 37,
+      "composite": 37,
+      "sector": "Communication Services",
+      "confidence": 3,
+      "key_signal": "Broad-based advertiser spending pullbacks accelerating into Q4 2022 signal macro-driven corporate budget cuts spreading across industries, with Search, YouTube, and Network Advertising all posting YoY declines \u2014 a leading indicator of weakening business investment conditions economy-wide.",
+      "composite_model": 38,
+      "ticker": "GOOG",
+      "name": "Alphabet, Inc.",
+      "date": "2026-12-14"
     }
   ]
 }
