@@ -1,0 +1,48 @@
+name: FactSet probe
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Tickers, comma-separated"
+        required: true
+      raw_ids:
+        description: "Identifiers to send as-is (CUSIP, entity id), comma-separated"
+        required: false
+        default: ""
+      start:
+        description: "Window start (YYYY-MM-DD)"
+        required: false
+        default: ""
+      end:
+        description: "Window end (YYYY-MM-DD)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Probe
+        env:
+          FACTSET_USERNAME: ${{ secrets.FACTSET_USERNAME }}
+          FACTSET_API_KEY:  ${{ secrets.FACTSET_API_KEY }}
+          PROBE_IDS:     ${{ inputs.ids }}
+          PROBE_RAW_IDS: ${{ inputs.raw_ids }}
+          PROBE_START:   ${{ inputs.start }}
+          PROBE_END:     ${{ inputs.end }}
+        run: python scripts/factset_probe.py
+      - name: Commit result
+        run: |
+          git config user.name  "earnings-monitor-bot"
+          git config user.email "actions@github.com"
+          git add factset_probe.json
+          git diff --cached --quiet || git commit -m "FactSet probe $(date -u +%F-%H%M)"
+          git pull --rebase origin main
+          git push
