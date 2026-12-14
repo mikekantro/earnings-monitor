@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    19
    ]
   ],
   "sample": {
@@ -30,10 +30,10 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CHRS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6504977', 'primaryIds': ['0CT6N9-E', 'CHRS-US'], 'allIds': ['0CT6N9-E', 'CHRS-US'], 'reportId': '2796373', 'eventId': '1202579919', 'eventDate': '2023-03-14', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Coherus BioSciences, Inc.(CHRS-US), Barclays Global Healthcare Conference, 14-March-2023 4:05 PM ET', 'storyDateTime': '2023-03-15T07:42:09Z', 'uploadDateTime': '2023-03-21T18:06:15Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'I"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'BFS-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6504977', 'primaryIds': ['0CT6N9-E', 'CHRS-US'], 'allIds': ['0CT6N9-E', 'CHRS-US'], 'reportId': '2796373', 'eventId': '1202579919', 'eventDate': '2023-03-14', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Coherus BioSciences, Inc.(CHRS-US), Barclays Global Healthcare Conference, 14-March-2023 4:05 PM ET', 'storyDateTime': '2023-03-15T07:42:09Z', 'uploadDateTime': '2023-03-21T18:06:15Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'IN:PHARM', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v2/transcri",
-  "empty_doc_rows": 12
+  "empty_doc_rows": 13,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6495359', 'primaryIds': ['000D8R-E', 'CPB-US'], 'allIds': ['000D8R-E', 'CPB-US'], 'reportId': '2799456', 'eventId': '1202587287', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Campbell's Co.(CPB-US), Bank of America Consumer & Retail Conference, 14-March-2023 1:00 PM ET\", 'storyDateTime': '2023-03-14T17:58:11Z', 'uploadDateTime': '2023-03-15T20:05:30Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v2/transcript"
  },
  "errors": [
   "calendar 403 x2"
@@ -41,5 +41,5 @@
  "already_scored": 0,
  "to_process": 100,
  "no_transcript": 0,
- "scored": 89
+ "scored": 93
 }
