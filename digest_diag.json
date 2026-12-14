@@ -4,41 +4,38 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 64,
  "raw_events": 0,
- "unique": 83,
+ "unique": 27,
  "transcripts_probe": "200",
- "fallback_events": 83,
+ "fallback_events": 27,
  "targeted": {
   "chunks": [
    [
     0,
-    50
+    52
    ],
    [
     50,
-    50
-   ],
-   [
-    100,
-    19
+    14
    ]
   ],
   "sample": {
    "keys": [
-    "error",
-    "requestId"
+    "documents",
+    "requestId",
+    "transcriptResponseType"
    ],
-   "raw": "{'requestId': 'CIR.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FTDR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6490035', 'primaryIds': ['0JV65B-E', 'FTDR-US'], 'allIds': ['0JV65B-E', 'FTDR-US'], 'reportId': '2790200', 'eventId': '1202565281', 'eventDate': '2023-03-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Frontdoor, Inc.(FTDR-US), Investor Day - Q4 2022 Earnings, 2-March-2023 9:00 AM ET', 'storyDateTime': '2023-03-02T14:42:10Z', 'uploadDateTime': '2023-03-14T04:01:09Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV"
   },
-  "sample_doc": "{'requestId': 'CIR.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6490035', 'primaryIds': ['0JV65B-E', 'FTDR-US'], 'allIds': ['0JV65B-E', 'FTDR-US'], 'reportId': '2790200', 'eventId': '1202565281', 'eventDate': '2023-03-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Frontdoor, Inc.(FTDR-US), Investor Day - Q4 2022 Earnings, 2-March-2023 9:00 AM ET', 'storyDateTime': '2023-03-02T14:42:10Z', 'uploadDateTime': '2023-03-14T04:01:09Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:CONST', 'CN:US'], 'transcriptsUrl': 'https://api.fact",
   "empty_doc_rows": 25
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 83,
+ "to_process": 27,
  "no_transcript": 0,
- "scored": 83
+ "scored": 27
 }
