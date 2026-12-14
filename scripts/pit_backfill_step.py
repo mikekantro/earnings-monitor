@@ -53,6 +53,11 @@ def main():
 
     # live season first: hard cap on backfill scoring per rolling 20 hours
     cap = int(os.environ.get("BACKFILL_DAILY_CAP", "500"))
+    # Saturday and Sunday (UTC) have no earnings calls and no live digest, so the backfill
+    # gets a much larger allowance. Monday starts with the weekend's count still inside the
+    # rolling window, which keeps the backfill quiet while the live runs catch up.
+    if datetime.datetime.utcnow().weekday() >= 5:
+        cap = max(cap, int(os.environ.get("BACKFILL_WEEKEND_CAP") or cap))
     try: _log = json.load(open(LOG))
     except Exception: _log = []
     _cut = (datetime.datetime.utcnow() - datetime.timedelta(hours=20)).isoformat(timespec="minutes")

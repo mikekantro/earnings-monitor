@@ -9,7 +9,7 @@ on:
   schedule:
     # GitHub drops scheduled runs under load (1 of 5 fired on the first night), so offer
     # more overnight slots; the daily cap, not the slot count, bounds the work.
-    - cron: "25 * * * *"
+    - cron: "5,25,45 * * * *"
   workflow_dispatch:
     inputs:
       season:
@@ -56,6 +56,7 @@ jobs:
           FACTSET_API_KEY:    ${{ secrets.FACTSET_API_KEY }}
           BACKFILL_BUDGET_S:  "2900"
           BACKFILL_DAILY_CAP: ${{ inputs.cap || '125' }}
+          BACKFILL_WEEKEND_CAP: ${{ inputs.cap || '600' }}
           BACKFILL_SEASON: ${{ inputs.season }}
           BACKFILL_FORCE:     "1"
         run: python scripts/pit_backfill_step.py
