@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 115,
+ "unique": 107,
  "transcripts_probe": "200",
- "fallback_events": 115,
+ "fallback_events": 107,
  "targeted": {
   "chunks": [
    [
@@ -21,25 +21,24 @@
    ],
    [
     100,
-    19
+    20
    ]
   ],
   "sample": {
    "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
+    "error",
+    "requestId"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ALRM-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6505504', 'primaryIds': ['07KT71-E', 'ALRM-US'], 'allIds': ['07KT71-E', 'ALRM-US'], 'reportId': '2794326', 'eventId': '1202574310', 'eventDate': '2023-03-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Alarm.com Holdings, Inc.(ALRM-US), Roth Conference, 13-March-2023 12:30 PM ET', 'storyDateTime': '2023-03-13T12:30:00Z', 'uploadDateTime': '2023-03-22T04:20:39Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:COMPTC', 'RN:AM', '"
+   "raw": "{'requestId': 'B.XX1-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6505504', 'primaryIds': ['07KT71-E', 'ALRM-US'], 'allIds': ['07KT71-E', 'ALRM-US'], 'reportId': '2794326', 'eventId': '1202574310', 'eventDate': '2023-03-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Alarm.com Holdings, Inc.(ALRM-US), Roth Conference, 13-March-2023 12:30 PM ET', 'storyDateTime': '2023-03-13T12:30:00Z', 'uploadDateTime': '2023-03-22T04:20:39Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:COMPTC', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key=",
-  "empty_doc_rows": 4
+  "sample_doc": "{'requestId': 'B.XX1-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
+  "empty_doc_rows": 9
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 115,
+ "to_process": 107,
  "no_transcript": 0,
  "scored": 91
 }
