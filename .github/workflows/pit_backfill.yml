@@ -78,4 +78,5 @@ jobs:
         if: ${{ success() && steps.step.outputs.chain == '1' }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run pit_backfill.yml --ref main
+        # a manual push (one-off cap and/or season) carries through to the runs it starts
+        run: gh workflow run pit_backfill.yml --ref main -f cap="${{ inputs.cap }}" -f season="${{ inputs.season }}"
