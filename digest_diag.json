@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 100,
+ "unique": 95,
  "transcripts_probe": "200",
- "fallback_events": 100,
+ "fallback_events": 95,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    19
+    20
    ]
   ],
   "sample": {
@@ -30,16 +30,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'BFS-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ECL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6495993', 'primaryIds': ['000HXM-E', 'ECL-US'], 'allIds': ['000HXM-E', 'ECL-US'], 'reportId': '2798890', 'eventId': '1202585941', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ecolab, Inc.(ECL-US), J.P. Morgan Industrials Conference, 14-March-2023 2:00 PM ET', 'storyDateTime': '2023-03-14T21:28:11Z', 'uploadDateTime': '2023-03-16T04:48:39Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CHEMS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB"
   },
-  "empty_doc_rows": 13,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6495359', 'primaryIds': ['000D8R-E', 'CPB-US'], 'allIds': ['000D8R-E', 'CPB-US'], 'reportId': '2799456', 'eventId': '1202587287', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Campbell's Co.(CPB-US), Bank of America Consumer & Retail Conference, 14-March-2023 1:00 PM ET\", 'storyDateTime': '2023-03-14T17:58:11Z', 'uploadDateTime': '2023-03-15T20:05:30Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.factset.com/v2/transcript"
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6495993', 'primaryIds': ['000HXM-E', 'ECL-US'], 'allIds': ['000HXM-E', 'ECL-US'], 'reportId': '2798890', 'eventId': '1202585941', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ecolab, Inc.(ECL-US), J.P. Morgan Industrials Conference, 14-March-2023 2:00 PM ET', 'storyDateTime': '2023-03-14T21:28:11Z', 'uploadDateTime': '2023-03-16T04:48:39Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CHEMS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&ke",
+  "empty_doc_rows": 16
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 100,
+ "to_process": 95,
  "no_transcript": 0,
- "scored": 93
+ "scored": 89
 }
