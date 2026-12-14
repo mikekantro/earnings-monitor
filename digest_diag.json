@@ -7,28 +7,13 @@
  "universe": 29,
  "raw_events": 0,
  "unique": 0,
- "transcripts_probe": "200",
+ "transcripts_probe": "403",
  "fallback_events": 0,
- "targeted": {
-  "chunks": [
-   [
-    0,
-    29
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'QURE-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6689595', 'primaryIds': ['0CDXXJ-E', 'QURE-US'], 'allIds': ['0CDXXJ-E', 'QURE-US'], 'reportId': '2864833', 'eventId': '1202750987', 'eventDate': '2023-06-21', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: uniQure NV(QURE-US), AMT-130 Phase I/II Clinical Trial Results Call, 21-June-2023 8:30 AM ET', 'storyDateTime': '2023-06-21T16:26:08Z', 'uploadDateTime': '2023-06-21T16:23:31Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:NL"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6689595', 'primaryIds': ['0CDXXJ-E', 'QURE-US'], 'allIds': ['0CDXXJ-E', 'QURE-US'], 'reportId': '2864833', 'eventId': '1202750987', 'eventDate': '2023-06-21', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: uniQure NV(QURE-US), AMT-130 Phase I/II Clinical Trial Results Call, 21-June-2023 8:30 AM ET', 'storyDateTime': '2023-06-21T16:26:08Z', 'uploadDateTime': '2023-06-21T16:23:31Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:NL', 'IN:BIOTEC', 'IN:HLTH', 'RN:BX', 'RN:EU', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS'",
-  "empty_doc_rows": 16
- },
+ "targeted": {},
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
  "to_process": 0,
