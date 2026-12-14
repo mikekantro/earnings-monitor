@@ -1,0 +1,767 @@
+{
+ "at": "2026-12-14T14:50",
+ "window": [
+  "2026-09-15",
+  "2026-12-14"
+ ],
+ "ids": {
+  "AES": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"f070b3b5-adba-4d6d-9edc-51792c78fee5\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-06-26",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: The AES Corp.(AES-US), Extraordinary Shareholders Meeting, 26-June-2026 10:00 AM ET",
+      "primaryIds": [
+       "0013FQ-E",
+       "AES-US"
+      ]
+     },
+     {
+      "date": "2026-04-29",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: The AES Corp.(AES-US), Annual General Meeting, 29-April-2026 10:00 AM ET",
+      "primaryIds": [
+       "0013FQ-E",
+       "AES-US"
+      ]
+     },
+     {
+      "date": "2025-11-05",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: The AES Corp.(AES-US), Q3 2025 Earnings Call, 5-November-2025 10:00 AM ET",
+      "primaryIds": [
+       "0013FQ-E",
+       "AES-US"
+      ]
+     },
+     {
+      "date": "2025-08-01",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: The AES Corp.(AES-US), Q2 2025 Earnings Call, 1-August-2025 10:00 AM ET",
+      "primaryIds": [
+       "0013FQ-E",
+       "AES-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "EQT": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-26",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 2",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-26",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 2",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"2fe92804-6020-4869-b2f7-38fedcabb1b7\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-10-26",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 2",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     },
+     {
+      "date": "2026-07-22",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Q2 2026 Earnings Call, 22-July-2026 10:00 AM ET",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     },
+     {
+      "date": "2026-04-22",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Q1 2026 Earnings Call, 22-April-2026 10:00 AM ET",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     },
+     {
+      "date": "2026-04-14",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: EQT Corp.(EQT-US), Annual General Meeting, 14-April-2026 9:00 AM ET",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-26",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 2",
+      "primaryIds": [
+       "000J8F-E",
+       "EQT-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "PTC": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"9b9bfa9a-3571-4071-912b-fb78e1fbc065\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-09-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: PTC, Inc.(PTC-US), Citi Global TMT Conference, 9-September-2026 10:10 AM ET",
+      "primaryIds": [
+       "000T43-E",
+       "PTC-US"
+      ]
+     },
+     {
+      "date": "2026-07-29",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: PTC, Inc.(PTC-US), Q3 2026 Earnings Call, 29-July-2026 5:00 PM ET",
+      "primaryIds": [
+       "000T43-E",
+       "PTC-US"
+      ]
+     },
+     {
+      "date": "2026-05-06",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: PTC, Inc.(PTC-US), Q2 2026 Earnings Call, 6-May-2026 5:00 PM ET",
+      "primaryIds": [
+       "000T43-E",
+       "PTC-US"
+      ]
+     },
+     {
+      "date": "2026-03-16",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: PTC, Inc.(PTC-US), Business Update Call, 16-March-2026 5:00 PM ET",
+      "primaryIds": [
+       "000T43-E",
+       "PTC-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "CRWD": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 4,
+    "first": [
+     {
+      "date": "2026-12-10",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Barclays Global Technology Conference, 10-December-",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Wells Fargo TMT Summit, 8-December-2026 3:00 PM ET",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-02",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), UBS Global Technology and AI Conference, 2-December",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-11-23",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Acquisition of Zscaler, Inc. by CrowdStrike Holding",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 4,
+    "first": [
+     {
+      "date": "2026-12-10",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Barclays Global Technology Conference, 10-December-",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Wells Fargo TMT Summit, 8-December-2026 3:00 PM ET",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-02",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), UBS Global Technology and AI Conference, 2-December",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-11-23",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Acquisition of Zscaler, Inc. by CrowdStrike Holding",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"e860181c-1353-4e09-a9e5-2af1c7615794\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-12-10",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Barclays Global Technology Conference, 10-December-",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Wells Fargo TMT Summit, 8-December-2026 3:00 PM ET",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-02",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), UBS Global Technology and AI Conference, 2-December",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-11-23",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Acquisition of Zscaler, Inc. by CrowdStrike Holding",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 4,
+    "first": [
+     {
+      "date": "2026-12-10",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Barclays Global Technology Conference, 10-December-",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Wells Fargo TMT Summit, 8-December-2026 3:00 PM ET",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-12-02",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), UBS Global Technology and AI Conference, 2-December",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     },
+     {
+      "date": "2026-11-23",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: CrowdStrike Holdings, Inc.(CRWD-US), Acquisition of Zscaler, Inc. by CrowdStrike Holding",
+      "primaryIds": [
+       "00DL89-E",
+       "CRWD-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "ED": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-06",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-06",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"aa3ad058-9f08-4dbc-ae8e-d9d6b54e575f\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-10-06",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     },
+     {
+      "date": "2026-05-18",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Annual General Meeting, 18-May-2026 10:00 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     },
+     {
+      "date": "2025-10-07",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 7-October-2025 8:30 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     },
+     {
+      "date": "2025-05-19",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Annual General Meeting, 19-May-2025 10:00 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2026-10-06",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET",
+      "primaryIds": [
+       "001TPD-E",
+       "ED-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "KVUE": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"c82db50b-cc9d-4fcf-978b-ad853452086b\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 21,
+    "first": [
+     {
+      "date": "2026-01-29",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "NEAR-REAL-TIME TRANSCRIPT: Kenvue, Inc.(KVUE-US), Extraordinary Shareholders Meeting, 29-January-2026 9:00 AM ",
+      "primaryIds": [
+       "0VGGWV-E",
+       "KVUE-US"
+      ]
+     },
+     {
+      "date": "2025-11-03",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Kenvue, Inc.(KVUE-US), Acquisition of Kenvue Inc.by Kimberly-Clark Corporation Call, 3-N",
+      "primaryIds": [
+       "0VGGWV-E",
+       "KVUE-US"
+      ]
+     },
+     {
+      "date": "2025-08-07",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Kenvue, Inc.(KVUE-US), Q2 2025 Earnings Call, 7-August-2025 8:30 AM ET",
+      "primaryIds": [
+       "0VGGWV-E",
+       "KVUE-US"
+      ]
+     },
+     {
+      "date": "2025-06-03",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Kenvue, Inc.(KVUE-US), Deutsche Bank Consumer Conference - Fireside Chat, 3-June-2025 6:",
+      "primaryIds": [
+       "0VGGWV-E",
+       "KVUE-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "MSFT": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 5,
+    "first": [
+     {
+      "date": "2026-12-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Barclays Global Technology Conference, 9-December-2026 5:00 PM",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Microsoft Corp.(MSFT-US), Annual General Meeting, 8-December-2026 11:30 AM ET",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-01",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), UBS Global Technology and AI Conference, 1-December-2026 10:55",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-11-16",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Microsoft Ignite - Q&A, 17-November-2026",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 5,
+    "first": [
+     {
+      "date": "2026-12-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Barclays Global Technology Conference, 9-December-2026 5:00 PM",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Microsoft Corp.(MSFT-US), Annual General Meeting, 8-December-2026 11:30 AM ET",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-01",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), UBS Global Technology and AI Conference, 1-December-2026 10:55",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-11-16",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Microsoft Ignite - Q&A, 17-November-2026",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"220cc871-55fc-416d-83d0-73d7b3a6cfae\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-12-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Barclays Global Technology Conference, 9-December-2026 5:00 PM",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Microsoft Corp.(MSFT-US), Annual General Meeting, 8-December-2026 11:30 AM ET",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-01",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), UBS Global Technology and AI Conference, 1-December-2026 10:55",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-11-16",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Microsoft Ignite - Q&A, 17-November-2026",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 5,
+    "first": [
+     {
+      "date": "2026-12-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Barclays Global Technology Conference, 9-December-2026 5:00 PM",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Microsoft Corp.(MSFT-US), Annual General Meeting, 8-December-2026 11:30 AM ET",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-12-01",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), UBS Global Technology and AI Conference, 1-December-2026 10:55",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     },
+     {
+      "date": "2026-11-16",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Microsoft Corp.(MSFT-US), Microsoft Ignite - Q&A, 17-November-2026",
+      "primaryIds": [
+       "000Q07-E",
+       "MSFT-US"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
