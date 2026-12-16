@@ -6758,7 +6758,16 @@
    "quote": "we're doing certain things that I think are just going to make the business a lot more efficient and probably, most importantly, just make us significantly more informed",
    "metric": "$40M\u2013$60M cost savings",
    "event_date": "2026-12-11"
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle Corp.",
+   "category": "product",
+   "headline": "Oracle embeds AI agents in Fusion Applications; token consumption hit 1 trillion tokens, up 41% QoQ, with 31,000+ NetSuite AI users.",
+   "quote": "our token consumption grew to over 1 trillion tokens across Fusion, which is a 41% quarter-over-quarter increase. And now, we have over 31,000 customers taking advantage of AI in NetSuite.",
+   "metric": "1 trillion tokens, +41% QoQ; 31,000+ customers using AI in NetSuite",
+   "event_date": "2026-12-16"
   }
  ],
- "updated": "2026-12-14T19:38:00"
+ "updated": "2026-12-16T01:01:15"
 }

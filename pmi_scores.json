@@ -25536,6 +25536,22 @@
       "ticker": "NX",
       "name": "Quanex Building Products Corp.",
       "date": "2026-12-11"
+    },
+    {
+      "new_orders": 95,
+      "output": 92,
+      "employment": 60,
+      "prices": 85,
+      "supply_chains": 72,
+      "demand_breadth": 75,
+      "composite": 84,
+      "sector": "Technology",
+      "confidence": 3,
+      "key_signal": "Oracle's $638B RPO backlog, $42B in new cloud infrastructure contracts signed in a single quarter, and 146% YoY OCI revenue growth signal that AI-driven hyperscale compute demand is accelerating far beyond current supply capacity, with enterprises pre-funding capacity years in advance.",
+      "composite_model": 87,
+      "ticker": "ORCL",
+      "name": "Oracle Corp.",
+      "date": "2026-12-16"
     }
   ]
 }
