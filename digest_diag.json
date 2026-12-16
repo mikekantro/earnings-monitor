@@ -4,16 +4,16 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 40,
+ "universe": 32,
  "raw_events": 0,
- "unique": 8,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 8,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    40
+    32
    ]
   ],
   "sample": {
@@ -22,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FIZZ-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HTLD-US', 'documents': []}"
   },
-  "empty_doc_rows": 28,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6502741', 'primaryIds': ['0C46ZQ-E', 'BJ-US'], 'allIds': ['0C46ZQ-E', 'BJ-US'], 'reportId': '2777184', 'eventId': '1202537899', 'eventDate': '2023-03-09', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Investor Day - Q4 2022, 9-March-2023 8:30 AM ET\", 'storyDateTime': '2023-03-09T12:46:12Z', 'uploadDateTime': '2023-03-21T03:35:38Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX'], 'transcriptsUrl': 'https://api",
+  "empty_doc_rows": 27,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6367866', 'primaryIds': ['0JQ4B6-E', 'IAA-US'], 'allIds': ['0JQ4B6-E', 'IAA-US'], 'reportId': '2772790', 'eventId': '1202529538', 'eventDate': '2023-01-23', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: IAA, Inc.(IAA-US), Ritchie Bros and IAA Merger Call, 23-January-2023 8:00 AM ET', 'storyDateTime': '2023-01-23T14:22:11Z', 'uploadDateTime': '2023-01-23T23:27:11Z', 'eventType': 'SpecialSituation', 'categories': ['RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'LN:EN', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA'],",
   "cusip": {
-   "asked": 37,
-   "found": 5
+   "asked": 32,
+   "found": 0
   }
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 8,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 8
+ "scored": 0
 }
