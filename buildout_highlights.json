@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:20:27.110491",
+ "generated": "2026-12-16T22:19:21.442967",
  "window": [
   "2026-07-15",
   "2026-12-16"
@@ -3644,6 +3644,26 @@
    "direction": "accelerating",
    "headline": "Photronics cites US semiconductor reshoring and regionalization driving demand for advanced photomasks and capacity expansion at Allen facility.",
    "event_date": "2026-12-09"
+  },
+  {
+   "ticker": "ABM",
+   "company": "ABM Industries, Inc.",
+   "channel": "data_center_construction",
+   "quote": "semiconductor, data center and microgrids. We're seeing just tremendous opportunities ... the $1.5 billion pipeline in data center and microgrid",
+   "metric": "$1.5 billion pipeline in data center and microgrid opportunities; $600 million Technical Solutions backlog",
+   "direction": "accelerating",
+   "headline": "ABM Industries cites data-center and microgrid infrastructure demand as driver of its Technical Solutions segment growth and record new bookings.",
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle Corp.",
+   "channel": "hyperscaler_platform",
+   "quote": "We brought AI compute capacity online earlier than we expected, and that capacity began contributing to revenue in Q2, alongside the megawatts we brought online in the later part of Q1. We also completed our gigawatt-scale AI data center campus in Abilene, Texas.",
+   "metric": "gigawatt-scale AI data center campus in Abilene, Texas with 455,000 GB200s across 832 megawatts of IT load",
+   "direction": "accelerating",
+   "headline": "Oracle cites earlier-than-expected AI compute capacity delivery and completed gigawatt-scale data center as drivers of Q2 cloud revenue acceleration and outperformance.",
+   "event_date": "2026-12-14"
   }
  ]
 }

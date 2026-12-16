@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:20:28.734524",
+ "generated": "2026-12-16T22:19:31.853314",
  "window": [
   "2026-07-15",
   "2026-12-16"
@@ -7912,6 +7912,42 @@
    "quote": "we've got many parts of our business that are going to be positively impacted from a cost savings point of view based on what we're doing with AI",
    "metric": "$40M\u2013$60M cost savings (AI is one contributor among several)",
    "event_date": "2026-12-10"
+  },
+  {
+   "ticker": "ABM",
+   "company": "ABM Industries, Inc.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "ABM building AI-enabled labor management tool to generate tangible labor savings and improve workforce productivity",
+   "quote": "We are building an AI-enabled labor management capability that takes consistent standards and site specific information and turns them into better forecasts and insights",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "NDSN",
+   "company": "Nordson Corp.",
+   "category": "efficiency",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Nordson sees AI-driven semiconductor demand as key growth driver for Advanced Technology Solutions segment.",
+   "quote": "we are in the semiconductor fabrication, which is related to AI demand and continues to drive that growth",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "ORCL",
+   "company": "Oracle Corp.",
+   "category": "product",
+   "margin_claim": false,
+   "margin_quote": "",
+   "margin_metric": null,
+   "headline": "Oracle embeds AI agents and agentic applications in Fusion and NetSuite products sold to enterprise customers.",
+   "quote": "When AI agents run inside our stack, they can safely and more cost-effectively execute work across workflows within the systems that our customers are already using to run their businesses.",
+   "metric": "over 1 trillion tokens across Fusion (41% quarter-over-quarter increase); over 31,000 customers taking advantage of AI in NetSuite",
+   "event_date": "2026-12-14"
   }
  ]
 }
