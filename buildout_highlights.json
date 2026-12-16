@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T23:00:51.908528",
+ "generated": "2026-12-16T07:08:55.442662",
  "window": [
   "2026-07-15",
-  "2026-12-15"
+  "2026-12-16"
  ],
  "highlights": [
   {
@@ -34,16 +34,6 @@
    "direction": "accelerating",
    "headline": "Insteel Industries cites data center-related project delays affecting shipments, expects acceleration in Q4 as a key growth driver for engineered structural mesh products.",
    "event_date": "2026-07-16"
-  },
-  {
-   "ticker": "ORCL",
-   "company": "Oracle Corp.",
-   "channel": "hyperscaler_platform",
-   "quote": "We delivered 850 megawatts of AI capacity, containing more than 300,000 GPUs to customers since the end of Q4. Delivery in Q1 is almost three times what we delivered in all of Q4 and 73% of the total capacity we delivered last fiscal year.",
-   "metric": "850 megawatts of AI capacity delivered in Q1; 300,000+ GPUs; Cloud Infrastructure revenue up 121% YoY",
-   "direction": "accelerating",
-   "headline": "Oracle cites AI infrastructure capacity delivery and GPU demand as drivers of record Cloud Infrastructure revenue growth of 121% in Q1 FY2027.",
-   "event_date": "2026-09-10"
   },
   {
    "ticker": "PAG",

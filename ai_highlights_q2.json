@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T23:00:53.071986",
+ "generated": "2026-12-16T07:08:57.067487",
  "window": [
   "2026-07-15",
-  "2026-12-15"
+  "2026-12-16"
  ],
  "highlights": [
   {
@@ -208,18 +208,6 @@
    "quote": "We are now evaluating, experimenting and using AI that can help us accelerate software development, automate repetitive work, improve forecasting, identify operational abnormalities, and help employees analyze information more quickly.",
    "metric": null,
    "event_date": "2026-08-05"
-  },
-  {
-   "ticker": "ORCL",
-   "company": "Oracle Corp.",
-   "category": "product",
-   "margin_claim": false,
-   "margin_quote": "",
-   "margin_metric": null,
-   "headline": "Oracle embeds AI agents in Fusion and NetSuite apps sold to customers; 150M+ AI uses per quarter with 2,300+ agents in production.",
-   "quote": "Customers used our embedded AI capabilities more than 150 million times during the quarter, with usage growing 42% sequentially. Our AI agents executed more than 3.5 million times in production during the quarter",
-   "metric": "150M+ AI uses per quarter; 3.5M agent executions; 2,300+ agents in production; 900B tokens consumed; 42% sequential usage growth",
-   "event_date": "2026-09-10"
   },
   {
    "ticker": "ACN",
