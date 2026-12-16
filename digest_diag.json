@@ -1,19 +1,23 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-04-01T00:00:00Z",
-  "2023-06-30T23:59:59Z"
+  "2023-01-01T00:00:00Z",
+  "2023-03-31T23:59:59Z"
  ],
- "universe": 4,
+ "universe": 100,
  "raw_events": 0,
- "unique": 0,
+ "unique": 60,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 60,
  "targeted": {
   "chunks": [
    [
     0,
-    4
+    50
+   ],
+   [
+    50,
+    50
    ]
   ],
   "sample": {
@@ -22,16 +26,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'VIR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6683297', 'primaryIds': ['0GRJYQ-E', 'VIR-US'], 'allIds': ['0GRJYQ-E', 'VIR-US'], 'reportId': '2857182', 'eventId': '1202734307', 'eventDate': '2023-06-12', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Vir Biotechnology, Inc.(VIR-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 1:40 PM ET', 'storyDateTime': '2023-06-13T06:02:09Z', 'uploadDateTime': '2023-06-17T06:15:46Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'D"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HOPE-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6371405', 'primaryIds': ['0GFNQ1-E', 'HOPE-US'], 'allIds': ['0GFNQ1-E', 'HOPE-US'], 'reportId': '2764658', 'eventId': '1202513481', 'eventDate': '2023-01-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Hope Bancorp, Inc.(HOPE-US), Q4 2022 Earnings Call, 24-January-2023 12:30 PM ET', 'storyDateTime': '2023-01-24T17:10:13Z', 'uploadDateTime': '2023-01-25T04:41:11Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_M"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6683297', 'primaryIds': ['0GRJYQ-E', 'VIR-US'], 'allIds': ['0GRJYQ-E', 'VIR-US'], 'reportId': '2857182', 'eventId': '1202734307', 'eventDate': '2023-06-12', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Vir Biotechnology, Inc.(VIR-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 1:40 PM ET', 'storyDateTime': '2023-06-13T06:02:09Z', 'uploadDateTime': '2023-06-17T06:15:46Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com",
-  "empty_doc_rows": 2
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6371405', 'primaryIds': ['0GFNQ1-E', 'HOPE-US'], 'allIds': ['0GFNQ1-E', 'HOPE-US'], 'reportId': '2764658', 'eventId': '1202513481', 'eventDate': '2023-01-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Hope Bancorp, Inc.(HOPE-US), Q4 2022 Earnings Call, 24-January-2023 12:30 PM ET', 'storyDateTime': '2023-01-24T17:10:13Z', 'uploadDateTime': '2023-01-25T04:41:11Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS'], 'transcriptsUrl': 'https://",
+  "empty_doc_rows": 28
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 60,
  "no_transcript": 0,
- "scored": 0
+ "scored": 60
 }
