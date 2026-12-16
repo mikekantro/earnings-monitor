@@ -4,7 +4,7 @@
   "2026-07-01T00:00:00Z",
   "2026-09-30T23:59:59Z"
  ],
- "universe": 32,
+ "universe": 3,
  "raw_events": 0,
  "unique": 0,
  "transcripts_probe": "200",
@@ -13,7 +13,7 @@
   "chunks": [
    [
     0,
-    32
+    3
    ]
   ],
   "sample": {
@@ -22,12 +22,11 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ROKU-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'WS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8853894', 'primaryIds': ['0XWZ7D-E', 'WS-US'], 'allIds': ['0XWZ7D-E', 'WS-US'], 'reportId': '3549963', 'eventId': '1204486718', 'eventDate': '2026-09-23', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Worthington Steel, Inc.(WS-US), Annual General Meeting, 23-September-2026 8:30 AM ET', 'storyDateTime': '2026-09-23T08:57:56Z', 'uploadDateTime': '2026-10-06T11:33:51Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'IN:METAL', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN"
   },
-  "empty_doc_rows": 26,
-  "sample_doc": "{'requestId': 'SUPN.XX2-US', 'error': {'code': 'Bad Request', 'title': 'Missing / Invalid Parameters', 'detail': \"The parameter 'id' should be valid\"}}",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8853894', 'primaryIds': ['0XWZ7D-E', 'WS-US'], 'allIds': ['0XWZ7D-E', 'WS-US'], 'reportId': '3549963', 'eventId': '1204486718', 'eventDate': '2026-09-23', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Worthington Steel, Inc.(WS-US), Annual General Meeting, 23-September-2026 8:30 AM ET', 'storyDateTime': '2026-09-23T08:57:56Z', 'uploadDateTime': '2026-10-06T11:33:51Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'IN:METAL', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX'], 'transcriptsUrl': 'https://api.facts",
   "cusip": {
-   "asked": 32,
+   "asked": 3,
    "found": 0
   }
  },
