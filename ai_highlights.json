@@ -6767,7 +6767,25 @@
    "quote": "our token consumption grew to over 1 trillion tokens across Fusion, which is a 41% quarter-over-quarter increase. And now, we have over 31,000 customers taking advantage of AI in NetSuite.",
    "metric": "1 trillion tokens, +41% QoQ; 31,000+ customers using AI in NetSuite",
    "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "ABM",
+   "company": "ABM Industries, Inc.",
+   "category": "efficiency",
+   "headline": "ABM building AI-enabled labor management tool to improve staffing forecasts and generate tangible labor cost savings",
+   "quote": "We are building an AI-enabled labor management capability that takes consistent standards and site specific information and turns them into better forecasts and insights",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "NDSN",
+   "company": "Nordson Corp.",
+   "category": "efficiency",
+   "headline": "Nordson sees AI-driven semiconductor demand benefiting its advanced packaging and fab equipment businesses.",
+   "quote": "we are in the semiconductor fabrication, which is, you know, related to AI demand and continues to grow, you know, drive that growth.",
+   "metric": null,
+   "event_date": "2026-12-16"
   }
  ],
- "updated": "2026-12-16T15:45:08"
+ "updated": "2026-12-16T15:55:44"
 }

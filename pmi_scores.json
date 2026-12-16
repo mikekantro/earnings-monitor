@@ -25552,6 +25552,38 @@
       "ticker": "ORCL",
       "name": "Oracle Corp.",
       "date": "2026-12-16"
+    },
+    {
+      "new_orders": 72,
+      "output": 68,
+      "employment": 55,
+      "prices": 60,
+      "supply_chains": 62,
+      "demand_breadth": 58,
+      "composite": 65,
+      "sector": "Industrials",
+      "confidence": 3,
+      "key_signal": "ABM's semiconductor and data center facilities business reached $1.1B in FY2026 (12% of revenue, up from 9%) with semiconductor work growing 66% organically, confirming sustained downstream demand from AI/data infrastructure capex with a $1.5B+ qualified pipeline providing significant forward runway.",
+      "composite_model": 65,
+      "ticker": "ABM",
+      "name": "ABM Industries, Inc.",
+      "date": "2026-12-16"
+    },
+    {
+      "new_orders": 78,
+      "output": 76,
+      "employment": 55,
+      "prices": 65,
+      "supply_chains": 68,
+      "demand_breadth": 62,
+      "composite": 70,
+      "sector": "Industrials",
+      "confidence": 3,
+      "key_signal": "Backlog up 36% year-over-year and ATS segment posting 33% organic growth signals the semiconductor and electronics capex upcycle is firmly intact heading into 2027.",
+      "composite_model": 71,
+      "ticker": "NDSN",
+      "name": "Nordson Corp.",
+      "date": "2026-12-16"
     }
   ]
 }
