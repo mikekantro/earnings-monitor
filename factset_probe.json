@@ -1,26 +1,58 @@
 {
- "at": "2026-12-14T14:54",
+ "at": "2026-12-16T15:38",
  "window": [
-  "2026-09-15",
-  "2026-12-14"
+  "2023-01-01",
+  "2023-03-31"
  ],
  "ids": {
-  "ABM": [
+  "ANSS": [
    {
     "variant": "as the digest asks (primaryId, dates)",
     "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-11-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: ABM Industries, Inc.(ABM-US), Baird Global Industrial Conference, 12-November-2026 10:05",
-      "primaryIds": [
-       "000BGB-E",
-       "ABM-US"
-      ]
-     }
-    ]
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"e732d6c4-fbe3-4ef2-aaec-5551bb36f541\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "ATVI": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"2afe240a-427a-4045-a5fc-e5b49ff620b7\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
    },
    {
     "variant": "no dates",
@@ -28,139 +60,105 @@
     "docs": 50,
     "first": [
      {
-      "date": "2026-11-12",
+      "date": "2022-01-18",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Acquisition of Activision Blizzard Inc by Microsoft ",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-11-02",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q3 2021 Earnings Call, 2-November-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-08-03",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q2 2021 Earnings Call, 3-August-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-05-04",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q1 2021 Earnings Call, 4-May-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "CHD": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-02-22",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: ABM Industries, Inc.(ABM-US), Baird Global Industrial Conference, 12-November-2026 10:05",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-Feb",
       "primaryIds": [
-       "000BGB-E",
-       "ABM-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
-      "date": "2026-09-08",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: ABM Industries, Inc.(ABM-US), Q3 2026 Earnings Call, 8-September-2026 8:30 AM ET",
-      "primaryIds": [
-       "000BGB-E",
-       "ABM-US"
-      ]
-     },
-     {
-      "date": "2026-06-05",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: ABM Industries, Inc.(ABM-US), Q2 2026 Earnings Call, 5-June-2026 8:30 AM ET",
-      "primaryIds": [
-       "000BGB-E",
-       "ABM-US"
-      ]
-     },
-     {
-      "date": "2026-03-25",
+      "date": "2023-02-03",
       "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: ABM Industries, Inc.(ABM-US), Annual General Meeting, 25-March-2026 11:00 AM ET",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Analyst Day - Q4 2022, 3-February-2023 1:00 PM ET",
       "primaryIds": [
-       "000BGB-E",
-       "ABM-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      }
     ]
-   }
-  ],
-  "BANF": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
    },
    {
-    "variant": "no dates",
+    "variant": "any mention (dates)",
     "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "BFS": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "BHF": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 43,
+    "docs": 2,
     "first": [
      {
-      "date": "2026-06-02",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Brighthouse Financial, Inc.(BHF-US), Annual General Meeting, 2-June-2026 8:00 AM ET",
+      "date": "2023-02-22",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-Feb",
       "primaryIds": [
-       "0GKYGX-E",
-       "BHF-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
-      "date": "2026-02-12",
+      "date": "2023-02-03",
       "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Brighthouse Financial, Inc.(BHF-US), Extraordinary Shareholders Meeting, 12-February-2026 8:00",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Analyst Day - Q4 2022, 3-February-2023 1:00 PM ET",
       "primaryIds": [
-       "0GKYGX-E",
-       "BHF-US"
-      ]
-     },
-     {
-      "date": "2025-08-08",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Brighthouse Financial, Inc.(BHF-US), Q2 2025 Earnings Call, 8-August-2025 8:00 AM ET",
-      "primaryIds": [
-       "0GKYGX-E",
-       "BHF-US"
-      ]
-     },
-     {
-      "date": "2025-06-12",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Brighthouse Financial, Inc.(BHF-US), Annual General Meeting, 12-June-2025 8:00 AM ET",
-      "primaryIds": [
-       "0GKYGX-E",
-       "BHF-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      }
     ]
-   }
-  ],
-  "BLFS": [
+   },
    {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: BioLife Solutions, Inc.(BLFS-US), Extraordinary Shareholders Meeting, 5-October-2026 9:00 AM E",
-      "primaryIds": [
-       "000FF0-E",
-       "BLFS-US"
-      ]
-     }
-    ]
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"55af3680-e62c-4402-a0d5-89e5dec54277\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
    },
    {
     "variant": "no dates",
@@ -168,292 +166,168 @@
     "docs": 50,
     "first": [
      {
-      "date": "2026-10-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: BioLife Solutions, Inc.(BLFS-US), Extraordinary Shareholders Meeting, 5-October-2026 9:00 AM E",
-      "primaryIds": [
-       "000FF0-E",
-       "BLFS-US"
-      ]
-     },
-     {
-      "date": "2026-05-07",
+      "date": "2026-10-30",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: BioLife Solutions, Inc.(BLFS-US), Q1 2026 Earnings Call, 7-May-2026 4:30 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Q3 2026 Earnings Call, 30-October-2026 10:00 AM ET",
       "primaryIds": [
-       "000FF0-E",
-       "BLFS-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
-     {
-      "date": "2026-02-26",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: BioLife Solutions, Inc.(BLFS-US), Q4 2025 Earnings Call, 26-February-2026 4:30 PM ET",
-      "primaryIds": [
-       "000FF0-E",
-       "BLFS-US"
-      ]
-     },
-     {
-      "date": "2025-11-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: BioLife Solutions, Inc.(BLFS-US), Q3 2025 Earnings Call, 6-November-2025 4:30 PM ET",
-      "primaryIds": [
-       "000FF0-E",
-       "BLFS-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "BRK.B": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 17,
-    "first": [
-     {
-      "date": "2026-05-02",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 2-May-2026 9:15 AM ET",
-      "primaryIds": [
-       "000CS1-E",
-       "BRK.B-US"
-      ]
-     },
-     {
-      "date": "2026-05-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Gabelli Value Investor Conference - Panel, 1-May-202",
-      "primaryIds": [
-       "000CS1-E",
-       "BRK.B-US"
-      ]
-     },
-     {
-      "date": "2025-05-03",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 3-May-2025 8:30 AM ET",
-      "primaryIds": [
-       "000CS1-E",
-       "BRK.B-US"
-      ]
-     },
-     {
-      "date": "2025-05-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Gabelli Omaha Value Investor Conference - Panel, 2-M",
-      "primaryIds": [
-       "000CS1-E",
-       "BRK.B-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "CART": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 25,
-    "first": [
      {
       "date": "2026-09-09",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Maplebear, Inc.(CART-US), Goldman Sachs Communacopia + Technology Conference, 9-Septembe",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Barclays Global Consumer Staples Conference, 9-Septem",
       "primaryIds": [
-       "0CTJ3V-E",
-       "CART-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
-      "date": "2026-08-06",
+      "date": "2026-07-31",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Maplebear, Inc.(CART-US), Q2 2026 Earnings Call, 6-August-2026 5:00 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Q2 2026 Earnings Call, 31-July-2026 10:00 AM ET",
       "primaryIds": [
-       "0CTJ3V-E",
-       "CART-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
-      "date": "2026-06-04",
+      "date": "2026-06-02",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Maplebear, Inc.(CART-US), Baird Global Consumer, Technology & Services Conference, 4-Jun",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), dbAccess Global Consumer Conference, 2-June-2026 6:00",
       "primaryIds": [
-       "0CTJ3V-E",
-       "CART-US"
+       "000DQG-E",
+       "CHD-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-02-22",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-Feb",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
+      ]
+     },
+     {
+      "date": "2023-02-03",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Analyst Day - Q4 2022, 3-February-2023 1:00 PM ET",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "BJ": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2023-03-09",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Investor Day - Q4 2022, 9-March-2023 8:30 AM ",
+      "primaryIds": [
+       "0C46ZQ-E",
+       "BJ-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2023-03-09",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Investor Day - Q4 2022, 9-March-2023 8:30 AM ",
+      "primaryIds": [
+       "0C46ZQ-E",
+       "BJ-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"c3e9f9ad-e888-4fe7-92b9-2002d497c491\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-11-20",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Q3 2026 Earnings Call, 20-November-2026 8:30 ",
+      "primaryIds": [
+       "0C46ZQ-E",
+       "BJ-US"
+      ]
+     },
+     {
+      "date": "2026-08-21",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Q2 2026 Earnings Call, 21-August-2026 8:00 AM",
+      "primaryIds": [
+       "0C46ZQ-E",
+       "BJ-US"
+      ]
+     },
+     {
+      "date": "2026-06-18",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Annual General Meeting, 18-June-2026 8:00 AM ET",
+      "primaryIds": [
+       "0C46ZQ-E",
+       "BJ-US"
       ]
      },
      {
       "date": "2026-05-22",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Maplebear, Inc.(CART-US), Annual General Meeting, 22-May-2026 12:30 PM ET",
-      "primaryIds": [
-       "0CTJ3V-E",
-       "CART-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "CENTA": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 4,
-    "first": [
-     {
-      "date": "2026-12-10",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), KBCM Consumer Conference, 10-December-2026 2:15 PM ET",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Bank of America Leveraged Finance Conference, 1-Decem",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Morgan Stanley Global Consumer & Retail Conference, 1",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-11-23",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Q4 2026 Earnings Call, 23-November-2026 4:30 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Q1 2026 Earnings Call, 22-May-2026 8:30 AM ET",
       "primaryIds": [
-       "00127G-E",
-       "CENT-US"
+       "0C46ZQ-E",
+       "BJ-US"
       ]
      }
     ]
    },
    {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-12-10",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), KBCM Consumer Conference, 10-December-2026 2:15 PM ET",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Bank of America Leveraged Finance Conference, 1-Decem",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Morgan Stanley Global Consumer & Retail Conference, 1",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     },
-     {
-      "date": "2026-11-23",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Central Garden & Pet Co.(CENT-US), Q4 2026 Earnings Call, 23-November-2026 4:30 PM ET",
-      "primaryIds": [
-       "00127G-E",
-       "CENT-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "CFFN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 2,
-    "first": [
-     {
-      "date": "2011-11-02",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Capitol Federal Financial, Inc.(CFFN-US), Stifel, Nicolaus & Company Inc. Bank Conferenc",
-      "primaryIds": [
-       "0BBH5R-E",
-       "CFFN-US"
-      ]
-     },
-     {
-      "date": "2010-02-25",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Capitol Federal Financial, Inc.(CFFN-US), Keefe, Bruyette, & Wood's Regional Bank Invest",
-      "primaryIds": [
-       "0BBH5R-E",
-       "CFFN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "CHCO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
+    "variant": "bare ticker (dates)",
     "status": 200,
     "docs": 1,
     "first": [
      {
-      "date": "2012-08-03",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: City Holding Co.(CHCO-US), City Holding Company and Community Financial Corporation Merg",
+      "date": "2023-03-09",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: BJ's Wholesale Club Holdings, Inc.(BJ-US), Investor Day - Q4 2022, 9-March-2023 8:30 AM ",
       "primaryIds": [
-       "000DST-E",
-       "CHCO-US"
+       "0C46ZQ-E",
+       "BJ-US"
       ]
      }
     ]
    }
   ],
-  "COKE": [
+  "CALM": [
    {
     "variant": "as the digest asks (primaryId, dates)",
     "status": 200,
@@ -461,3214 +335,121 @@
     "first": []
    },
    {
-    "variant": "no dates",
+    "variant": "any mention (dates)",
     "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2023-02-21",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Coca-Cola Consolidated, Inc.(COKE-US), Consumer Analyst Group of New York Conference, 21",
-      "primaryIds": [
-       "000DWX-E",
-       "COKE-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "CSR": [
+    "docs": 0,
+    "first": []
+   },
    {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-11-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Centerspace(CSR-US), Extraordinary Shareholders Meeting, 10-November-2026 10:30 AM ET",
-      "primaryIds": [
-       "000N5X-E",
-       "CSR-US"
-      ]
-     }
-    ]
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"4e27bd25-7259-4a4c-b83b-ef3e6c530558\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
    },
    {
     "variant": "no dates",
     "status": 200,
-    "docs": 50,
+    "docs": 33,
     "first": [
      {
-      "date": "2026-11-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Centerspace(CSR-US), Extraordinary Shareholders Meeting, 10-November-2026 10:30 AM ET",
-      "primaryIds": [
-       "000N5X-E",
-       "CSR-US"
-      ]
-     },
-     {
-      "date": "2026-09-09",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Centerspace(CSR-US), Independence Realty Trust, Inc. and Centerspace Merger Call, 9-Sept",
-      "primaryIds": [
-       "000N5X-E",
-       "CSR-US"
-      ]
-     },
-     {
-      "date": "2026-08-04",
+      "date": "2026-09-30",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Centerspace(CSR-US), Q2 2026 Earnings Call, 4-August-2026 10:00 AM ET",
+      "headline": "CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Q1 2027 Earnings Call, 30-September-2026 9:00 AM ET",
       "primaryIds": [
-       "000N5X-E",
-       "CSR-US"
-      ]
-     },
-     {
-      "date": "2026-05-13",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Centerspace(CSR-US), Annual General Meeting, 13-May-2026 12:00 PM ET",
-      "primaryIds": [
-       "000N5X-E",
-       "CSR-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "DFH": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "DV": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-29",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: DoubleVerify Holdings, Inc.(DV-US), Extraordinary Shareholders Meeting, 29-October-2026 10:00 ",
-      "primaryIds": [
-       "0MTW3J-E",
-       "DV-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-10-29",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: DoubleVerify Holdings, Inc.(DV-US), Extraordinary Shareholders Meeting, 29-October-2026 10:00 ",
-      "primaryIds": [
-       "0MTW3J-E",
-       "DV-US"
-      ]
-     },
-     {
-      "date": "2026-06-04",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: DoubleVerify Holdings, Inc.(DV-US), Bank of America Global Technology Conference, 4-June",
-      "primaryIds": [
-       "0MTW3J-E",
-       "DV-US"
-      ]
-     },
-     {
-      "date": "2026-05-18",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: DoubleVerify Holdings, Inc.(DV-US), JP Morgan Global Technology, Media, and Communicatio",
-      "primaryIds": [
-       "0MTW3J-E",
-       "DV-US"
-      ]
-     },
-     {
-      "date": "2026-05-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: DoubleVerify Holdings, Inc.(DV-US), Needham Technology Media Consumer Conference, 12-May",
-      "primaryIds": [
-       "0MTW3J-E",
-       "DV-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "ECHO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-08-03",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: EchoStar Corp.(ECHO-US), Q2 2026 Earnings Call, 3-August-2026 12:00 PM ET",
-      "primaryIds": [
-       "009RJM-E",
-       "ECHO-US"
-      ]
-     },
-     {
-      "date": "2026-03-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: EchoStar Corp.(SATS-US), Q4 2025 Earnings Call, 2-March-2026 11:00 AM ET",
-      "primaryIds": [
-       "009RJM-E",
-       "ECHO-US"
-      ]
-     },
-     {
-      "date": "2025-11-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: EchoStar Corp.(SATS-US), Q3 2025 Earnings Call, 6-November-2025 11:00 AM ET",
-      "primaryIds": [
-       "009RJM-E",
-       "ECHO-US"
-      ]
-     },
-     {
-      "date": "2025-09-15",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: EchoStar Corp.(ECHO-US), World Space Business Summit, 15-September-2025 4:00 AM ET",
-      "primaryIds": [
-       "009RJM-E",
-       "ECHO-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "EXPD": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-11-18",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Expeditors International of Washington, Inc.(EXPD-US), Investor Day, 18-November-2026 8:",
-      "primaryIds": [
-       "000JF5-E",
-       "EXPD-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 3,
-    "first": [
-     {
-      "date": "2026-11-18",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Expeditors International of Washington, Inc.(EXPD-US), Investor Day, 18-November-2026 8:",
-      "primaryIds": [
-       "000JF5-E",
-       "EXPD-US"
-      ]
-     },
-     {
-      "date": "2026-02-23",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Expeditors International of Washington, Inc.(EXPD-US), IEEPA Tariff Decision and Implica",
-      "primaryIds": [
-       "000JF5-E",
-       "EXPD-US"
-      ]
-     },
-     {
-      "date": "2015-09-02",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Expeditors International of Washington, Inc.(EXPD-US), Investor Day, 2-September-2015 12",
-      "primaryIds": [
-       "000JF5-E",
-       "EXPD-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "FBNC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "FCFS": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 5,
-    "first": [
-     {
-      "date": "2021-10-28",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: FirstCash, Inc.(FCFS-US), Acquisition of American First Finance, Inc by FirstCash, Inc. ",
-      "primaryIds": [
-       "0Q0XDH-E",
-       "FCFS-US"
-      ]
-     },
-     {
-      "date": "2016-04-28",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: First Cash Financial Services, Inc.(PAWNU-US), First Cash Financial Services and Cash Am",
-      "primaryIds": [
-       "0Q0XDH-E",
-       "PAWNU-US"
-      ]
-     },
-     {
-      "date": "2012-06-05",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: First Cash Financial Services, Inc.(PAWNU-US), Stephens Spring Investment Conference, 5-",
-      "primaryIds": [
-       "0Q0XDH-E",
-       "PAWNU-US"
-      ]
-     },
-     {
-      "date": "2012-03-13",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: First Cash Financial Services, Inc.(PAWNU-US), Roth Capital Partners OC Growth Conferenc",
-      "primaryIds": [
-       "0Q0XDH-E",
-       "PAWNU-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "FFIN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 22,
-    "first": [
-     {
-      "date": "2026-04-28",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: First Financial Bankshares, Inc.(FFIN-US), Annual General Meeting, 28-April-2026 11:30 AM ET",
-      "primaryIds": [
-       "000JRC-E",
-       "FFIN-US"
-      ]
-     },
-     {
-      "date": "2025-04-29",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: First Financial Bankshares, Inc.(FFIN-US), Annual General Meeting, 29-April-2025 11:30 AM ET",
-      "primaryIds": [
-       "000JRC-E",
-       "FFIN-US"
-      ]
-     },
-     {
-      "date": "2024-04-23",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: First Financial Bankshares, Inc.(FFIN-US), Annual General Meeting, 23-April-2024 11:30 AM ET",
-      "primaryIds": [
-       "000JRC-E",
-       "FFIN-US"
-      ]
-     },
-     {
-      "date": "2023-04-25",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: First Financial Bankshares, Inc.(FFIN-US), Annual General Meeting, 25-April-2023 11:30 AM ET",
-      "primaryIds": [
-       "000JRC-E",
-       "FFIN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "FIZZ": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "FOX": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 4,
-    "first": [
-     {
-      "date": "2026-12-08",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Fox Corp.(FOXA-US), UBS Global Media and Communications Conference, 8-December-2026 11:1",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-11-04",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Fox Corp.(FOXA-US), Annual General Meeting, 4-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-11-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Fox Corp.(FOXA-US), Q1 2027 Earnings Call, 2-November-2026 8:30 AM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-10-14",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Fox Corp.(FOXA-US), Extraordinary Shareholders Meeting, 14-October-2026 3:00 PM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-12-08",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Fox Corp.(FOXA-US), UBS Global Media and Communications Conference, 8-December-2026 11:1",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-11-04",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Fox Corp.(FOXA-US), Annual General Meeting, 4-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-11-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Fox Corp.(FOXA-US), Q1 2027 Earnings Call, 2-November-2026 8:30 AM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     },
-     {
-      "date": "2026-10-14",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Fox Corp.(FOXA-US), Extraordinary Shareholders Meeting, 14-October-2026 3:00 PM ET",
-      "primaryIds": [
-       "0KHSWP-E",
-       "FOXA-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "GHC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 30,
-    "first": [
-     {
-      "date": "2026-05-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 5-May-2026 8:30 AM ET",
-      "primaryIds": [
-       "000YPP-E",
-       "GHC-US"
-      ]
-     },
-     {
-      "date": "2025-12-09",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Investor Day, 9-December-2025 1:00 PM ET",
-      "primaryIds": [
-       "000YPP-E",
-       "GHC-US"
-      ]
-     },
-     {
-      "date": "2025-05-06",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Annual General Meeting, 6-May-2025 8:30 AM ET",
-      "primaryIds": [
-       "000YPP-E",
-       "GHC-US"
-      ]
-     },
-     {
-      "date": "2024-12-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Graham Holdings Co.(GHC-US), Investor Day, 10-December-2024 1:00 PM ET",
-      "primaryIds": [
-       "000YPP-E",
-       "GHC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "GME": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-07-07",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: GameStop Corp.(GME-US), Annual General Meeting, 7-July-2026 11:00 AM ET",
-      "primaryIds": [
-       "00797Q-E",
-       "GME-US"
-      ]
-     },
-     {
-      "date": "2025-06-12",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: GameStop Corp.(GME-US), Annual General Meeting, 12-June-2025 11:00 AM ET",
-      "primaryIds": [
-       "00797Q-E",
-       "GME-US"
-      ]
-     },
-     {
-      "date": "2023-06-15",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: GameStop Corp.(GME-US), Annual General Meeting, 15-June-2023 11:00 AM ET",
-      "primaryIds": [
-       "00797Q-E",
-       "GME-US"
-      ]
-     },
-     {
-      "date": "2023-03-21",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: GameStop Corp.(GME-US), Q4 2022 Earnings Call, 21-March-2023 5:00 PM ET",
-      "primaryIds": [
-       "00797Q-E",
-       "GME-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "GOOG": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-28",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Alphabet, Inc.(GOOGL-US), Q3 2026 Earnings Call, 28-October-2026 4:30 PM ET",
-      "primaryIds": [
-       "0FPWZZ-E",
-       "GOOGL-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-10-28",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Alphabet, Inc.(GOOGL-US), Q3 2026 Earnings Call, 28-October-2026 4:30 PM ET",
-      "primaryIds": [
-       "0FPWZZ-E",
-       "GOOGL-US"
-      ]
-     },
-     {
-      "date": "2026-09-08",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Alphabet, Inc.(GOOGL-US), Goldman Sachs Communacopia + Technology Conference, 8-Septembe",
-      "primaryIds": [
-       "0FPWZZ-E",
-       "GOOGL-US"
+       "001DD1-E",
+       "CALM-US"
       ]
      },
      {
       "date": "2026-07-22",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Alphabet, Inc.(GOOGL-US), Q2 2026 Earnings Call, 22-July-2026 4:30 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Q4 2026 Earnings Call, 22-July-2026 9:00 AM ET",
       "primaryIds": [
-       "0FPWZZ-E",
-       "GOOGL-US"
+       "001DD1-E",
+       "CALM-US"
       ]
      },
      {
-      "date": "2026-06-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Alphabet, Inc.(GOOGL-US), Annual General Meeting, 5-June-2026 12:00 PM ET",
-      "primaryIds": [
-       "0FPWZZ-E",
-       "GOOGL-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "HTLD": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 20,
-    "first": [
-     {
-      "date": "2025-03-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), J.P. Morgan Industrials Conference - Fireside Chat, 12",
-      "primaryIds": [
-       "000LLP-E",
-       "HTLD-US"
-      ]
-     },
-     {
-      "date": "2022-08-22",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), Business Update Call, 22-August-2022 11:00 AM ET",
-      "primaryIds": [
-       "000LLP-E",
-       "HTLD-US"
-      ]
-     },
-     {
-      "date": "2020-02-11",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), Stifel Transportation and Logistics Conference, 11-Feb",
-      "primaryIds": [
-       "000LLP-E",
-       "HTLD-US"
-      ]
-     },
-     {
-      "date": "2019-11-06",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), Baird Global Industrial Conference, 6-November-2019 9:",
-      "primaryIds": [
-       "000LLP-E",
-       "HTLD-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "HUBG": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-02-05",
+      "date": "2026-04-01",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Hub Group, Inc.(HUBG-US), Q4 2025 Earnings Call, 5-February-2026 5:00 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Q3 2026 Earnings Call, 1-April-2026 9:00 AM ET",
       "primaryIds": [
-       "0015BQ-E",
-       "HUBG-US"
+       "001DD1-E",
+       "CALM-US"
       ]
      },
-     {
-      "date": "2025-10-30",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Hub Group, Inc.(HUBG-US), Q3 2025 Earnings Call, 30-October-2025 5:00 PM ET",
-      "primaryIds": [
-       "0015BQ-E",
-       "HUBG-US"
-      ]
-     },
-     {
-      "date": "2025-07-31",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Hub Group, Inc.(HUBG-US), Q2 2025 Earnings Call, 31-July-2025 5:00 PM ET",
-      "primaryIds": [
-       "0015BQ-E",
-       "HUBG-US"
-      ]
-     },
-     {
-      "date": "2025-05-13",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Hub Group, Inc.(HUBG-US), Annual General Meeting, 13-May-2025 11:00 AM ET",
-      "primaryIds": [
-       "0015BQ-E",
-       "HUBG-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "HWKN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 3,
-    "first": [
-     {
-      "date": "2026-07-29",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Hawkins, Inc.(HWKN-US), Annual General Meeting, 29-July-2026 9:00 AM ET",
-      "primaryIds": [
-       "000LKG-E",
-       "HWKN-US"
-      ]
-     },
-     {
-      "date": "2025-07-30",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Hawkins, Inc.(HWKN-US), Annual General Meeting, 30-July-2025 9:00 AM ET",
-      "primaryIds": [
-       "000LKG-E",
-       "HWKN-US"
-      ]
-     },
-     {
-      "date": "2022-08-04",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Hawkins, Inc.(HWKN-US), Annual General Meeting, 4-August-2022 9:00 AM ET",
-      "primaryIds": [
-       "000LKG-E",
-       "HWKN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "HZO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-11-11",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: MarineMax, Inc.(HZO-US), Extraordinary Shareholders Meeting, 11-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "0020HC-E",
-       "HZO-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-11-11",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: MarineMax, Inc.(HZO-US), Extraordinary Shareholders Meeting, 11-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "0020HC-E",
-       "HZO-US"
-      ]
-     },
-     {
-      "date": "2026-07-23",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: MarineMax, Inc.(HZO-US), Q3 2026 Earnings Call, 23-July-2026 10:00 AM ET",
-      "primaryIds": [
-       "0020HC-E",
-       "HZO-US"
-      ]
-     },
-     {
-      "date": "2026-04-23",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: MarineMax, Inc.(HZO-US), Q2 2026 Earnings Call, 23-April-2026 10:00 AM ET",
-      "primaryIds": [
-       "0020HC-E",
-       "HZO-US"
-      ]
-     },
-     {
-      "date": "2026-01-29",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: MarineMax, Inc.(HZO-US), Q1 2026 Earnings Call, 29-January-2026 10:00 AM ET",
-      "primaryIds": [
-       "0020HC-E",
-       "HZO-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "IBOC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "IESC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 35,
-    "first": [
-     {
-      "date": "2026-08-27",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: IES Holdings, Inc.(IESC-US), Midwest IDEAS Investor Conference, 27-August-2026 8:55 AM E",
-      "primaryIds": [
-       "001TJQ-E",
-       "IESC-US"
-      ]
-     },
-     {
-      "date": "2026-02-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: IES Holdings, Inc.(IESC-US), Annual General Meeting, 19-February-2026 11:00 AM ET",
-      "primaryIds": [
-       "001TJQ-E",
-       "IESC-US"
-      ]
-     },
-     {
-      "date": "2025-08-27",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: IES Holdings, Inc.(IESC-US), Three Part Advisors Midwest Ideas Conference, 27-August-202",
-      "primaryIds": [
-       "001TJQ-E",
-       "IESC-US"
-      ]
-     },
-     {
-      "date": "2025-02-20",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: IES Holdings, Inc.(IESC-US), Annual General Meeting, 20-February-2025 11:00 AM ET",
-      "primaryIds": [
-       "001TJQ-E",
-       "IESC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "INVA": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 2,
-    "first": [
-     {
-      "date": "2026-12-03",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Innoviva, Inc.(INVA-US), Piper Sandler Healthcare Conference, 3-December-2026 12:00",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     },
-     {
-      "date": "2026-09-14",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), H.C. Wainwright Global Investment Conference, 14-September-2026",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-12-03",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Innoviva, Inc.(INVA-US), Piper Sandler Healthcare Conference, 3-December-2026 12:00",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     },
-     {
-      "date": "2026-09-14",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), H.C. Wainwright Global Investment Conference, 14-September-2026",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     },
-     {
-      "date": "2026-09-10",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), Cantor Global Healthcare Conference, 10-September-2026 8:00 AM ",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     },
-     {
-      "date": "2026-06-08",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), Goldman Sachs Global Healthcare Conference, 8-June-2026 1:20 PM",
-      "primaryIds": [
-       "05XCS7-E",
-       "INVA-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "ITGR": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-06-16",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Integer Holdings Corp.(ITGR-US), Truist MedTech Conference, 16-June-2026 10:40 AM ET",
-      "primaryIds": [
-       "002YB1-E",
-       "ITGR-US"
-      ]
-     },
-     {
-      "date": "2026-05-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Integer Holdings Corp.(ITGR-US), Bank of America Securities Healthcare Conference, 12-Ma",
-      "primaryIds": [
-       "002YB1-E",
-       "ITGR-US"
-      ]
-     },
-     {
-      "date": "2026-04-30",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Integer Holdings Corp.(ITGR-US), Q1 2026 Earnings Call, 30-April-2026 9:00 AM ET",
-      "primaryIds": [
-       "002YB1-E",
-       "ITGR-US"
-      ]
-     },
-     {
-      "date": "2026-03-18",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Integer Holdings Corp.(ITGR-US), KeyBanc Healthcare Forum, 18-March-2026 11:15 AM ET",
-      "primaryIds": [
-       "002YB1-E",
-       "ITGR-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "JBGS": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2021-09-21",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: JBG SMITH Properties(JBGS-US), Bank of America Merrill Lynch Global Real Estate Conferen",
-      "primaryIds": [
-       "0GSMKG-E",
-       "JBGS-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "JEF": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Jefferies Financial Group, Inc.(JEF-US), Investor Day, 19-October-2026 9:00 AM ET",
-      "primaryIds": [
-       "000P2Z-E",
-       "JEF-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 22,
-    "first": [
-     {
-      "date": "2026-10-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Jefferies Financial Group, Inc.(JEF-US), Investor Day, 19-October-2026 9:00 AM ET",
-      "primaryIds": [
-       "000P2Z-E",
-       "JEF-US"
-      ]
-     },
-     {
-      "date": "2026-03-03",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Jefferies Financial Group, Inc.(JEF-US), Jefferies:May Contain Nuts: Deep Dive Seri",
-      "primaryIds": [
-       "000P2Z-E",
-       "JEF-US"
-      ]
-     },
-     {
-      "date": "2025-10-16",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Jefferies Financial Group, Inc.(JEF-US), Investor Meeting, 16-October-2025 10:00 AM ET",
-      "primaryIds": [
-       "000P2Z-E",
-       "JEF-US"
-      ]
-     },
-     {
-      "date": "2024-10-21",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Jefferies Financial Group, Inc.(JEF-US), Investor Meeting, 21-October-2024 9:00 AM ET",
-      "primaryIds": [
-       "000P2Z-E",
-       "JEF-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "L": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2022-10-31",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Loews Corp.(L-US), Q3 2022 Earnings Call, 31-October-2022 10:00 AM ET",
-      "primaryIds": [
-       "000P7W-E",
-       "L-US"
-      ]
-     },
-     {
-      "date": "2022-08-01",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Loews Corp.(L-US), Q2 2022 Earnings Call, 1-August-2022 10:00 AM ET",
-      "primaryIds": [
-       "000P7W-E",
-       "L-US"
-      ]
-     },
-     {
-      "date": "2022-05-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Loews Corp.(L-US), Q1 2022 Earnings Call, 2-May-2022 10:00 AM ET",
-      "primaryIds": [
-       "000P7W-E",
-       "L-US"
-      ]
-     },
-     {
-      "date": "2022-02-07",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Loews Corp.(L-US), Q4 2021 Earnings Call, 7-February-2022 10:00 AM ET",
-      "primaryIds": [
-       "000P7W-E",
-       "L-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "LKFN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 11,
-    "first": [
-     {
-      "date": "2026-04-14",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Lakeland Financial Corp. (Indiana)(LKFN-US), Annual General Meeting, 14-April-2026 3:30 PM ET",
-      "primaryIds": [
-       "000NYV-E",
-       "LKFN-US"
-      ]
-     },
-     {
-      "date": "2025-04-08",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Lakeland Financial Corp. (Indiana)(LKFN-US), Annual General Meeting, 8-April-2025 3:30 PM ET",
-      "primaryIds": [
-       "000NYV-E",
-       "LKFN-US"
-      ]
-     },
-     {
-      "date": "2024-04-09",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Lakeland Financial Corp. (Indiana)(LKFN-US), Annual General Meeting, 9-April-2024 3:30 PM ET",
-      "primaryIds": [
-       "000NYV-E",
-       "LKFN-US"
-      ]
-     },
-     {
-      "date": "2023-04-11",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Lakeland Financial Corp. (Indiana)(LKFN-US), Annual General Meeting, 11-April-2023 4:30 PM ET",
-      "primaryIds": [
-       "000NYV-E",
-       "LKFN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "LNTH": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-06-09",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), Goldman Sachs Global Healthcare Conference, 9-June-202",
-      "primaryIds": [
-       "0CJ670-E",
-       "LNTH-US"
-      ]
-     },
-     {
-      "date": "2026-06-03",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), William Blair Growth Stock Conference, 3-June-2026 12:",
-      "primaryIds": [
-       "0CJ670-E",
-       "LNTH-US"
-      ]
-     },
-     {
-      "date": "2026-05-07",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), Q1 2026 Earnings Call, 7-May-2026 8:00 AM ET",
-      "primaryIds": [
-       "0CJ670-E",
-       "LNTH-US"
-      ]
-     },
-     {
-      "date": "2026-03-10",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), Leerink Global Healthcare Conference, 10-March-2026 8:",
-      "primaryIds": [
-       "0CJ670-E",
-       "LNTH-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "LXP": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-26",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: LXP Industrial Trust(LXP-US), Extraordinary Shareholders Meeting, 26-October-2026 9:00 AM ET",
-      "primaryIds": [
-       "06MRPG-E",
-       "LXP-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-10-26",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: LXP Industrial Trust(LXP-US), Extraordinary Shareholders Meeting, 26-October-2026 9:00 AM ET",
-      "primaryIds": [
-       "06MRPG-E",
-       "LXP-US"
-      ]
-     },
-     {
-      "date": "2026-06-03",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: LXP Industrial Trust(LXP-US), Nareit REITweek Investor Conference, 3-June-2026 9:30 AM E",
-      "primaryIds": [
-       "06MRPG-E",
-       "LXP-US"
-      ]
-     },
-     {
-      "date": "2026-05-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: LXP Industrial Trust(LXP-US), Annual General Meeting, 19-May-2026 2:00 PM ET",
-      "primaryIds": [
-       "06MRPG-E",
-       "LXP-US"
-      ]
-     },
-     {
-      "date": "2026-04-29",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: LXP Industrial Trust(LXP-US), Q1 2026 Earnings Call, 29-April-2026 8:30 AM ET",
-      "primaryIds": [
-       "06MRPG-E",
-       "LXP-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MBIN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "MCRI": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "MCY": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2025-02-12",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Mercury General Corp.(MCY-US), Q4 2024 Earnings Call, 12-February-2025 12:00 PM ET",
-      "primaryIds": [
-       "000PQH-E",
-       "MCY-US"
-      ]
-     },
-     {
-      "date": "2020-08-03",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Mercury General Corp.(MCY-US), Q2 2020 Earnings Call, 3-August-2020 1:00 PM ET",
-      "primaryIds": [
-       "000PQH-E",
-       "MCY-US"
-      ]
-     },
-     {
-      "date": "2020-05-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Mercury General Corp.(MCY-US), Q1 2020 Earnings Call, 4-May-2020 1:00 PM ET",
-      "primaryIds": [
-       "000PQH-E",
-       "MCY-US"
-      ]
-     },
-     {
-      "date": "2020-02-10",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Mercury General Corp.(MCY-US), Q4 2019 Earnings Call, 10-February-2020 1:00 PM ET",
-      "primaryIds": [
-       "000PQH-E",
-       "MCY-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MGEE": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 5,
-    "first": [
-     {
-      "date": "2026-05-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: MGE Energy, Inc.(MGEE-US), Annual General Meeting, 19-May-2026 12:00 PM ET",
-      "primaryIds": [
-       "003G1M-E",
-       "MGEE-US"
-      ]
-     },
-     {
-      "date": "2025-05-20",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: MGE Energy, Inc.(MGEE-US), Annual General Meeting, 20-May-2025 12:00 PM ET",
-      "primaryIds": [
-       "003G1M-E",
-       "MGEE-US"
-      ]
-     },
-     {
-      "date": "2024-05-21",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: MGE Energy, Inc.(MGEE-US), Annual General Meeting, 21-May-2024 12:00 PM ET",
-      "primaryIds": [
-       "003G1M-E",
-       "MGEE-US"
-      ]
-     },
-     {
-      "date": "2023-05-16",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: MGE Energy, Inc.(MGEE-US), Annual General Meeting, 16-May-2023 12:00 PM ET",
-      "primaryIds": [
-       "003G1M-E",
-       "MGEE-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MLI": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2022-09-22",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Mueller Industries, Inc.(MLI-US), Sidoti Fall Small Cap Virtual Conference, 22-September",
-      "primaryIds": [
-       "000Q94-E",
-       "MLI-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MORN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 10,
-    "first": [
-     {
-      "date": "2025-05-09",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Morningstar, Inc.(MORN-US), Annual General Meeting, 9-May-2025 10:00 AM ET",
-      "primaryIds": [
-       "05TYNB-E",
-       "MORN-US"
-      ]
-     },
-     {
-      "date": "2024-05-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Morningstar, Inc.(MORN-US), Annual General Meeting, 10-May-2024 10:00 AM ET",
-      "primaryIds": [
-       "05TYNB-E",
-       "MORN-US"
-      ]
-     },
-     {
-      "date": "2023-05-12",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Morningstar, Inc.(MORN-US), Annual General Meeting, 12-May-2023 10:00 AM ET",
-      "primaryIds": [
-       "05TYNB-E",
-       "MORN-US"
-      ]
-     },
-     {
-      "date": "2022-05-16",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Morningstar, Inc.(MORN-US), Morningstar Investment Conference - Keynote, 17-May-2022",
-      "primaryIds": [
-       "05TYNB-E",
-       "MORN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MRTN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 10,
-    "first": [
-     {
-      "date": "2010-09-14",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Marten Transport Ltd.(MRTN-US), Morgan Keegan Industrial/Transportation Conference, 14-S",
-      "primaryIds": [
-       "000PHD-E",
-       "MRTN-US"
-      ]
-     },
-     {
-      "date": "2009-09-17",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Marten Transport Ltd.(MRTN-US), Morgan Keegan Industrial/Transportation Conference, 17-S",
-      "primaryIds": [
-       "000PHD-E",
-       "MRTN-US"
-      ]
-     },
-     {
-      "date": "2006-07-20",
-      "type": "Earnings",
-      "headline": "RAW TRANSCRIPT: Marten Transport Ltd.(MRTN-US), Q2 2006 Earnings Call, 20-July-2006 3:00 PM ET",
-      "primaryIds": [
-       "000PHD-E",
-       "MRTN-US"
-      ]
-     },
-     {
-      "date": "2006-04-25",
-      "type": "Earnings",
-      "headline": "RAW TRANSCRIPT: Marten Transport Ltd.(MRTN-US), Q1 2006 Earnings Call, 25-April-2006 3:00 PM ET",
-      "primaryIds": [
-       "000PHD-E",
-       "MRTN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MSEX": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 17,
-    "first": [
-     {
-      "date": "2026-05-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Middlesex Water Co.(MSEX-US), Annual General Meeting, 19-May-2026 11:00 AM ET",
-      "primaryIds": [
-       "000Q0W-E",
-       "MSEX-US"
-      ]
-     },
-     {
-      "date": "2025-09-17",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Middlesex Water Co.(MSEX-US), Janney Virtual Water Utilities Conference, 17-September-20",
-      "primaryIds": [
-       "000Q0W-E",
-       "MSEX-US"
-      ]
-     },
-     {
-      "date": "2025-05-20",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Middlesex Water Co.(MSEX-US), Annual General Meeting, 20-May-2025 11:00 AM ET",
-      "primaryIds": [
-       "000Q0W-E",
-       "MSEX-US"
-      ]
-     },
-     {
-      "date": "2024-09-26",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Middlesex Water Co.(MSEX-US), Gabelli Funds PFAS Symposium, 26-September-2024 2:30 PM ET",
-      "primaryIds": [
-       "000Q0W-E",
-       "MSEX-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "MSGK": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 34,
-    "first": [
-     {
-      "date": "2026-08-13",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Madison Square Garden Sports Corp.(MSGS-US), Q4 2026 Earnings Call, 13-August-2026 10:00",
-      "primaryIds": [
-       "0FFBNG-E",
-       "MSGS-US"
-      ]
-     },
-     {
-      "date": "2026-02-05",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Madison Square Garden Sports Corp.(MSGS-US), Q2 2026 Earnings Call, 5-February-2026 10:0",
-      "primaryIds": [
-       "0FFBNG-E",
-       "MSGS-US"
-      ]
-     },
-     {
-      "date": "2025-08-12",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Madison Square Garden Sports Corp.(MSGS-US), Q4 2025 Earnings Call, 12-August-2025 10:00",
-      "primaryIds": [
-       "0FFBNG-E",
-       "MSGS-US"
-      ]
-     },
-     {
-      "date": "2025-02-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Madison Square Garden Sports Corp.(MSGS-US), Q2 2025 Earnings Call, 4-February-2025 10:0",
-      "primaryIds": [
-       "0FFBNG-E",
-       "MSGS-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "NATL": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 15,
-    "first": [
-     {
-      "date": "2026-06-30",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: NCR Atleos Corp.(NATL-US), Extraordinary Shareholders Meeting, 30-June-2026 10:00 AM ET",
-      "primaryIds": [
-       "0XBFRG-E",
-       "NATL-US"
-      ]
-     },
-     {
-      "date": "2026-02-26",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: NCR Atleos Corp.(NATL-US), Acquisition of NCR Atleos Corp. by The Brink's Co. Call, 26-F",
-      "primaryIds": [
-       "0XBFRG-E",
-       "NATL-US"
-      ]
-     },
-     {
-      "date": "2025-11-20",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: NCR Atleos Corp.(NATL-US), Stephens Investment Conference, 20-November-2025 11:00 AM ET",
-      "primaryIds": [
-       "0XBFRG-E",
-       "NATL-US"
-      ]
-     },
-     {
-      "date": "2025-11-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: NCR Atleos Corp.(NATL-US), Q3 2025 Earnings Call, 6-November-2025 8:30 AM ET",
-      "primaryIds": [
-       "0XBFRG-E",
-       "NATL-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "NDSN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-08-20",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Nordson Corp.(NDSN-US), Q3 2026 Earnings Call, 20-August-2026 8:30 AM ET",
-      "primaryIds": [
-       "000RCZ-E",
-       "NDSN-US"
-      ]
-     },
-     {
-      "date": "2026-05-21",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Nordson Corp.(NDSN-US), Q2 2026 Earnings Call, 21-May-2026 8:30 AM ET",
-      "primaryIds": [
-       "000RCZ-E",
-       "NDSN-US"
-      ]
-     },
-     {
-      "date": "2026-02-19",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Nordson Corp.(NDSN-US), Q1 2026 Earnings Call, 19-February-2026 8:30 AM ET",
-      "primaryIds": [
-       "000RCZ-E",
-       "NDSN-US"
-      ]
-     },
-     {
-      "date": "2025-12-11",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Nordson Corp.(NDSN-US), Q4 2025 Earnings Call, 11-December-2025 8:30 AM ET",
-      "primaryIds": [
-       "000RCZ-E",
-       "NDSN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "NHC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2020-05-07",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: National HealthCare Corp.(NHC-US), Annual General Meeting, 7-May-2020 5:00 PM ET",
-      "primaryIds": [
-       "001T15-E",
-       "NHC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "NIC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 5,
-    "first": [
-     {
-      "date": "2025-10-24",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Nicolet Bankshares, Inc.(NIC-US), Acquisition of MidWestOne Financial Group, Inc. by Nic",
-      "primaryIds": [
-       "003Z74-E",
-       "NIC-US"
-      ]
-     },
-     {
-      "date": "2025-05-19",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Nicolet Bankshares, Inc.(NIC-US), Annual General Meeting, 19-May-2025 11:00 AM ET",
-      "primaryIds": [
-       "003Z74-E",
-       "NIC-US"
-      ]
-     },
-     {
-      "date": "2021-06-22",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Nicolet Bankshares, Inc.(NCBS-US), Acquisition of County Bancorp, Inc by Nicolet Banksha",
-      "primaryIds": [
-       "003Z74-E",
-       "NIC-US"
-      ]
-     },
-     {
-      "date": "2021-05-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Nicolet Bankshares, Inc.(NIC-US), Annual General Meeting, 10-May-2021 9:00 AM ET",
-      "primaryIds": [
-       "003Z74-E",
-       "NIC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "NPK": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "NVR": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "NWS": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 4,
-    "first": [
-     {
-      "date": "2026-12-07",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Raymond James TMT & Consumer Conference, 7-December-2026 3:40 PM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-19",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Morgan Stanley European Technology Media & Telecom Conference, 19-N",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: News Corp.(NWSA-US), Annual General Meeting, 5-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Q1 2027 Earnings Call, 4-November-2026 5:00 PM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-12-07",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Raymond James TMT & Consumer Conference, 7-December-2026 3:40 PM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-19",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Morgan Stanley European Technology Media & Telecom Conference, 19-N",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-05",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: News Corp.(NWSA-US), Annual General Meeting, 5-November-2026 10:00 AM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     },
-     {
-      "date": "2026-11-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Q1 2027 Earnings Call, 4-November-2026 5:00 PM ET",
-      "primaryIds": [
-       "00F8BV-E",
-       "NWSA-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "OPCH": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-09-15",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Option Care Health, Inc.(OPCH-US), Morgan Stanley Global Healthcare Conference, 15-Septe",
-      "primaryIds": [
-       "0LBLJF-E",
-       "OPCH-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-09-15",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Option Care Health, Inc.(OPCH-US), Morgan Stanley Global Healthcare Conference, 15-Septe",
-      "primaryIds": [
-       "0LBLJF-E",
-       "OPCH-US"
-      ]
-     },
-     {
-      "date": "2026-07-29",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Option Care Health, Inc.(OPCH-US), Q2 2026 Earnings Call, 29-July-2026 8:30 AM ET",
-      "primaryIds": [
-       "0LBLJF-E",
-       "OPCH-US"
-      ]
-     },
-     {
-      "date": "2026-05-20",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Option Care Health, Inc.(OPCH-US), Annual General Meeting, 20-May-2026 3:00 PM ET",
-      "primaryIds": [
-       "0LBLJF-E",
-       "OPCH-US"
-      ]
-     },
-     {
-      "date": "2026-05-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Option Care Health, Inc.(OPCH-US), Bank of America Securities Healthcare Conference, 12-",
-      "primaryIds": [
-       "0LBLJF-E",
-       "OPCH-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "PAYO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-06-09",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Payoneer Global, Inc.(PAYO-US), Annual General Meeting, 9-June-2026 8:00 AM ET",
-      "primaryIds": [
-       "0NWZY8-E",
-       "PAYO-US"
-      ]
-     },
-     {
-      "date": "2026-05-07",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Payoneer Global, Inc.(PAYO-US), Q1 2026 Earnings Call, 7-May-2026 8:30 AM ET",
-      "primaryIds": [
-       "0NWZY8-E",
-       "PAYO-US"
-      ]
-     },
-     {
-      "date": "2026-03-11",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Payoneer Global, Inc.(PAYO-US), Wolfe FinTech Forum, 11-March-2026 3:00 PM ET",
-      "primaryIds": [
-       "0NWZY8-E",
-       "PAYO-US"
-      ]
-     },
-     {
-      "date": "2026-02-26",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Payoneer Global, Inc.(PAYO-US), Q4 2025 Earnings Call, 26-February-2026 8:30 AM ET",
-      "primaryIds": [
-       "0NWZY8-E",
-       "PAYO-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "PCRX": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-08-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Pacira Biosciences, Inc.(PCRX-US), Q2 2026 Earnings Call, 4-August-2026 4:30 PM ET",
-      "primaryIds": [
-       "05MM8W-E",
-       "PCRX-US"
-      ]
-     },
-     {
-      "date": "2026-06-08",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Pacira Biosciences, Inc.(PCRX-US), Goldman Sachs Global Healthcare Conference, 8-June-20",
-      "primaryIds": [
-       "05MM8W-E",
-       "PCRX-US"
-      ]
-     },
-     {
-      "date": "2026-06-03",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Pacira Biosciences, Inc.(PCRX-US), Jefferies Global Healthcare Conference, 3-June-2026 9",
-      "primaryIds": [
-       "05MM8W-E",
-       "PCRX-US"
-      ]
-     },
-     {
-      "date": "2026-05-20",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Pacira Biosciences, Inc.(PCRX-US), Royal Bank of Canada Global Healthcare Conference, 20",
-      "primaryIds": [
-       "05MM8W-E",
-       "PCRX-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "PEN": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-01-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Penumbra, Inc.(PEN-US), J.P. Morgan Healthcare Conference, 12-January-2026 6:45 PM ET",
-      "primaryIds": [
-       "0072FG-E",
-       "PEN-US"
-      ]
-     },
-     {
-      "date": "2025-12-03",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Penumbra, Inc.(PEN-US), Piper Sandler Healthcare Conference, 3-December-2025 8:00 AM ET",
-      "primaryIds": [
-       "0072FG-E",
-       "PEN-US"
-      ]
-     },
-     {
-      "date": "2025-11-05",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Penumbra, Inc.(PEN-US), Q3 2025 Earnings Call, 5-November-2025 4:30 PM ET",
-      "primaryIds": [
-       "0072FG-E",
-       "PEN-US"
-      ]
-     },
-     {
-      "date": "2025-10-26",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Penumbra, Inc.(PEN-US), Transcatheter Cardiovascular Therapeutics Conference, 26-October",
-      "primaryIds": [
-       "0072FG-E",
-       "PEN-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "PRK": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 7,
-    "first": [
-     {
-      "date": "2026-04-27",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Park National Corp.(PRK-US), Annual General Meeting, 27-April-2026 2:00 PM ET",
-      "primaryIds": [
-       "0013YX-E",
-       "PRK-US"
-      ]
-     },
-     {
-      "date": "2025-04-28",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Park National Corp.(PRK-US), Annual General Meeting, 28-April-2025 2:00 PM ET",
-      "primaryIds": [
-       "0013YX-E",
-       "PRK-US"
-      ]
-     },
-     {
-      "date": "2023-04-24",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Park National Corp.(PRK-US), Annual General Meeting, 24-April-2023 2:00 PM ET",
-      "primaryIds": [
-       "0013YX-E",
-       "PRK-US"
-      ]
-     },
-     {
-      "date": "2022-04-25",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Park National Corp.(PRK-US), Annual General Meeting, 25-April-2022 2:00 PM ET",
-      "primaryIds": [
-       "0013YX-E",
-       "PRK-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "RAMP": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-08-17",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: LiveRamp Holdings, Inc.(RAMP-US), Extraordinary Shareholders Meeting, 17-August-2026 2:30 PM E",
-      "primaryIds": [
-       "0KMB9W-E",
-       "RAMP-US"
-      ]
-     },
-     {
-      "date": "2026-05-18",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: LiveRamp Holdings, Inc.(RAMP-US), Acquisition of LiveRamp Holdings Inc by Publicis Group",
-      "primaryIds": [
-       "0KMB9W-E",
-       "RAMP-US"
-      ]
-     },
-     {
-      "date": "2026-03-02",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: LiveRamp Holdings, Inc.(RAMP-US), Morgan Stanley Technology, Media & Telecom Conference,",
-      "primaryIds": [
-       "0KMB9W-E",
-       "RAMP-US"
-      ]
-     },
-     {
-      "date": "2026-03-04",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: LiveRamp Holdings, Inc.(RAMP-US), Investor Meeting, 5-March-2026",
-      "primaryIds": [
-       "0KMB9W-E",
-       "RAMP-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "RCUS": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 5,
-    "first": [
-     {
-      "date": "2026-12-02",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Citi Global Healthcare Conference, 2-December-2026 2:20 PM E",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Evercore HealthCONx Conference, 1-December-2026 3",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-11-16",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Jefferies Global Healthcare Conference, 16-November-2026 12:",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-10-20",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Business Update Call, 20-October-2026 8:30 AM ET",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-12-02",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Citi Global Healthcare Conference, 2-December-2026 2:20 PM E",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Evercore HealthCONx Conference, 1-December-2026 3",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-11-16",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Jefferies Global Healthcare Conference, 16-November-2026 12:",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     },
-     {
-      "date": "2026-10-20",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Business Update Call, 20-October-2026 8:30 AM ET",
-      "primaryIds": [
-       "0GHP99-E",
-       "RCUS-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "RRC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-26",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Range Resources Corp.(RRC-US), Acquisition of Range Resources Corporation by EQT Corpora",
-      "primaryIds": [
-       "00266T-E",
-       "RRC-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-10-26",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Range Resources Corp.(RRC-US), Acquisition of Range Resources Corporation by EQT Corpora",
-      "primaryIds": [
-       "00266T-E",
-       "RRC-US"
-      ]
-     },
-     {
-      "date": "2026-07-22",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Range Resources Corp.(RRC-US), Q2 2026 Earnings Call, 22-July-2026 9:00 AM ET",
-      "primaryIds": [
-       "00266T-E",
-       "RRC-US"
-      ]
-     },
-     {
-      "date": "2026-05-13",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Range Resources Corp.(RRC-US), Annual General Meeting, 13-May-2026 9:00 AM ET",
-      "primaryIds": [
-       "00266T-E",
-       "RRC-US"
-      ]
-     },
-     {
-      "date": "2026-04-22",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Range Resources Corp.(RRC-US), Q1 2026 Earnings Call, 22-April-2026 9:00 AM ET",
-      "primaryIds": [
-       "00266T-E",
-       "RRC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "RUSHB": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 2,
-    "first": [
-     {
-      "date": "2026-11-02",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Gabelli Automotive Symposium, 2-November-2026 6:3",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     },
-     {
-      "date": "2026-10-28",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Q3 2026 Earnings Call, 28-October-2026 10:00 AM ET",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-11-02",
-      "type": "ConferencePresentation",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Gabelli Automotive Symposium, 2-November-2026 6:3",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     },
-     {
-      "date": "2026-10-28",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Q3 2026 Earnings Call, 28-October-2026 10:00 AM ET",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     },
-     {
-      "date": "2026-07-29",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Q2 2026 Earnings Call, 29-July-2026 10:00 AM ET",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     },
-     {
-      "date": "2026-04-29",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Rush Enterprises, Inc.(RUSHA-US), Q1 2026 Earnings Call, 29-April-2026 10:00 AM ET",
-      "primaryIds": [
-       "00148D-E",
-       "RUSHA-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "RXO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-09-16",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: RXO, Inc.(RXO-US), Morgan Stanley Laguna Industrials Conference, 16-September-2026 7:05 ",
-      "primaryIds": [
-       "0TVJ76-E",
-       "RXO-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-09-16",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: RXO, Inc.(RXO-US), Morgan Stanley Laguna Industrials Conference, 16-September-2026 7:05 ",
-      "primaryIds": [
-       "0TVJ76-E",
-       "RXO-US"
-      ]
-     },
-     {
-      "date": "2026-09-09",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: RXO, Inc.(RXO-US), Jefferies Industrials Conference, 9-September-2026 10:50 AM ET",
-      "primaryIds": [
-       "0TVJ76-E",
-       "RXO-US"
-      ]
-     },
-     {
-      "date": "2026-08-11",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: RXO, Inc.(RXO-US), Deutsche Bank Chicago Industrials Summit, 11-August-2026 5:00 PM ET",
-      "primaryIds": [
-       "0TVJ76-E",
-       "RXO-US"
-      ]
-     },
-     {
-      "date": "2026-08-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: RXO, Inc.(RXO-US), Q2 2026 Earnings Call, 6-August-2026 8:00 AM ET",
-      "primaryIds": [
-       "0TVJ76-E",
-       "RXO-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "SAFT": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 4,
-    "first": [
-     {
-      "date": "2026-05-13",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Safety Insurance Group, Inc.(SAFT-US), Annual General Meeting, 13-May-2026 10:00 AM ET",
-      "primaryIds": [
-       "003WTX-E",
-       "SAFT-US"
-      ]
-     },
-     {
-      "date": "2023-05-17",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Safety Insurance Group, Inc.(SAFT-US), Annual General Meeting, 17-May-2023 10:00 AM ET",
-      "primaryIds": [
-       "003WTX-E",
-       "SAFT-US"
-      ]
-     },
-     {
-      "date": "2022-06-01",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Safety Insurance Group, Inc.(SAFT-US), Annual General Meeting, 1-June-2022 10:00 AM ET",
-      "primaryIds": [
-       "003WTX-E",
-       "SAFT-US"
-      ]
-     },
-     {
-      "date": "2020-05-20",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Safety Insurance Group, Inc.(SAFT-US), Annual General Meeting, 20-May-2020 10:00 AM ET",
-      "primaryIds": [
-       "003WTX-E",
-       "SAFT-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "SLAB": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2025-12-11",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Silicon Laboratories, Inc.(SLAB-US), Barclays Global Technology Conference, 11-December-",
-      "primaryIds": [
-       "002RHJ-E",
-       "SLAB-US"
-      ]
-     },
-     {
-      "date": "2025-11-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Silicon Laboratories, Inc.(SLAB-US), Q3 2025 Earnings Call, 4-November-2025 8:30 AM ET",
-      "primaryIds": [
-       "002RHJ-E",
-       "SLAB-US"
-      ]
-     },
-     {
-      "date": "2025-09-04",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Silicon Laboratories, Inc.(SLAB-US), Citi Global TMT Conference, 4-September-2025 4:50 P",
-      "primaryIds": [
-       "002RHJ-E",
-       "SLAB-US"
-      ]
-     },
-     {
-      "date": "2025-08-11",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Silicon Laboratories, Inc.(SLAB-US), KeyBanc Technology Leadership Forum, 11-August-2025",
-      "primaryIds": [
-       "002RHJ-E",
-       "SLAB-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "THO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 14,
-    "first": [
-     {
-      "date": "2025-12-17",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Thor Industries, Inc.(THO-US), Annual General Meeting, 17-December-2025 8:00 AM ET",
-      "primaryIds": [
-       "000XQB-E",
-       "THO-US"
-      ]
-     },
-     {
-      "date": "2023-12-15",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Thor Industries, Inc.(THO-US), Annual General Meeting, 15-December-2023 9:00 AM ET",
-      "primaryIds": [
-       "000XQB-E",
-       "THO-US"
-      ]
-     },
-     {
-      "date": "2022-12-16",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Thor Industries, Inc.(THO-US), Annual General Meeting, 16-December-2022 9:00 AM ET",
-      "primaryIds": [
-       "000XQB-E",
-       "THO-US"
-      ]
-     },
-     {
-      "date": "2022-06-27",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "CORRECTED TRANSCRIPT: Thor Industries, Inc.(THO-US), Investor Day, 27-June-2022 9:00 AM ET",
-      "primaryIds": [
-       "000XQB-E",
-       "THO-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "TMP": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "TR": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "TRNO": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "TTC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-09-25",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: The Toro Co.(TTC-US), D.A. Davidson Diversified Industrials & Services Conference, 25-Se",
-      "primaryIds": [
-       "000XSP-E",
-       "TTC-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-09-25",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: The Toro Co.(TTC-US), D.A. Davidson Diversified Industrials & Services Conference, 25-Se",
-      "primaryIds": [
-       "000XSP-E",
-       "TTC-US"
-      ]
-     },
-     {
-      "date": "2026-09-03",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: The Toro Co.(TTC-US), Q3 2026 Earnings Call, 3-September-2026 11:00 AM ET",
-      "primaryIds": [
-       "000XSP-E",
-       "TTC-US"
-      ]
-     },
-     {
-      "date": "2026-06-04",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: The Toro Co.(TTC-US), Q2 2026 Earnings Call, 4-June-2026 11:00 AM ET",
-      "primaryIds": [
-       "000XSP-E",
-       "TTC-US"
-      ]
-     },
-     {
-      "date": "2026-03-17",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: The Toro Co.(TTC-US), Annual General Meeting, 17-March-2026 3:00 PM ET",
-      "primaryIds": [
-       "000XSP-E",
-       "TTC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "TXCP": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-10-21",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q3 2026 Earnings Call, 21-October-2026 5:00 PM ",
-      "primaryIds": [
-       "002XNG-E",
-       "TCBI-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-10-21",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q3 2026 Earnings Call, 21-October-2026 5:00 PM ",
-      "primaryIds": [
-       "002XNG-E",
-       "TCBI-US"
-      ]
-     },
-     {
-      "date": "2026-07-22",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q2 2026 Earnings Call, 22-July-2026 5:00 PM ET",
-      "primaryIds": [
-       "002XNG-E",
-       "TCBI-US"
-      ]
-     },
-     {
-      "date": "2026-04-23",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q1 2026 Earnings Call, 23-April-2026 9:00 AM ET",
-      "primaryIds": [
-       "002XNG-E",
-       "TCBI-US"
-      ]
-     },
-     {
-      "date": "2026-01-22",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Texas Capital Bancshares, Inc.(TCBI-US), Q4 2025 Earnings Call, 22-January-2026 9:00 AM ",
-      "primaryIds": [
-       "002XNG-E",
-       "TCBI-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "TXNM": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-06-10",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: TXNM Energy, Inc.(TXNM-US), Annual General Meeting, 10-June-2026 10:00 AM ET",
-      "primaryIds": [
-       "002VYY-E",
-       "TXNM-US"
-      ]
-     },
-     {
-      "date": "2025-08-28",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: TXNM Energy, Inc.(TXNM-US), Extraordinary Shareholders Meeting, 28-August-2025 11:0",
-      "primaryIds": [
-       "002VYY-E",
-       "TXNM-US"
-      ]
-     },
-     {
-      "date": "2025-05-19",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: TXNM Energy, Inc.(TXNM-US), Acquisition of Blackstone Infrastructure by TXNM Energy, Inc",
-      "primaryIds": [
-       "002VYY-E",
-       "TXNM-US"
-      ]
-     },
-     {
-      "date": "2025-05-13",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "NEAR-REAL-TIME TRANSCRIPT: TXNM Energy, Inc.(TXNM-US), Annual General Meeting, 13-May-2025 10:00 AM ET",
-      "primaryIds": [
-       "002VYY-E",
-       "TXNM-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "UA": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 1,
-    "first": [
-     {
-      "date": "2026-11-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Under Armour, Inc.(UAA-US), Q2 2027 Earnings Call, 6-November-2026 8:30 AM ET",
-      "primaryIds": [
-       "067DXX-E",
-       "UAA-US"
-      ]
-     }
-    ]
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
-     {
-      "date": "2026-11-06",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Under Armour, Inc.(UAA-US), Q2 2027 Earnings Call, 6-November-2026 8:30 AM ET",
-      "primaryIds": [
-       "067DXX-E",
-       "UAA-US"
-      ]
-     },
-     {
-      "date": "2026-08-26",
-      "type": "AnalystsShareholdersMeeting",
-      "headline": "RAW TRANSCRIPT: Under Armour, Inc.(UAA-US), Annual General Meeting, 26-August-2026 1:00 PM ET",
-      "primaryIds": [
-       "067DXX-E",
-       "UAA-US"
-      ]
-     },
-     {
-      "date": "2026-08-07",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Under Armour, Inc.(UAA-US), Q1 2027 Earnings Call, 7-August-2026 8:30 AM ET",
-      "primaryIds": [
-       "067DXX-E",
-       "UAA-US"
-      ]
-     },
-     {
-      "date": "2026-05-12",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Under Armour, Inc.(UAA-US), Q4 2026 Earnings Call, 12-May-2026 8:30 AM ET",
-      "primaryIds": [
-       "067DXX-E",
-       "UAA-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "UNF": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 50,
-    "first": [
      {
       "date": "2026-01-07",
       "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: UniFirst Corp.(UNF-US), Q1 2026 Earnings Call, 7-January-2026 9:00 AM ET",
+      "headline": "CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Q2 2026 Earnings Call, 7-January-2026 9:00 AM ET",
       "primaryIds": [
-       "000Y1D-E",
-       "UNF-US"
-      ]
-     },
-     {
-      "date": "2025-10-22",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: UniFirst Corp.(UNF-US), Q4 2025 Earnings Call, 22-October-2025 9:00 AM ET",
-      "primaryIds": [
-       "000Y1D-E",
-       "UNF-US"
-      ]
-     },
-     {
-      "date": "2025-07-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: UniFirst Corp.(UNF-US), Q3 2025 Earnings Call, 2-July-2025 9:00 AM ET",
-      "primaryIds": [
-       "000Y1D-E",
-       "UNF-US"
-      ]
-     },
-     {
-      "date": "2025-04-02",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: UniFirst Corp.(UNF-US), Q2 2025 Earnings Call, 2-April-2025 9:00 AM ET",
-      "primaryIds": [
-       "000Y1D-E",
-       "UNF-US"
+       "001DD1-E",
+       "CALM-US"
       ]
      }
     ]
-   }
-  ],
-  "USLM": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
    },
    {
-    "variant": "no dates",
+    "variant": "bare ticker (dates)",
     "status": 200,
     "docs": 0,
     "first": []
    }
   ],
-  "VAL": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 28,
-    "first": [
-     {
-      "date": "2026-02-09",
-      "type": "SpecialSituation",
-      "headline": "CORRECTED TRANSCRIPT: Valaris Ltd.(VAL-US), Acquisition of Valaris Ltd. by Transocean Ltd. Call, 9-February-20",
-      "primaryIds": [
-       "0NSQBN-E",
-       "VAL-US"
-      ]
-     },
-     {
-      "date": "2025-10-30",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Valaris Ltd.(VAL-US), Q3 2025 Earnings Call, 30-October-2025 10:00 AM ET",
-      "primaryIds": [
-       "0NSQBN-E",
-       "VAL-US"
-      ]
-     },
-     {
-      "date": "2025-09-02",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Valaris Ltd.(VAL-US), Barclays CEO Energy Power Conference, 2-September-2025 1:50 PM ET",
-      "primaryIds": [
-       "0NSQBN-E",
-       "VAL-US"
-      ]
-     },
-     {
-      "date": "2025-07-31",
-      "type": "Earnings",
-      "headline": "CORRECTED TRANSCRIPT: Valaris Ltd.(VAL-US), Q2 2025 Earnings Call, 31-July-2025 10:00 AM ET",
-      "primaryIds": [
-       "0NSQBN-E",
-       "VAL-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "WABC": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 4,
-    "first": [
-     {
-      "date": "2013-02-27",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Westamerica Bancorp(WABC-US), KBW Boston Bank Conference, 27-February-2013 8:45 AM ET",
-      "primaryIds": [
-       "000YT5-E",
-       "WABC-US"
-      ]
-     },
-     {
-      "date": "2011-03-02",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Westamerica Bancorporation(WABC-US), Keefe Bruyette and Woods Boston Bank Conference, 2-",
-      "primaryIds": [
-       "000YT5-E",
-       "WABC-US"
-      ]
-     },
-     {
-      "date": "2010-07-28",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Westamerica Bancorp(WABC-US), Keefe, Bruyette, & Woods Community Bank Investor Conferenc",
-      "primaryIds": [
-       "000YT5-E",
-       "WABC-US"
-      ]
-     },
-     {
-      "date": "2005-09-14",
-      "type": "ConferencePresentation",
-      "headline": "RAW TRANSCRIPT: Westamerica Bancorp(WABC-US), Lehman Brothers CEO Energy/Power Conference, 14-September-2005 7",
-      "primaryIds": [
-       "000YT5-E",
-       "WABC-US"
-      ]
-     }
-    ]
-   }
-  ],
-  "WINA": [
-   {
-    "variant": "as the digest asks (primaryId, dates)",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   },
-   {
-    "variant": "no dates",
-    "status": 200,
-    "docs": 0,
-    "first": []
-   }
-  ],
-  "XNCR": [
+  "FL": [
    {
     "variant": "as the digest asks (primaryId, dates)",
     "status": 200,
     "docs": 2,
     "first": [
      {
-      "date": "2026-12-01",
+      "date": "2023-03-30",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), Piper Sandler Healthcare Conference, 1-December-2026 3:00 PM ET",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J. P. Morgan Retail Round-Up Conference - Fireside Chat, 30-Ma",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "00247P-E",
+       "FL-US"
       ]
      },
      {
-      "date": "2026-10-26",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), European Society for Medical Oncology Congress, 26-October-2026 7",
+      "date": "2023-03-20",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Investor Day, 20-March-2023 8:30 AM ET",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "00247P-E",
+       "FL-US"
       ]
      }
     ]
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-03-30",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J. P. Morgan Retail Round-Up Conference - Fireside Chat, 30-Ma",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2023-03-20",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Investor Day, 20-March-2023 8:30 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"f0466d7a-86c2-4bd9-88eb-00808ed312f4\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
    },
    {
     "variant": "no dates",
@@ -3676,39 +457,384 @@
     "docs": 50,
     "first": [
      {
-      "date": "2026-12-01",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), Piper Sandler Healthcare Conference, 1-December-2026 3:00 PM ET",
+      "date": "2025-05-21",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Foot Locker, Inc.(FL-US), Annual General Meeting, 21-May-2025 9:00 AM ET",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "00247P-E",
+       "FL-US"
       ]
      },
      {
-      "date": "2026-10-26",
+      "date": "2025-04-03",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), European Society for Medical Oncology Congress, 26-October-2026 7",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J.P. Morgan Retail Round Up Conference, 3-April-2025 8:00 AM E",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2025-03-05",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Q4 2024 Earnings Call, 5-March-2025 8:00 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2024-12-04",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Q3 2024 Earnings Call, 4-December-2024 9:00 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-03-30",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J. P. Morgan Retail Round-Up Conference - Fireside Chat, 30-Ma",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2023-03-20",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Investor Day, 20-March-2023 8:30 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "FHN": [
+   {
+    "variant": "as the digest asks (primaryId, dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "any mention (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "event dates",
+    "status": 400,
+    "body": "{\"errors\":[{\"id\":\"bd0d4eae-e56a-4314-aa7e-42804f2a6e53\",\"code\":\"Bad Request\",\"title\":\"Invalid JSON request\",\"detail\":\"Invalid enum value: eventDate. Please check the request body and try again\"}]}"
+   },
+   {
+    "variant": "no dates",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-12-09",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: First Horizon Corp. (Tennessee)(FHN-US), Goldman Sachs U.S. Financial Services Conferenc",
+      "primaryIds": [
+       "000JVP-E",
+       "FHN-US"
+      ]
+     },
+     {
+      "date": "2026-11-05",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: First Horizon Corp. (Tennessee)(FHN-US), BancAnalysts Association of Boston Conference, ",
+      "primaryIds": [
+       "000JVP-E",
+       "FHN-US"
+      ]
+     },
+     {
+      "date": "2026-10-15",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: First Horizon Corp. (Tennessee)(FHN-US), Q3 2026 Earnings Call, 15-October-2026 9:30 AM ",
+      "primaryIds": [
+       "000JVP-E",
+       "FHN-US"
+      ]
+     },
+     {
+      "date": "2026-09-15",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: First Horizon Corp. (Tennessee)(FHN-US), Barclays Global Financial Services Conference, ",
+      "primaryIds": [
+       "000JVP-E",
+       "FHN-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "bare ticker (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   }
+  ],
+  "03662Q10": [
+   {
+    "variant": "raw id (dates)",
+    "status": 200,
+    "docs": 1,
+    "first": [
+     {
+      "date": "2023-02-23",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: ANSYS, Inc.(ANSS-US), Q4 2022 Earnings Call, 23-February-2023 8:30 AM ET",
+      "primaryIds": [
+       "0016CD-E",
+       "ANSS-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "raw id (no dates)",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2025-06-27",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: ANSYS, Inc.(ANSS-US), Annual General Meeting, 27-June-2025 11:30 AM ET",
+      "primaryIds": [
+       "0016CD-E",
+       "ANSS-US"
+      ]
+     },
+     {
+      "date": "2024-06-07",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: ANSYS, Inc.(ANSS-US), Annual General Meeting, 7-June-2024 11:00 AM ET",
+      "primaryIds": [
+       "0016CD-E",
+       "ANSS-US"
+      ]
+     },
+     {
+      "date": "2024-01-16",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: ANSYS, Inc.(ANSS-US), Acquisition of ANSYS, Inc. by Synopsys, Inc. Call, 16-January-2024",
+      "primaryIds": [
+       "0016CD-E",
+       "ANSS-US"
+      ]
+     },
+     {
+      "date": "2023-12-06",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: ANSYS, Inc.(ANSS-US), Nasdaq Investor Conference, 6-December-2023 8:30 AM ET",
+      "primaryIds": [
+       "0016CD-E",
+       "ANSS-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "00507V10": [
+   {
+    "variant": "raw id (dates)",
+    "status": 200,
+    "docs": 0,
+    "first": []
+   },
+   {
+    "variant": "raw id (no dates)",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2022-01-18",
+      "type": "SpecialSituation",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Acquisition of Activision Blizzard Inc by Microsoft ",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-11-02",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q3 2021 Earnings Call, 2-November-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-08-03",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q2 2021 Earnings Call, 3-August-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     },
+     {
+      "date": "2021-05-04",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Activision Blizzard, Inc.(ATVI-US), Q1 2021 Earnings Call, 4-May-2021 4:30 PM ET",
+      "primaryIds": [
+       "079SG6-E",
+       "ATVI-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "17134010": [
+   {
+    "variant": "raw id (dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-02-22",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Consumer Analyst Group of New York Conference, 22-Feb",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
+      ]
+     },
+     {
+      "date": "2023-02-03",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Analyst Day - Q4 2022, 3-February-2023 1:00 PM ET",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "raw id (no dates)",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2026-10-30",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Q3 2026 Earnings Call, 30-October-2026 10:00 AM ET",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
       "date": "2026-09-09",
       "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), Cantor Global Healthcare Conference, 9-September-2026 10:55 AM ET",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Barclays Global Consumer Staples Conference, 9-Septem",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "000DQG-E",
+       "CHD-US"
       ]
      },
      {
-      "date": "2026-05-12",
-      "type": "ConferencePresentation",
-      "headline": "CORRECTED TRANSCRIPT: Xencor, Inc.(XNCR-US), Bank of America Securities Healthcare Conference, 12-May-2026 6:0",
+      "date": "2026-07-31",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), Q2 2026 Earnings Call, 31-July-2026 10:00 AM ET",
       "primaryIds": [
-       "00780K-E",
-       "XNCR-US"
+       "000DQG-E",
+       "CHD-US"
+      ]
+     },
+     {
+      "date": "2026-06-02",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Church & Dwight Co., Inc.(CHD-US), dbAccess Global Consumer Conference, 2-June-2026 6:00",
+      "primaryIds": [
+       "000DQG-E",
+       "CHD-US"
+      ]
+     }
+    ]
+   }
+  ],
+  "34484910": [
+   {
+    "variant": "raw id (dates)",
+    "status": 200,
+    "docs": 2,
+    "first": [
+     {
+      "date": "2023-03-30",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J. P. Morgan Retail Round-Up Conference - Fireside Chat, 30-Ma",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2023-03-20",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Investor Day, 20-March-2023 8:30 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     }
+    ]
+   },
+   {
+    "variant": "raw id (no dates)",
+    "status": 200,
+    "docs": 50,
+    "first": [
+     {
+      "date": "2025-05-21",
+      "type": "AnalystsShareholdersMeeting",
+      "headline": "RAW TRANSCRIPT: Foot Locker, Inc.(FL-US), Annual General Meeting, 21-May-2025 9:00 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2025-04-03",
+      "type": "ConferencePresentation",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), J.P. Morgan Retail Round Up Conference, 3-April-2025 8:00 AM E",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2025-03-05",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Q4 2024 Earnings Call, 5-March-2025 8:00 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
+      ]
+     },
+     {
+      "date": "2024-12-04",
+      "type": "Earnings",
+      "headline": "CORRECTED TRANSCRIPT: Foot Locker, Inc.(FL-US), Q3 2024 Earnings Call, 4-December-2024 9:00 AM ET",
+      "primaryIds": [
+       "00247P-E",
+       "FL-US"
       ]
      }
     ]
