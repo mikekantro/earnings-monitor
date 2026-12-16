@@ -4,16 +4,16 @@
   "2023-04-01T00:00:00Z",
   "2023-06-30T23:59:59Z"
  ],
- "universe": 29,
+ "universe": 4,
  "raw_events": 0,
- "unique": 25,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 25,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    27
+    4
    ]
   ],
   "sample": {
@@ -22,16 +22,16 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'WSR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6688232', 'primaryIds': ['004GT2-E', 'WSR-US'], 'allIds': ['004GT2-E', 'WSR-US'], 'reportId': '2855860', 'eventId': '1202732077', 'eventDate': '2023-06-07', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Whitestone REIT(WSR-US), Nareit REITweek Investor Conference, 7-June-2023 2:45 PM ET', 'storyDateTime': '2023-06-07T14:45:00Z', 'uploadDateTime': '2023-06-21T06:48:07Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], "
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'VIR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6683297', 'primaryIds': ['0GRJYQ-E', 'VIR-US'], 'allIds': ['0GRJYQ-E', 'VIR-US'], 'reportId': '2857182', 'eventId': '1202734307', 'eventDate': '2023-06-12', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Vir Biotechnology, Inc.(VIR-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 1:40 PM ET', 'storyDateTime': '2023-06-13T06:02:09Z', 'uploadDateTime': '2023-06-17T06:15:46Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'D"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6688232', 'primaryIds': ['004GT2-E', 'WSR-US'], 'allIds': ['004GT2-E', 'WSR-US'], 'reportId': '2855860', 'eventId': '1202732077', 'eventDate': '2023-06-07', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Whitestone REIT(WSR-US), Nareit REITweek Investor Conference, 7-June-2023 2:45 PM ET', 'storyDateTime': '2023-06-07T14:45:00Z', 'uploadDateTime': '2023-06-21T06:48:07Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key=U2FsdGVk",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6683297', 'primaryIds': ['0GRJYQ-E', 'VIR-US'], 'allIds': ['0GRJYQ-E', 'VIR-US'], 'reportId': '2857182', 'eventId': '1202734307', 'eventDate': '2023-06-12', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Vir Biotechnology, Inc.(VIR-US), Goldman Sachs Global Healthcare Conference, 12-June-2023 1:40 PM ET', 'storyDateTime': '2023-06-13T06:02:09Z', 'uploadDateTime': '2023-06-17T06:15:46Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com",
   "empty_doc_rows": 2
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 25,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 25
+ "scored": 0
 }
