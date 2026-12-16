@@ -1282,5 +1282,16 @@
   "window": "2026-07-01",
   "rc": 0,
   "err": ""
+ },
+ {
+  "at": "2026-12-16T23:59",
+  "season": "2026q1",
+  "scored": 0,
+  "remaining": 64,
+  "retired": false,
+  "probe": "403",
+  "window": "2026-04-01",
+  "rc": 0,
+  "err": ""
  }
 ]

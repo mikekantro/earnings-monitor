@@ -1,45 +1,30 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-09-15T00:00:00Z",
-  "2026-12-16T23:59:59Z"
+  "2026-04-01T00:00:00Z",
+  "2026-06-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 57,
  "raw_events": 0,
- "unique": 43,
- "transcripts_probe": "200",
- "fallback_events": 43,
+ "unique": 0,
+ "transcripts_probe": "403",
+ "fallback_events": 0,
  "targeted": {
-  "chunks": [
-   [
-    0,
-    50
-   ],
-   [
-    50,
-    45
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IRDM-US', 'documents': []}"
-  },
-  "empty_doc_rows": 65,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8923258', 'primaryIds': ['000J8F-E', 'EQT-US'], 'allIds': ['000J8F-E', 'EQT-US'], 'reportId': '3567648', 'eventId': '1204530757', 'eventDate': '2026-10-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 26-October-2026 8:00 AM ET', 'storyDateTime': '2026-10-28T10:02:18Z', 'uploadDateTime': '2026-11-10T09:18:16Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:",
   "cusip": {
-   "asked": 93,
-   "found": 6
+   "asked": 57,
+   "found": 0
   }
  },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
- "already_scored": 36,
- "to_process": 7,
+ "already_scored": 0,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 7
+ "scored": 0
 }
