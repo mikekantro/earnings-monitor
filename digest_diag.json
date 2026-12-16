@@ -1,19 +1,23 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-07-01T00:00:00Z",
-  "2026-09-30T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-16T23:59:59Z"
  ],
- "universe": 3,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 0,
+ "unique": 43,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 43,
  "targeted": {
   "chunks": [
    [
     0,
-    3
+    50
+   ],
+   [
+    50,
+    45
    ]
   ],
   "sample": {
@@ -22,19 +26,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'WS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8853894', 'primaryIds': ['0XWZ7D-E', 'WS-US'], 'allIds': ['0XWZ7D-E', 'WS-US'], 'reportId': '3549963', 'eventId': '1204486718', 'eventDate': '2026-09-23', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Worthington Steel, Inc.(WS-US), Annual General Meeting, 23-September-2026 8:30 AM ET', 'storyDateTime': '2026-09-23T08:57:56Z', 'uploadDateTime': '2026-10-06T11:33:51Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'IN:METAL', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IRDM-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8853894', 'primaryIds': ['0XWZ7D-E', 'WS-US'], 'allIds': ['0XWZ7D-E', 'WS-US'], 'reportId': '3549963', 'eventId': '1204486718', 'eventDate': '2026-09-23', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Worthington Steel, Inc.(WS-US), Annual General Meeting, 23-September-2026 8:30 AM ET', 'storyDateTime': '2026-09-23T08:57:56Z', 'uploadDateTime': '2026-10-06T11:33:51Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'IN:METAL', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX'], 'transcriptsUrl': 'https://api.facts",
+  "empty_doc_rows": 65,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8923258', 'primaryIds': ['000J8F-E', 'EQT-US'], 'allIds': ['000J8F-E', 'EQT-US'], 'reportId': '3567648', 'eventId': '1204530757', 'eventDate': '2026-10-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EQT Corp.(EQT-US), Acquisition of Range Resources Corporation by EQT Corporation Call, 26-October-2026 8:00 AM ET', 'storyDateTime': '2026-10-28T10:02:18Z', 'uploadDateTime': '2026-11-10T09:18:16Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:",
   "cusip": {
-   "asked": 3,
-   "found": 0
+   "asked": 93,
+   "found": 6
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
- "to_process": 0,
+ "already_scored": 36,
+ "to_process": 7,
  "no_transcript": 0,
- "scored": 0
+ "scored": 7
 }

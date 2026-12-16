@@ -6785,7 +6785,43 @@
    "quote": "we are in the semiconductor fabrication, which is, you know, related to AI demand and continues to grow, you know, drive that growth.",
    "metric": null,
    "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "NWS",
+   "company": "News Corp.",
+   "category": "efficiency",
+   "headline": "Realtor.com credited AI integration with converting revenue growth into bottom-line expansion",
+   "quote": "Damian and the team have exhibited exceptional discipline in their operational focus and AI integration, and that approach has converted revenue growth into meaningful bottom line expansion.",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "CENTA",
+   "company": "Central Garden & Pet Co.",
+   "category": "efficiency",
+   "headline": "Central Garden & Pet investing in data and AI enablement technology to build consumer insights and accelerate innovation.",
+   "quote": "leveraging data, technology, and AI to better understand consumers' needs, accelerate innovation, and bring differentiated products to market more effectively",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "UA",
+   "company": "Under Armour, Inc.",
+   "category": "efficiency",
+   "headline": "Under Armour using AI in supply chain, product merchandising, and marketing to compress calendars and reduce repetitive work.",
+   "quote": "Our initial work with AI is focused on supply chain, product merchandising and marketing. Our priority is calendar compression, shorten the time from an athlete insight to a product in the market",
+   "metric": null,
+   "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet, Inc.",
+   "category": "revenue",
+   "headline": "Alphabet deploys Gemini AI across Search, ads, and YouTube driving query growth and advertiser value; AI powers majority of product launches",
+   "quote": "teams across Chrome, Ads, and Search have used Argon to write and optimize code much faster, shipping 35% more code with 30% fewer errors",
+   "metric": "35% more code shipped, 30% fewer errors; 18% incremental advertiser value; 1.5B campaign assets generated",
+   "event_date": "2026-12-16"
   }
  ],
- "updated": "2026-12-16T15:55:44"
+ "updated": "2026-12-16T23:58:40"
 }
