@@ -1,20 +1,41 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-04T00:00:00Z",
-  "2026-12-16T23:59:59Z"
+  "2026-07-01T00:00:00Z",
+  "2026-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 32,
  "raw_events": 0,
- "unique": 29,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 29,
- "targeted": {},
+ "fallback_events": 0,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    32
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LKFN-US', 'documents': []}"
+  },
+  "empty_doc_rows": 28,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8831455', 'primaryIds': ['05XCS7-E', 'INVA-US'], 'allIds': ['05XCS7-E', 'INVA-US'], 'reportId': '3538042', 'eventId': '1204465146', 'eventDate': '2026-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), H.C. Wainwright Global Investment Conference, 14-September-2026 12:00 PM ET', 'storyDateTime': '2026-09-16T13:54:28Z', 'uploadDateTime': '2026-09-26T03:54:52Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US'], 'transcriptsUrl': 'https://api.factset.co",
+  "cusip": {
+   "asked": 32,
+   "found": 0
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 27,
- "to_process": 2,
+ "already_scored": 0,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 2
+ "scored": 0
 }
