@@ -227,6 +227,14 @@ def get_todays_earnings() -> list[dict]:
         except Exception:
             pass
         print(f"   targeted discovery over {len(_targets)} unscored tickers")
+        _re_tg = __import__("re")
+        def _is_earn(_d):
+            # An earnings call, or an analyst/investor day that FactSet files as the
+            # quarter's results event ("Analyst Day - Q4 2022").
+            _e = _d.get("eventType"); _h = str(_d.get("headline") or "").lower()
+            if _e == "Earnings": return True
+            if _e is None: return "earnings" in _h
+            return bool(_re_tg.search(r"(analyst|investor) day - q[1-4] 20\d\d", _h))
         for _i in range(0, len(_targets), 50):
             _chunk = [f"{t}-US" for t in _targets[_i:_i+50]]
             try:
@@ -257,10 +265,7 @@ def get_todays_earnings() -> list[dict]:
                     if "sample_doc" not in _tg_diag:
                         _tg_diag["sample_doc"] = str(_it)[:700]
                     # earnings check: per-id docs may lack eventType; use the headline
-                    _et = _it.get("eventType")
-                    if _et is not None and _et != "Earnings":
-                        continue
-                    if _et is None and "earnings" not in str(_it.get("headline") or "").lower():
+                    if not _is_earn(_it):
                         continue
                     # window guard: per-id docs may ignore the date filter
                     _dt = str(_it.get("storyDateTime") or _it.get("eventDate") or "")[:10]
@@ -283,6 +288,50 @@ def get_todays_earnings() -> list[dict]:
                                    "quarter": "", "eventType": "Earnings"})
                     break  # newest in-window earnings doc per ticker
             time.sleep(0.3)
+        # Second pass by CUSIP: FactSet no longer resolves the ticker of a company that
+        # has since been acquired or renamed, but its CUSIP still finds the transcripts.
+        try:
+            with open("index_membership.json") as _mf:
+                _meta_tg = json.load(_mf).get("meta", {})
+        except Exception:
+            _meta_tg = {}
+        _c2t = {}
+        for _t0 in _targets:
+            _cu = str((_meta_tg.get(_t0) or ["", "", "", ""])[3] or "").strip()
+            if _t0 not in _tg_seen and len(_cu) >= 8:
+                _c2t[_cu] = _t0
+        _cus = list(_c2t); _cfound = 0
+        for _i in range(0, len(_cus), 50):
+            try:
+                _r = requests.post(f"{FS_BASE}/transcripts", auth=FS_AUTH, headers=HEADERS,
+                        json={"data": {"ids": _cus[_i:_i+50], "primaryId": True,
+                                       "startDate": start_str[:10], "endDate": end_str[:10],
+                                       "dateType": "storyDateTime"},
+                              "meta": {"pagination": {"limit": 1000, "offset": 0},
+                                       "sort": ["-storyDateTime"]}}, timeout=60)
+                _r.raise_for_status()
+                _items = _r.json().get("data", [])
+            except Exception as _fe:
+                _derr.append(f"cusip chunk {_i}: {type(_fe).__name__}: {_fe}")
+                continue
+            for _row in _items:
+                _t = _c2t.get(str(_row.get("requestId") or "").strip())
+                if not _t or _t in _tg_seen: continue
+                _docs = sorted(_row.get("documents") or [],
+                               key=lambda d: str(d.get("eventDate") or d.get("storyDateTime") or ""), reverse=True)
+                for _it in _docs:
+                    if not _is_earn(_it): continue
+                    _dt = str(_it.get("storyDateTime") or _it.get("eventDate") or "")[:10]
+                    if _dt and not (start_str[:10] <= _dt <= end_str[:10]): continue
+                    _tg_seen.add(_t); _cfound += 1
+                    _hl = _it.get("headline") or ""
+                    unique.append({"symbol": _t, "name": _hl.split("(")[0].split(":")[-1].strip() or _t,
+                                   "eventId": str(_it.get("eventId") or ""),
+                                   "reportId": str(_it.get("reportId") or ""),
+                                   "quarter": "", "eventType": "Earnings"})
+                    break
+            time.sleep(0.3)
+        _tg_diag["cusip"] = {"asked": len(_cus), "found": _cfound}
         print(f"   targeted discovery: {len(unique)} total reporters in window")
 
     # probe the transcripts endpoint too, to scope the 403
