@@ -24840,6 +24840,38 @@
       "name": "Under Armour, Inc.",
       "date": "2026-11-16",
       "composite_model": 41
+    },
+    {
+      "new_orders": 38,
+      "output": 52,
+      "employment": 45,
+      "prices": 44,
+      "supply_chains": 43,
+      "demand_breadth": 42,
+      "composite": 44,
+      "sector": "Industrials",
+      "confidence": 2,
+      "key_signal": "Rail equipment order book running well below historical fill rates and European industrial demand weakening due to energy costs signal broad capex restraint and structural stress in key end markets.",
+      "composite_model": 44,
+      "ticker": "NVRI.XX2",
+      "name": "Enviri Corp.",
+      "date": "2026-12-17"
+    },
+    {
+      "new_orders": 62,
+      "output": 68,
+      "employment": 42,
+      "prices": 55,
+      "supply_chains": 32,
+      "demand_breadth": 50,
+      "composite": 56,
+      "sector": "Healthcare",
+      "confidence": 2,
+      "key_signal": "ONAPGO supply constraints forced a halt in new patient initiations and created a backlog of ~570 patients, illustrating how single-source manufacturing vulnerabilities can destroy demand in specialty pharma, while broader portfolio growth of 39% YoY signals underlying demand strength.",
+      "composite_model": 57,
+      "ticker": "SUPN.XX2",
+      "name": "Supernus Pharmaceuticals, Inc.",
+      "date": "2026-12-17"
     }
   ]
 }

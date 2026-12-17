@@ -1,20 +1,45 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-05T00:00:00Z",
-  "2026-12-17T23:59:59Z"
+  "2026-04-01T00:00:00Z",
+  "2026-06-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 64,
  "raw_events": 0,
- "unique": 31,
+ "unique": 2,
  "transcripts_probe": "200",
- "fallback_events": 31,
- "targeted": {},
+ "fallback_events": 2,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    14
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CTAS-US', 'documents': []}"
+  },
+  "empty_doc_rows": 58,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8603794', 'primaryIds': ['000CS1-E', 'BRK.B-US'], 'allIds': ['000CS1-E', 'BRK.B-US'], 'reportId': '3460230', 'eventId': '1204257101', 'eventDate': '2026-05-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Berkshire Hathaway, Inc.(BRK.B-US), Annual General Meeting, 2-May-2026 9:15 AM ET', 'storyDateTime': '2026-05-04T14:18:20Z', 'uploadDateTime': '2026-05-16T04:41:07Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['RN:AM', 'RN:NA', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'LN:EN', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'http",
+  "cusip": {
+   "asked": 64,
+   "found": 2
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 31,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 2,
  "no_transcript": 0,
- "scored": 0
+ "scored": 2
 }
