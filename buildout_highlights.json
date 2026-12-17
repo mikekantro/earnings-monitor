@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T22:19:21.442967",
+ "generated": "2026-12-17T09:47:42.636839",
  "window": [
   "2026-07-15",
-  "2026-12-16"
+  "2026-12-17"
  ],
  "highlights": [
   {
@@ -74,16 +74,6 @@
    "direction": "accelerating",
    "headline": "Shenandoah Telecommunications cites hyperscaler data-center connectivity opportunity leveraging existing fiber assets in Ohio and Virginia markets.",
    "event_date": "2026-09-10"
-  },
-  {
-   "ticker": "TTC",
-   "company": "The Toro Co.",
-   "channel": "data_center_construction",
-   "quote": "data centers, for example, as an example, we were just looking at a case study, it's not so much the work that's done on the site. It's the work that's done to get the data, the power and the utilities to the site. Just an example in Frederick, Maryland, 14 miles, 25 drills, 160 people that it took to get the data only to that \u2013 of the 10-month projects. So data centers are ideal for us",
-   "metric": null,
-   "direction": "accelerating",
-   "headline": "Toro cites data-center infrastructure buildout as a driver for underground construction and drilling demand, citing a Frederick, Maryland project example.",
-   "event_date": "2026-09-03"
   },
   {
    "ticker": "PENG",
@@ -3664,6 +3654,16 @@
    "direction": "accelerating",
    "headline": "Oracle cites earlier-than-expected AI compute capacity delivery and completed gigawatt-scale data center as drivers of Q2 cloud revenue acceleration and outperformance.",
    "event_date": "2026-12-14"
+  },
+  {
+   "ticker": "GOOG",
+   "company": "Alphabet, Inc.",
+   "channel": "equipment_components",
+   "quote": "Google Cloud revenues grew 103%. Our AI infrastructure and solutions are the major drivers for Cloud growth, and our customers see us as the leading provider here. So there's huge demand. We are working hard to bring more capacity online to meet this long-term demand.",
+   "metric": "Cloud revenues up 103%; $561 billion backlog",
+   "direction": "accelerating",
+   "headline": "Alphabet cites AI infrastructure demand as major driver of Google Cloud's 103% revenue growth and $561 billion backlog.",
+   "event_date": "2026-10-28"
   }
  ]
 }
