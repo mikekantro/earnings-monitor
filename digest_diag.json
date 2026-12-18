@@ -4,25 +4,46 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 11,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
+ "unique": 101,
+ "transcripts_probe": "200",
+ "fallback_events": 101,
  "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    19
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MPT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6451211', 'primaryIds': ['005RHW-E', 'MPT-US'], 'allIds': ['005RHW-E', 'MPT-US'], 'reportId': '2777183', 'eventId': '1202537898', 'eventDate': '2023-02-23', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Medical Properties Trust, Inc.(MPW-US), Q4 2022 Earnings Call, 23-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-23T17:20:13Z', 'uploadDateTime': '2023-02-24T14:36:41Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS',"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6451211', 'primaryIds': ['005RHW-E', 'MPT-US'], 'allIds': ['005RHW-E', 'MPT-US'], 'reportId': '2777183', 'eventId': '1202537898', 'eventDate': '2023-02-23', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Medical Properties Trust, Inc.(MPW-US), Q4 2022 Earnings Call, 23-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-23T17:20:13Z', 'uploadDateTime': '2023-02-24T14:36:41Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST'], 'transcriptsUrl': 'https://ap",
+  "empty_doc_rows": 16,
   "cusip": {
-   "asked": 11,
+   "asked": 19,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x1",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 101,
  "no_transcript": 0,
- "scored": 0
+ "scored": 91
 }
