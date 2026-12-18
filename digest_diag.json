@@ -4,46 +4,25 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 45,
  "raw_events": 0,
- "unique": 85,
- "transcripts_probe": "200",
- "fallback_events": 85,
+ "unique": 0,
+ "transcripts_probe": "403",
+ "fallback_events": 0,
  "targeted": {
-  "chunks": [
-   [
-    0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    18
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SAH-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6425775', 'primaryIds': ['001RJL-E', 'SAH-US'], 'allIds': ['001RJL-E', 'SAH-US'], 'reportId': '2770346', 'eventId': '1202524880', 'eventDate': '2023-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sonic Automotive, Inc.(SAH-US), Q4 2022 Earnings Call, 15-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-15T14:36:10Z', 'uploadDateTime': '2023-02-16T08:17:25Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6425775', 'primaryIds': ['001RJL-E', 'SAH-US'], 'allIds': ['001RJL-E', 'SAH-US'], 'reportId': '2770346', 'eventId': '1202524880', 'eventDate': '2023-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sonic Automotive, Inc.(SAH-US), Q4 2022 Earnings Call, 15-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-15T14:36:10Z', 'uploadDateTime': '2023-02-16T08:17:25Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RETAIL'], 'transcriptsUrl': 'https://api.facts",
-  "empty_doc_rows": 26,
   "cusip": {
-   "asked": 36,
-   "found": 1
+   "asked": 45,
+   "found": 0
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
- "to_process": 85,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 85
+ "scored": 0
 }
