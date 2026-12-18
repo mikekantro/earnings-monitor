@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 90,
+ "unique": 85,
  "transcripts_probe": "200",
- "fallback_events": 90,
+ "fallback_events": 85,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    17
+    18
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PRA-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6460603', 'primaryIds': ['0032NB-E', 'PRA-US'], 'allIds': ['0032NB-E', 'PRA-US'], 'reportId': '2769865', 'eventId': '1202524006', 'eventDate': '2023-02-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ProAssurance Corp.(PRA-US), Q4 2022 Earnings Call, 28-February-2023 10:00 AM ET', 'storyDateTime': '2023-03-01T05:12:11Z', 'uploadDateTime': '2023-03-01T07:37:32Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME',"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SAH-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6425775', 'primaryIds': ['001RJL-E', 'SAH-US'], 'allIds': ['001RJL-E', 'SAH-US'], 'reportId': '2770346', 'eventId': '1202524880', 'eventDate': '2023-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sonic Automotive, Inc.(SAH-US), Q4 2022 Earnings Call, 15-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-15T14:36:10Z', 'uploadDateTime': '2023-02-16T08:17:25Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6460603', 'primaryIds': ['0032NB-E', 'PRA-US'], 'allIds': ['0032NB-E', 'PRA-US'], 'reportId': '2769865', 'eventId': '1202524006', 'eventDate': '2023-02-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ProAssurance Corp.(PRA-US), Q4 2022 Earnings Call, 28-February-2023 10:00 AM ET', 'storyDateTime': '2023-03-01T05:12:11Z', 'uploadDateTime': '2023-03-01T07:37:32Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/",
-  "empty_doc_rows": 22,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6425775', 'primaryIds': ['001RJL-E', 'SAH-US'], 'allIds': ['001RJL-E', 'SAH-US'], 'reportId': '2770346', 'eventId': '1202524880', 'eventDate': '2023-02-15', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sonic Automotive, Inc.(SAH-US), Q4 2022 Earnings Call, 15-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-15T14:36:10Z', 'uploadDateTime': '2023-02-16T08:17:25Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RETAIL'], 'transcriptsUrl': 'https://api.facts",
+  "empty_doc_rows": 26,
   "cusip": {
-   "asked": 32,
-   "found": 2
+   "asked": 36,
+   "found": 1
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 90,
+ "to_process": 85,
  "no_transcript": 0,
- "scored": 89
+ "scored": 85
 }
