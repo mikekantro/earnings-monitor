@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 95,
+ "unique": 90,
  "transcripts_probe": "200",
- "fallback_events": 95,
+ "fallback_events": 90,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    17
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ORI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6376047', 'primaryIds': ['000SV2-E', 'ORI-US'], 'allIds': ['000SV2-E', 'ORI-US'], 'reportId': '2767084', 'eventId': '1202519369', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Old Republic International Corp.(ORI-US), Q4 2022 Earnings Call, 26-January-2023 3:00 PM ET', 'storyDateTime': '2023-01-26T18:50:12Z', 'uploadDateTime': '2023-01-27T03:54:31Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:EVTS', 'LN:EN', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/v2/tran"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PRA-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6460603', 'primaryIds': ['0032NB-E', 'PRA-US'], 'allIds': ['0032NB-E', 'PRA-US'], 'reportId': '2769865', 'eventId': '1202524006', 'eventDate': '2023-02-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ProAssurance Corp.(PRA-US), Q4 2022 Earnings Call, 28-February-2023 10:00 AM ET', 'storyDateTime': '2023-03-01T05:12:11Z', 'uploadDateTime': '2023-03-01T07:37:32Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME',"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6376047', 'primaryIds': ['000SV2-E', 'ORI-US'], 'allIds': ['000SV2-E', 'ORI-US'], 'reportId': '2767084', 'eventId': '1202519369', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Old Republic International Corp.(ORI-US), Q4 2022 Earnings Call, 26-January-2023 3:00 PM ET', 'storyDateTime': '2023-01-26T18:50:12Z', 'uploadDateTime': '2023-01-27T03:54:31Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:EVTS', 'LN:EN', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key=U2FsdGVkX1/5JgVWVZ2NnVZJ7ptUkkPuP2FcFq2umqSW4JExY+zzGuC1I0",
-  "empty_doc_rows": 20,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6460603', 'primaryIds': ['0032NB-E', 'PRA-US'], 'allIds': ['0032NB-E', 'PRA-US'], 'reportId': '2769865', 'eventId': '1202524006', 'eventDate': '2023-02-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ProAssurance Corp.(PRA-US), Q4 2022 Earnings Call, 28-February-2023 10:00 AM ET', 'storyDateTime': '2023-03-01T05:12:11Z', 'uploadDateTime': '2023-03-01T07:37:32Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/",
+  "empty_doc_rows": 22,
   "cusip": {
-   "asked": 26,
-   "found": 1
+   "asked": 32,
+   "found": 2
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 95,
+ "to_process": 90,
  "no_transcript": 0,
- "scored": 88
+ "scored": 89
 }
