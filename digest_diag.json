@@ -6,14 +6,14 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 96,
+ "unique": 95,
  "transcripts_probe": "200",
- "fallback_events": 96,
+ "fallback_events": 95,
  "targeted": {
   "chunks": [
    [
     0,
-    52
+    50
    ],
    [
     50,
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NX-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6487181', 'primaryIds': ['009X9C-E', 'NX-US'], 'allIds': ['009X9C-E', 'NX-US'], 'reportId': '2792932', 'eventId': '1202571495', 'eventDate': '2023-03-10', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Quanex Building Products Corp.(NX-US), Q1 2023 Earnings Call, 10-March-2023 11:00 AM ET', 'storyDateTime': '2023-03-10T14:50:12Z', 'uploadDateTime': '2023-03-10T18:15:16Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ORI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6376047', 'primaryIds': ['000SV2-E', 'ORI-US'], 'allIds': ['000SV2-E', 'ORI-US'], 'reportId': '2767084', 'eventId': '1202519369', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Old Republic International Corp.(ORI-US), Q4 2022 Earnings Call, 26-January-2023 3:00 PM ET', 'storyDateTime': '2023-01-26T18:50:12Z', 'uploadDateTime': '2023-01-27T03:54:31Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:EVTS', 'LN:EN', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/v2/tran"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6487181', 'primaryIds': ['009X9C-E', 'NX-US'], 'allIds': ['009X9C-E', 'NX-US'], 'reportId': '2792932', 'eventId': '1202571495', 'eventDate': '2023-03-10', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Quanex Building Products Corp.(NX-US), Q1 2023 Earnings Call, 10-March-2023 11:00 AM ET', 'storyDateTime': '2023-03-10T14:50:12Z', 'uploadDateTime': '2023-03-10T18:15:16Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST'], 'transcriptsUrl': 'https://api.fact",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6376047', 'primaryIds': ['000SV2-E', 'ORI-US'], 'allIds': ['000SV2-E', 'ORI-US'], 'reportId': '2767084', 'eventId': '1202519369', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Old Republic International Corp.(ORI-US), Q4 2022 Earnings Call, 26-January-2023 3:00 PM ET', 'storyDateTime': '2023-01-26T18:50:12Z', 'uploadDateTime': '2023-01-27T03:54:31Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:EVTS', 'LN:EN', 'CN:US', 'IN:INS'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key=U2FsdGVkX1/5JgVWVZ2NnVZJ7ptUkkPuP2FcFq2umqSW4JExY+zzGuC1I0",
   "empty_doc_rows": 20,
   "cusip": {
    "asked": 26,
-   "found": 2
+   "found": 1
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 96,
+ "to_process": 95,
  "no_transcript": 0,
  "scored": 88
 }
