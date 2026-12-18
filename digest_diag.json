@@ -6,14 +6,14 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 101,
+ "unique": 96,
  "transcripts_probe": "200",
- "fallback_events": 101,
+ "fallback_events": 96,
  "targeted": {
   "chunks": [
    [
     0,
-    50
+    52
    ],
    [
     50,
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    19
+    18
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MPT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6451211', 'primaryIds': ['005RHW-E', 'MPT-US'], 'allIds': ['005RHW-E', 'MPT-US'], 'reportId': '2777183', 'eventId': '1202537898', 'eventDate': '2023-02-23', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Medical Properties Trust, Inc.(MPW-US), Q4 2022 Earnings Call, 23-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-23T17:20:13Z', 'uploadDateTime': '2023-02-24T14:36:41Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS',"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NX-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6487181', 'primaryIds': ['009X9C-E', 'NX-US'], 'allIds': ['009X9C-E', 'NX-US'], 'reportId': '2792932', 'eventId': '1202571495', 'eventDate': '2023-03-10', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Quanex Building Products Corp.(NX-US), Q1 2023 Earnings Call, 10-March-2023 11:00 AM ET', 'storyDateTime': '2023-03-10T14:50:12Z', 'uploadDateTime': '2023-03-10T18:15:16Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6451211', 'primaryIds': ['005RHW-E', 'MPT-US'], 'allIds': ['005RHW-E', 'MPT-US'], 'reportId': '2777183', 'eventId': '1202537898', 'eventDate': '2023-02-23', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Medical Properties Trust, Inc.(MPW-US), Q4 2022 Earnings Call, 23-February-2023 11:00 AM ET', 'storyDateTime': '2023-02-23T17:20:13Z', 'uploadDateTime': '2023-02-24T14:36:41Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST'], 'transcriptsUrl': 'https://ap",
-  "empty_doc_rows": 16,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6487181', 'primaryIds': ['009X9C-E', 'NX-US'], 'allIds': ['009X9C-E', 'NX-US'], 'reportId': '2792932', 'eventId': '1202571495', 'eventDate': '2023-03-10', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Quanex Building Products Corp.(NX-US), Q1 2023 Earnings Call, 10-March-2023 11:00 AM ET', 'storyDateTime': '2023-03-10T14:50:12Z', 'uploadDateTime': '2023-03-10T18:15:16Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST'], 'transcriptsUrl': 'https://api.fact",
+  "empty_doc_rows": 20,
   "cusip": {
-   "asked": 19,
-   "found": 0
+   "asked": 26,
+   "found": 2
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 101,
+ "to_process": 96,
  "no_transcript": 0,
- "scored": 91
+ "scored": 88
 }

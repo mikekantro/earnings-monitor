@@ -1425,5 +1425,16 @@
   "window": "2023-01-01",
   "rc": null,
   "err": ""
+ },
+ {
+  "at": "2026-12-18T18:27",
+  "season": "2022q4",
+  "scored": 88,
+  "remaining": 548,
+  "retired": false,
+  "probe": "200",
+  "window": "2023-01-01",
+  "rc": null,
+  "err": ""
  }
 ]
