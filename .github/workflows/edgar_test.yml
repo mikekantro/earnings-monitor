@@ -1,0 +1,39 @@
+name: Press-release scoring test
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "How many companies to sample"
+        required: false
+        default: "50"
+      tickers:
+        description: "Or these tickers only, comma-separated"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests anthropic
+      - name: Score press releases
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEC_CONTACT:       ${{ secrets.SEC_CONTACT }}
+          EDGAR_N:           ${{ inputs.n }}
+          EDGAR_TICKERS:     ${{ inputs.tickers }}
+        run: python scripts/edgar_test.py
+      - name: Commit result
+        run: |
+          git config user.name  "earnings-monitor-bot"
+          git config user.email "actions@github.com"
+          git add edgar_test.json
+          git diff --cached --quiet || git commit -m "Press-release scoring test $(date -u +%F-%H%M)"
+          git pull --rebase origin main
+          git push
