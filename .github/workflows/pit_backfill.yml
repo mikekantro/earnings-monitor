@@ -16,6 +16,10 @@ on:
         description: "Work on this season only (e.g. 2022q4); blank = next in queue"
         required: false
         default: ""
+      retry_now:
+        description: "1 = try even if FactSet refused within the last six hours"
+        required: false
+        default: ""
       cap:
         description: "One-off daily cap for this run (blank = the standing cap)"
         required: false
@@ -58,6 +62,7 @@ jobs:
           BACKFILL_DAILY_CAP: ${{ inputs.cap || '125' }}
           BACKFILL_WEEKEND_CAP: ${{ inputs.cap || '600' }}
           BACKFILL_SEASON: ${{ inputs.season }}
+          BACKFILL_IGNORE_COOLDOWN: ${{ inputs.retry_now }}
           BACKFILL_FORCE:     "1"
         run: python scripts/pit_backfill_step.py
 
