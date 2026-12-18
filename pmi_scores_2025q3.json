@@ -23505,6 +23505,54 @@
       "name": "Under Armour, Inc.",
       "date": "2026-11-24",
       "composite_model": 38
+    },
+    {
+      "new_orders": 82,
+      "output": 78,
+      "employment": 62,
+      "prices": 72,
+      "supply_chains": 65,
+      "demand_breadth": 68,
+      "composite": 74,
+      "sector": "Industrials",
+      "confidence": 2,
+      "key_signal": "AECOM's record backlog, three guidance raises in FY2025, and raised long-term margin targets reflect durable multi-year infrastructure demand momentum driven by government spending, defense, energy, and AI-related construction.",
+      "composite_model": 74,
+      "ticker": "ACM",
+      "name": "AECOM",
+      "date": "2026-12-18"
+    },
+    {
+      "new_orders": 42,
+      "output": 48,
+      "employment": 45,
+      "prices": 48,
+      "supply_chains": 52,
+      "demand_breadth": 40,
+      "composite": 46,
+      "sector": "Industrials",
+      "confidence": 2,
+      "key_signal": "Rail maintenance capex deferral at 'unprecedented' demand weakness levels and below-70% steel utilization in Europe signal broad industrial capex contraction, partially offset by resilient hazardous waste volumes in Clean Earth.",
+      "composite_model": 45,
+      "ticker": "NVRI.XX2",
+      "name": "Enviri Corp.",
+      "date": "2026-12-18"
+    },
+    {
+      "new_orders": 68,
+      "output": 65,
+      "employment": 45,
+      "prices": 62,
+      "supply_chains": 35,
+      "demand_breadth": 50,
+      "composite": 59,
+      "sector": "Healthcare",
+      "confidence": 2,
+      "key_signal": "Supernus raised full-year 2025 revenue guidance on 30% YoY growth product revenue expansion, but near-term upside is capped by ONAPGO supply constraints that forced a pause on new patient initiations despite strong underlying demand.",
+      "composite_model": 60,
+      "ticker": "SUPN.XX2",
+      "name": "Supernus Pharmaceuticals, Inc.",
+      "date": "2026-12-18"
     }
   ]
 }
