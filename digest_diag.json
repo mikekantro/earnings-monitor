@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 76,
+ "unique": 71,
  "transcripts_probe": "200",
- "fallback_events": 76,
+ "fallback_events": 71,
  "targeted": {
   "chunks": [
    [
@@ -17,11 +17,11 @@
    ],
    [
     50,
-    50
+    52
    ],
    [
     100,
-    20
+    19
    ]
   ],
   "sample": {
@@ -30,12 +30,12 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MLAB-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'UMBF-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6384761', 'primaryIds': ['000Y0T-E', 'HTLF-US'], 'allIds': ['000Y0T-E', 'HTLF-US'], 'reportId': '2769824', 'eventId': '1202523921', 'eventDate': '2023-01-30', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Financial USA, Inc.(HTLF-US), Q4 2022 Earnings Call, 30-January-2023 5:00 PM ET', 'storyDateTime': '2023-01-31T12:02:09Z', 'uploadDateTime': '2023-02-01T03:34:01Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS'"
   },
-  "empty_doc_rows": 34,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6493907', 'primaryIds': ['000XN9-E', 'THC-US'], 'allIds': ['000XN9-E', 'THC-US'], 'reportId': '2792642', 'eventId': '1202570224', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Tenet Healthcare Corp.(THC-US), Barclays Global Healthcare Conference, 14-March-2023 9:30 AM ET', 'storyDateTime': '2023-03-14T16:06:10Z', 'uploadDateTime': '2023-03-15T10:28:24Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?re",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6384761', 'primaryIds': ['000Y0T-E', 'HTLF-US'], 'allIds': ['000Y0T-E', 'HTLF-US'], 'reportId': '2769824', 'eventId': '1202523921', 'eventDate': '2023-01-30', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Financial USA, Inc.(HTLF-US), Q4 2022 Earnings Call, 30-January-2023 5:00 PM ET', 'storyDateTime': '2023-01-31T12:02:09Z', 'uploadDateTime': '2023-02-01T03:34:01Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:BANKS'], 'transcriptsUrl': 'https://ap",
+  "empty_doc_rows": 36,
   "cusip": {
-   "asked": 45,
+   "asked": 50,
    "found": 1
   }
  },
@@ -43,7 +43,7 @@
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 76,
+ "to_process": 71,
  "no_transcript": 0,
- "scored": 76
+ "scored": 71
 }
