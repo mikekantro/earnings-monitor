@@ -4,25 +4,46 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 36,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
+ "unique": 76,
+ "transcripts_probe": "200",
+ "fallback_events": 76,
  "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    20
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MLAB-US', 'documents': []}"
+  },
+  "empty_doc_rows": 34,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6493907', 'primaryIds': ['000XN9-E', 'THC-US'], 'allIds': ['000XN9-E', 'THC-US'], 'reportId': '2792642', 'eventId': '1202570224', 'eventDate': '2023-03-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Tenet Healthcare Corp.(THC-US), Barclays Global Healthcare Conference, 14-March-2023 9:30 AM ET', 'storyDateTime': '2023-03-14T16:06:10Z', 'uploadDateTime': '2023-03-15T10:28:24Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?re",
   "cusip": {
-   "asked": 36,
-   "found": 0
+   "asked": 45,
+   "found": 1
   }
  },
  "errors": [
-  "calendar 403 x1",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 76,
  "no_transcript": 0,
- "scored": 0
+ "scored": 76
 }
