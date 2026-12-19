@@ -1,30 +1,41 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-09-15T00:00:00Z",
-  "2026-12-18T23:59:59Z"
+  "2023-01-01T00:00:00Z",
+  "2023-03-31T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 45,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
+ "unique": 9,
+ "transcripts_probe": "200",
+ "fallback_events": 9,
  "targeted": {
+  "chunks": [
+   [
+    0,
+    45
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'STLD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6375581', 'primaryIds': ['001CJ0-E', 'STLD-US'], 'allIds': ['001CJ0-E', 'STLD-US'], 'reportId': '2765313', 'eventId': '1202515633', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Steel Dynamics, Inc.(STLD-US), Q4 2022 Earnings Call, 26-January-2023 10:00 AM ET', 'storyDateTime': '2023-01-26T16:04:09Z', 'uploadDateTime': '2023-01-26T19:34:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6375581', 'primaryIds': ['001CJ0-E', 'STLD-US'], 'allIds': ['001CJ0-E', 'STLD-US'], 'reportId': '2765313', 'eventId': '1202515633', 'eventDate': '2023-01-26', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Steel Dynamics, Inc.(STLD-US), Q4 2022 Earnings Call, 26-January-2023 10:00 AM ET', 'storyDateTime': '2023-01-26T16:04:09Z', 'uploadDateTime': '2023-01-26T19:34:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:METAL'], 'transcriptsUrl': 'https://api.factse",
+  "empty_doc_rows": 27,
   "cusip": {
-   "asked": 87,
+   "asked": 36,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x16",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "cusip chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 9,
  "no_transcript": 0,
- "scored": 0
+ "scored": 9
 }
