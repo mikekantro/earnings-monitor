@@ -4,11 +4,11 @@
   "2023-01-01T00:00:00Z",
   "2023-03-31T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 94,
  "raw_events": 0,
- "unique": 71,
+ "unique": 43,
  "transcripts_probe": "200",
- "fallback_events": 71,
+ "fallback_events": 43,
  "targeted": {
   "chunks": [
    [
@@ -17,11 +17,7 @@
    ],
    [
     50,
-    52
-   ],
-   [
-    100,
-    19
+    43
    ]
   ],
   "sample": {
@@ -30,20 +26,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'UMBF-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6384761', 'primaryIds': ['000Y0T-E', 'HTLF-US'], 'allIds': ['000Y0T-E', 'HTLF-US'], 'reportId': '2769824', 'eventId': '1202523921', 'eventDate': '2023-01-30', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Financial USA, Inc.(HTLF-US), Q4 2022 Earnings Call, 30-January-2023 5:00 PM ET', 'storyDateTime': '2023-01-31T12:02:09Z', 'uploadDateTime': '2023-02-01T03:34:01Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS'"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'WHR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6481774', 'primaryIds': ['000YVZ-E', 'WHR-US'], 'allIds': ['000YVZ-E', 'WHR-US'], 'reportId': '2794597', 'eventId': '1202575093', 'eventDate': '2023-03-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Whirlpool Corp.(WHR-US), Raymond James Institutional Investors Conference, 6-March-2023 9:50 AM ET', 'storyDateTime': '2023-03-07T02:52:07Z', 'uploadDateTime': '2023-03-09T04:30:08Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_T"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6384761', 'primaryIds': ['000Y0T-E', 'HTLF-US'], 'allIds': ['000Y0T-E', 'HTLF-US'], 'reportId': '2769824', 'eventId': '1202523921', 'eventDate': '2023-01-30', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Financial USA, Inc.(HTLF-US), Q4 2022 Earnings Call, 30-January-2023 5:00 PM ET', 'storyDateTime': '2023-01-31T12:02:09Z', 'uploadDateTime': '2023-02-01T03:34:01Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:BANKS'], 'transcriptsUrl': 'https://ap",
-  "empty_doc_rows": 36,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6481774', 'primaryIds': ['000YVZ-E', 'WHR-US'], 'allIds': ['000YVZ-E', 'WHR-US'], 'reportId': '2794597', 'eventId': '1202575093', 'eventDate': '2023-03-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Whirlpool Corp.(WHR-US), Raymond James Institutional Investors Conference, 6-March-2023 9:50 AM ET', 'storyDateTime': '2023-03-07T02:52:07Z', 'uploadDateTime': '2023-03-09T04:30:08Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONPRD'], 'transcriptsUrl': 'https://api.factset.com/v2/transcrip",
+  "empty_doc_rows": 37,
   "cusip": {
-   "asked": 50,
+   "asked": 52,
    "found": 1
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 71,
+ "to_process": 43,
  "no_transcript": 0,
- "scored": 71
+ "scored": 43
 }
