@@ -6,44 +6,27 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 102,
- "transcripts_probe": "200",
- "fallback_events": 102,
+ "unique": 0,
+ "transcripts_probe": "403",
+ "fallback_events": 0,
  "targeted": {
-  "chunks": [
-   [
-    0,
-    52
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    17
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CASK-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6247591', 'primaryIds': ['0C9SZX-E', 'MGPI-US'], 'allIds': ['0C9SZX-E', 'MGPI-US'], 'reportId': '2735280', 'eventId': '1202429075', 'eventDate': '2022-11-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: MGP Ingredients, Inc.(MGPI-US), Q3 2022 Earnings Call, 3-November-2022 10:00 AM ET', 'storyDateTime': '2022-11-03T14:30:11Z', 'uploadDateTime': '2022-11-03T23:41:37Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:E"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6247591', 'primaryIds': ['0C9SZX-E', 'MGPI-US'], 'allIds': ['0C9SZX-E', 'MGPI-US'], 'reportId': '2735280', 'eventId': '1202429075', 'eventDate': '2022-11-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: MGP Ingredients, Inc.(MGPI-US), Q3 2022 Earnings Call, 3-November-2022 10:00 AM ET', 'storyDateTime': '2022-11-03T14:30:11Z', 'uploadDateTime': '2022-11-03T23:41:37Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/tr",
-  "empty_doc_rows": 15,
   "cusip": {
-   "asked": 23,
-   "found": 5
+   "asked": 120,
+   "found": 0
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x2",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 100: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 50: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 100: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
- "to_process": 102,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 88
+ "scored": 0
 }
