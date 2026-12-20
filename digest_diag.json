@@ -1,14 +1,14 @@
 {
  "stage": "calendar",
  "window": [
-  "2023-01-01T00:00:00Z",
-  "2023-03-31T23:59:59Z"
+  "2022-10-01T00:00:00Z",
+  "2022-12-31T23:59:59Z"
  ],
- "universe": 51,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 116,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 116,
  "targeted": {
   "chunks": [
    [
@@ -17,7 +17,11 @@
    ],
    [
     50,
-    1
+    50
+   ],
+   [
+    100,
+    15
    ]
   ],
   "sample": {
@@ -26,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'RCUS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6553301', 'primaryIds': ['0GHP99-E', 'RCUS-US'], 'allIds': ['0GHP99-E', 'RCUS-US'], 'reportId': '2797367', 'eventId': '1202582347', 'eventDate': '2023-03-14', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Barclays Global Healthcare Conference, 14-March-2023 8:30 AM ET', 'storyDateTime': '2023-03-14T08:30:00Z', 'uploadDateTime': '2023-04-20T10:03:35Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BI"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'AAN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6320195', 'primaryIds': ['0N26RV-E', 'AAN-US'], 'allIds': ['0N26RV-E', 'AAN-US'], 'reportId': '2744946', 'eventId': '1202452034', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Aaron's Co., Inc.(AAN-US), Stephens Investment Conference, 16-November-2022 10:00 AM ET\", 'storyDateTime': '2022-11-16T10:00:00Z', 'uploadDateTime': '2022-12-16T03:31:02Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6553301', 'primaryIds': ['0GHP99-E', 'RCUS-US'], 'allIds': ['0GHP99-E', 'RCUS-US'], 'reportId': '2797367', 'eventId': '1202582347', 'eventDate': '2023-03-14', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Arcus Biosciences, Inc.(RCUS-US), Barclays Global Healthcare Conference, 14-March-2023 8:30 AM ET', 'storyDateTime': '2023-03-14T08:30:00Z', 'uploadDateTime': '2023-04-20T10:03:35Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcrip",
-  "empty_doc_rows": 37,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6320195', 'primaryIds': ['0N26RV-E', 'AAN-US'], 'allIds': ['0N26RV-E', 'AAN-US'], 'reportId': '2744946', 'eventId': '1202452034', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Aaron's Co., Inc.(AAN-US), Stephens Investment Conference, 16-November-2022 10:00 AM ET\", 'storyDateTime': '2022-11-16T10:00:00Z', 'uploadDateTime': '2022-12-16T03:31:02Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?repo",
+  "empty_doc_rows": 4,
   "cusip": {
-   "asked": 51,
-   "found": 0
+   "asked": 5,
+   "found": 1
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 116,
  "no_transcript": 0,
- "scored": 0
+ "scored": 92
 }
