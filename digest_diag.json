@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 116,
+ "unique": 110,
  "transcripts_probe": "200",
- "fallback_events": 116,
+ "fallback_events": 110,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    15
+    19
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'AAN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6320195', 'primaryIds': ['0N26RV-E', 'AAN-US'], 'allIds': ['0N26RV-E', 'AAN-US'], 'reportId': '2744946', 'eventId': '1202452034', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Aaron's Co., Inc.(AAN-US), Stephens Investment Conference, 16-November-2022 10:00 AM ET\", 'storyDateTime': '2022-11-16T10:00:00Z', 'uploadDateTime': '2022-12-16T03:31:02Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ATNI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6232760', 'primaryIds': ['000CDP-E', 'ATNI-US'], 'allIds': ['000CDP-E', 'ATNI-US'], 'reportId': '2734677', 'eventId': '1202427693', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ATN International, Inc.(ATNI-US), Q3 2022 Earnings Call, 27-October-2022 10:00 AM ET', 'storyDateTime': '2022-10-30T19:56:10Z', 'uploadDateTime': '2022-10-31T03:40:24Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6320195', 'primaryIds': ['0N26RV-E', 'AAN-US'], 'allIds': ['0N26RV-E', 'AAN-US'], 'reportId': '2744946', 'eventId': '1202452034', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: The Aaron's Co., Inc.(AAN-US), Stephens Investment Conference, 16-November-2022 10:00 AM ET\", 'storyDateTime': '2022-11-16T10:00:00Z', 'uploadDateTime': '2022-12-16T03:31:02Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?repo",
-  "empty_doc_rows": 4,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6232760', 'primaryIds': ['000CDP-E', 'ATNI-US'], 'allIds': ['000CDP-E', 'ATNI-US'], 'reportId': '2734677', 'eventId': '1202427693', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: ATN International, Inc.(ATNI-US), Q3 2022 Earnings Call, 27-October-2022 10:00 AM ET', 'storyDateTime': '2022-10-30T19:56:10Z', 'uploadDateTime': '2022-10-31T03:40:24Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:TELCOM', 'CN:US'], 'transcriptsUrl': 'https://api.fa",
+  "empty_doc_rows": 10,
   "cusip": {
-   "asked": 5,
-   "found": 1
+   "asked": 13,
+   "found": 3
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 116,
+ "to_process": 110,
  "no_transcript": 0,
- "scored": 92
+ "scored": 89
 }
