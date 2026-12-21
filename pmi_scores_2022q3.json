@@ -4625,6 +4625,22 @@
       "ticker": "CMA",
       "name": "Comerica, Inc.",
       "date": "2026-12-21"
+    },
+    {
+      "new_orders": 62,
+      "output": 68,
+      "employment": 52,
+      "prices": 72,
+      "supply_chains": 58,
+      "demand_breadth": 48,
+      "composite": 62,
+      "sector": "Financials",
+      "confidence": 2,
+      "key_signal": "Rising interest rates are significantly expanding Citizens Financial's net interest margin and NII, with cumulative deposit betas still low at 18%, signaling continued NIM expansion benefit for asset-sensitive regional banks through 2023, though capital markets and mortgage fee headwinds and rising recession probability reserves flag growing macro stress.",
+      "composite_model": 63,
+      "ticker": "CFG",
+      "name": "Citizens Financial Group, Inc.",
+      "date": "2026-12-21"
     }
   ]
 }
