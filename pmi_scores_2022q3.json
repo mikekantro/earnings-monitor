@@ -4593,6 +4593,38 @@
       "ticker": "ANSS",
       "name": "ANSYS, Inc.",
       "date": "2026-12-21"
+    },
+    {
+      "new_orders": 72,
+      "output": 63,
+      "employment": 42,
+      "prices": 65,
+      "supply_chains": 48,
+      "demand_breadth": 68,
+      "composite": 62,
+      "sector": "Energy",
+      "confidence": 3,
+      "key_signal": "Baker Hughes signals a durable multi-year upstream spending cycle with double-digit international D&C growth expected in 2023 and an accelerating LNG supercycle driven by European energy demand, decoupling oilfield services capex from broader macro deterioration.",
+      "composite_model": 63,
+      "ticker": "BKR",
+      "name": "Baker Hughes Co.",
+      "date": "2026-12-21"
+    },
+    {
+      "new_orders": 60,
+      "output": 72,
+      "employment": 55,
+      "prices": 65,
+      "supply_chains": 50,
+      "demand_breadth": 52,
+      "composite": 62,
+      "sector": "Financials",
+      "confidence": 2,
+      "key_signal": "Comerica's hyper-asset-sensitive balance sheet delivered record net interest income driven by Fed rate hikes, but rising deposit betas and funding cost normalization in 2023 represent the primary macro headwind for the commercial banking sector.",
+      "composite_model": 63,
+      "ticker": "CMA",
+      "name": "Comerica, Inc.",
+      "date": "2026-12-21"
     }
   ]
 }

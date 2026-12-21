@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 37,
+ "universe": 19,
  "raw_events": 0,
- "unique": 18,
+ "unique": 3,
  "transcripts_probe": "200",
- "fallback_events": 18,
+ "fallback_events": 3,
  "targeted": {
   "chunks": [
    [
     0,
-    37
+    19
    ]
   ],
   "sample": {
@@ -22,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CDMO-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6310357', 'primaryIds': ['000XKZ-E', 'CDMO-US'], 'allIds': ['000XKZ-E', 'CDMO-US'], 'reportId': '2753413', 'eventId': '1202480709', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Avid Bioservices, Inc.(CDMO-US), Q2 2023 Earnings Call, 6-December-2022 4:30 PM ET', 'storyDateTime': '2022-12-07T08:04:10Z', 'uploadDateTime': '2022-12-08T03:59:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:E"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CALM-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6289186', 'primaryIds': ['001DD1-E', 'CALM-US'], 'allIds': ['001DD1-E', 'CALM-US'], 'reportId': '2745588', 'eventId': '1202453538', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Stephens Investment Conference, 16-November-2022 3:00 PM ET', 'storyDateTime': '2022-11-16T16:32:10Z', 'uploadDateTime': '2022-11-23T04:23:41Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', "
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6310357', 'primaryIds': ['000XKZ-E', 'CDMO-US'], 'allIds': ['000XKZ-E', 'CDMO-US'], 'reportId': '2753413', 'eventId': '1202480709', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Avid Bioservices, Inc.(CDMO-US), Q2 2023 Earnings Call, 6-December-2022 4:30 PM ET', 'storyDateTime': '2022-12-07T08:04:10Z', 'uploadDateTime': '2022-12-08T03:59:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https",
-  "empty_doc_rows": 16,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6289186', 'primaryIds': ['001DD1-E', 'CALM-US'], 'allIds': ['001DD1-E', 'CALM-US'], 'reportId': '2745588', 'eventId': '1202453538', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cal-Maine Foods, Inc.(CALM-US), Stephens Investment Conference, 16-November-2022 3:00 PM ET', 'storyDateTime': '2022-11-16T16:32:10Z', 'uploadDateTime': '2022-11-23T04:23:41Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FDTOB'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?rep",
+  "empty_doc_rows": 15,
   "cusip": {
-   "asked": 23,
-   "found": 4
+   "asked": 19,
+   "found": 3
   }
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 18,
- "no_transcript": 0,
- "scored": 18
+ "to_process": 3,
+ "no_transcript": 1,
+ "scored": 2
 }
