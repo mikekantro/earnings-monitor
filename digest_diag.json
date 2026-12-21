@@ -1,20 +1,41 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-09T00:00:00Z",
-  "2026-12-21T23:59:59Z"
+  "2022-10-01T00:00:00Z",
+  "2022-12-31T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 37,
  "raw_events": 0,
- "unique": 31,
+ "unique": 18,
  "transcripts_probe": "200",
- "fallback_events": 31,
- "targeted": {},
+ "fallback_events": 18,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    37
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CDMO-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6310357', 'primaryIds': ['000XKZ-E', 'CDMO-US'], 'allIds': ['000XKZ-E', 'CDMO-US'], 'reportId': '2753413', 'eventId': '1202480709', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Avid Bioservices, Inc.(CDMO-US), Q2 2023 Earnings Call, 6-December-2022 4:30 PM ET', 'storyDateTime': '2022-12-07T08:04:10Z', 'uploadDateTime': '2022-12-08T03:59:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:E"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6310357', 'primaryIds': ['000XKZ-E', 'CDMO-US'], 'allIds': ['000XKZ-E', 'CDMO-US'], 'reportId': '2753413', 'eventId': '1202480709', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Avid Bioservices, Inc.(CDMO-US), Q2 2023 Earnings Call, 6-December-2022 4:30 PM ET', 'storyDateTime': '2022-12-07T08:04:10Z', 'uploadDateTime': '2022-12-08T03:59:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https",
+  "empty_doc_rows": 16,
+  "cusip": {
+   "asked": 23,
+   "found": 4
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 31,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 18,
  "no_transcript": 0,
- "scored": 0
+ "scored": 18
 }
