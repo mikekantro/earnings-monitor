@@ -7889,6 +7889,22 @@
       "ticker": "EPAM",
       "name": "EPAM Systems, Inc.",
       "date": "2026-12-22"
+    },
+    {
+      "new_orders": 62,
+      "output": 68,
+      "employment": 52,
+      "prices": 65,
+      "supply_chains": 55,
+      "demand_breadth": 45,
+      "composite": 61,
+      "sector": "Healthcare",
+      "confidence": 2,
+      "key_signal": "Elevance raised full-year EPS guidance ~15% on strong pricing power and membership growth, but Medicaid redetermination risk signals a sharp enrollment contraction in 2023 that will weigh on the broader managed care sector and safety-net providers.",
+      "composite_model": 62,
+      "ticker": "ELV",
+      "name": "Elevance Health, Inc.",
+      "date": "2026-12-22"
     }
   ]
 }

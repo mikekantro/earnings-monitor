@@ -4,20 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 86,
+ "universe": 7,
  "raw_events": 0,
- "unique": 79,
+ "unique": 1,
  "transcripts_probe": "200",
- "fallback_events": 79,
+ "fallback_events": 1,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    32
+    7
    ]
   ],
   "sample": {
@@ -26,12 +22,12 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EGHT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6314898', 'primaryIds': ['001DNH-E', 'EGHT-US'], 'allIds': ['001DNH-E', 'EGHT-US'], 'reportId': '2748458', 'eventId': '1202464824', 'eventDate': '2022-12-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: 8x8, Inc.(EGHT-US), Barclays Global Technology, Media and Telecommunications Conference, 8-December-2022 6:05 PM ET', 'storyDateTime': '2022-12-12T08:50:15Z', 'uploadDateTime': '2022-12-13T03:38:22Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:COMP"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EXPD-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6314898', 'primaryIds': ['001DNH-E', 'EGHT-US'], 'allIds': ['001DNH-E', 'EGHT-US'], 'reportId': '2748458', 'eventId': '1202464824', 'eventDate': '2022-12-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: 8x8, Inc.(EGHT-US), Barclays Global Technology, Media and Telecommunications Conference, 8-December-2022 6:05 PM ET', 'storyDateTime': '2022-12-12T08:50:15Z', 'uploadDateTime': '2022-12-13T03:38:22Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:COMPTC', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.facts",
   "empty_doc_rows": 6,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6292499', 'primaryIds': ['060W5N-E', 'ELV-US'], 'allIds': ['060W5N-E', 'ELV-US'], 'reportId': '2742331', 'eventId': '1202445567', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Elevance Health, Inc.(ELV-US), Wolfe Research Healthcare Conference, 16-November-2022 10:00 AM ET', 'storyDateTime': '2022-11-16T17:14:09Z', 'uploadDateTime': '2022-11-24T23:10:30Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?",
   "cusip": {
-   "asked": 7,
+   "asked": 6,
    "found": 0
   }
  },
@@ -39,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 79,
+ "to_process": 1,
  "no_transcript": 0,
- "scored": 79
+ "scored": 1
 }
