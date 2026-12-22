@@ -6,14 +6,14 @@
  ],
  "universe": 19,
  "raw_events": 0,
- "unique": 0,
+ "unique": 18,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 18,
  "targeted": {
   "chunks": [
    [
     0,
-    19
+    18
    ]
   ],
   "sample": {
@@ -22,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CNXC-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DRH-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6251889', 'primaryIds': ['0066ZC-E', 'DRH-US'], 'allIds': ['0066ZC-E', 'DRH-US'], 'reportId': '2710905', 'eventId': '1202372724', 'eventDate': '2022-11-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: DiamondRock Hospitality Co.(DRH-US), Q3 2022 Earnings Call, 4-November-2022 9:00 AM ET', 'storyDateTime': '2022-11-04T15:50:14Z', 'uploadDateTime': '2022-11-05T03:57:29Z', 'eventType': 'Earnings', 'categories': ['IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_"
   },
-  "empty_doc_rows": 16,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7255733', 'primaryIds': ['0LCVZ7-E', 'CRNC-US'], 'allIds': ['0LCVZ7-E', 'CRNC-US'], 'reportId': '2749927', 'eventId': '1202469947', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cerence, Inc.(CRNC-US), Raymond James Technology Investors Conference, 6-December-2022 9:00 AM ET', 'storyDateTime': '2022-12-06T09:00:00Z', 'uploadDateTime': '2024-04-20T03:59:13Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:COMPTC', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcri",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6251889', 'primaryIds': ['0066ZC-E', 'DRH-US'], 'allIds': ['0066ZC-E', 'DRH-US'], 'reportId': '2710905', 'eventId': '1202372724', 'eventDate': '2022-11-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: DiamondRock Hospitality Co.(DRH-US), Q3 2022 Earnings Call, 4-November-2022 9:00 AM ET', 'storyDateTime': '2022-11-04T15:50:14Z', 'uploadDateTime': '2022-11-05T03:57:29Z', 'eventType': 'Earnings', 'categories': ['IN:RLEST', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA'], 'transcriptsUrl': 'https://api.fac",
+  "empty_doc_rows": 1,
   "cusip": {
-   "asked": 19,
-   "found": 0
+   "asked": 2,
+   "found": 1
   }
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 18,
  "no_transcript": 0,
- "scored": 0
+ "scored": 18
 }
