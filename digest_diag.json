@@ -1,20 +1,40 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-10T00:00:00Z",
-  "2026-12-22T23:59:59Z"
+  "2022-10-01T00:00:00Z",
+  "2022-12-31T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 22,
  "raw_events": 0,
- "unique": 24,
+ "unique": 21,
  "transcripts_probe": "200",
- "fallback_events": 24,
- "targeted": {},
+ "fallback_events": 21,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    22
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DVN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6241261', 'primaryIds': ['000HJ2-E', 'DVN-US'], 'allIds': ['000HJ2-E', 'DVN-US'], 'reportId': '2721893', 'eventId': '1202392877', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Devon Energy Corp.(DVN-US), Q3 2022 Earnings Call, 2-November-2022 11:00 AM ET', 'storyDateTime': '2022-11-02T14:18:15Z', 'uploadDateTime': '2022-11-02T15:42:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_G"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6241261', 'primaryIds': ['000HJ2-E', 'DVN-US'], 'allIds': ['000HJ2-E', 'DVN-US'], 'reportId': '2721893', 'eventId': '1202392877', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Devon Energy Corp.(DVN-US), Q3 2022 Earnings Call, 2-November-2022 11:00 AM ET', 'storyDateTime': '2022-11-02T14:18:15Z', 'uploadDateTime': '2022-11-02T15:42:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v",
+  "cusip": {
+   "asked": 1,
+   "found": 0
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 24,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 21,
  "no_transcript": 0,
- "scored": 0
+ "scored": 21
 }
