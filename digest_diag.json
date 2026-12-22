@@ -4,37 +4,25 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 22,
+ "universe": 1,
  "raw_events": 0,
- "unique": 21,
- "transcripts_probe": "200",
- "fallback_events": 21,
+ "unique": 0,
+ "transcripts_probe": "403",
+ "fallback_events": 0,
  "targeted": {
-  "chunks": [
-   [
-    0,
-    22
-   ]
-  ],
-  "sample": {
-   "keys": [
-    "documents",
-    "requestId",
-    "transcriptResponseType"
-   ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DVN-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6241261', 'primaryIds': ['000HJ2-E', 'DVN-US'], 'allIds': ['000HJ2-E', 'DVN-US'], 'reportId': '2721893', 'eventId': '1202392877', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Devon Energy Corp.(DVN-US), Q3 2022 Earnings Call, 2-November-2022 11:00 AM ET', 'storyDateTime': '2022-11-02T14:18:15Z', 'uploadDateTime': '2022-11-02T15:42:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_G"
-  },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6241261', 'primaryIds': ['000HJ2-E', 'DVN-US'], 'allIds': ['000HJ2-E', 'DVN-US'], 'reportId': '2721893', 'eventId': '1202392877', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Devon Energy Corp.(DVN-US), Q3 2022 Earnings Call, 2-November-2022 11:00 AM ET', 'storyDateTime': '2022-11-02T14:18:15Z', 'uploadDateTime': '2022-11-02T15:42:16Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v",
   "cusip": {
    "asked": 1,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x1",
+  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
+  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
  ],
  "already_scored": 0,
- "to_process": 21,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 21
+ "scored": 0
 }
