@@ -4,20 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 104,
+ "universe": 19,
  "raw_events": 0,
- "unique": 85,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 85,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    50
+    19
    ]
   ],
   "sample": {
@@ -26,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CONNQ-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6307454', 'primaryIds': ['004ZW9-E', 'CONN-US'], 'allIds': ['004ZW9-E', 'CONN-US'], 'reportId': '2753307', 'eventId': '1202480171', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: Conn's, Inc.(CONN-US), Q3 2023 Earnings Call, 6-December-2022 11:00 AM ET\", 'storyDateTime': '2022-12-06T14:06:08Z', 'uploadDateTime': '2022-12-06T15:13:18Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CNXC-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6307454', 'primaryIds': ['004ZW9-E', 'CONN-US'], 'allIds': ['004ZW9-E', 'CONN-US'], 'reportId': '2753307', 'eventId': '1202480171', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: Conn's, Inc.(CONN-US), Q3 2023 Earnings Call, 6-December-2022 11:00 AM ET\", 'storyDateTime': '2022-12-06T14:06:08Z', 'uploadDateTime': '2022-12-06T15:13:18Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.fa",
   "empty_doc_rows": 16,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7255733', 'primaryIds': ['0LCVZ7-E', 'CRNC-US'], 'allIds': ['0LCVZ7-E', 'CRNC-US'], 'reportId': '2749927', 'eventId': '1202469947', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Cerence, Inc.(CRNC-US), Raymond James Technology Investors Conference, 6-December-2022 9:00 AM ET', 'storyDateTime': '2022-12-06T09:00:00Z', 'uploadDateTime': '2024-04-20T03:59:13Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:COMPTC', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcri",
   "cusip": {
    "asked": 19,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 85,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 85
+ "scored": 0
 }
