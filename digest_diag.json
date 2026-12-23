@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 23,
+ "universe": 3,
  "raw_events": 0,
- "unique": 20,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 20,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    23
+    3
    ]
   ],
   "sample": {
@@ -22,9 +22,8 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GBX-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6289037', 'primaryIds': ['0018PM-E', 'GBX-US'], 'allIds': ['0018PM-E', 'GBX-US'], 'reportId': '2746490', 'eventId': '1202456155', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Greenbrier Cos., Inc.(GBX-US), Stephens Investment Conference, 16-November-2022 9:00 AM ET', 'storyDateTime': '2022-11-16T10:26:10Z', 'uploadDateTime': '2022-11-23T03:49:50Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST', 'RN:AM', 'RN:NA', 'SB:EV"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FIZZ-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6289037', 'primaryIds': ['0018PM-E', 'GBX-US'], 'allIds': ['0018PM-E', 'GBX-US'], 'reportId': '2746490', 'eventId': '1202456155', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Greenbrier Cos., Inc.(GBX-US), Stephens Investment Conference, 16-November-2022 9:00 AM ET', 'storyDateTime': '2022-11-16T10:26:10Z', 'uploadDateTime': '2022-11-23T03:49:50Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report",
   "empty_doc_rows": 3,
   "cusip": {
    "asked": 3,
@@ -35,7 +34,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 20,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 20
+ "scored": 0
 }
