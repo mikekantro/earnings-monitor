@@ -4,25 +4,38 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 6,
+ "universe": 24,
  "raw_events": 0,
- "unique": 0,
- "transcripts_probe": "403",
- "fallback_events": 0,
+ "unique": 22,
+ "transcripts_probe": "200",
+ "fallback_events": 22,
  "targeted": {
+  "chunks": [
+   [
+    0,
+    26
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FIX-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6229164', 'primaryIds': ['001MJV-E', 'FIX-US'], 'allIds': ['001MJV-E', 'FIX-US'], 'reportId': '2735606', 'eventId': '1202429651', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Comfort Systems USA, Inc.(FIX-US), Q3 2022 Earnings Call, 27-October-2022 11:30 AM ET', 'storyDateTime': '2022-10-27T15:54:15Z', 'uploadDateTime': '2022-10-28T04:22:53Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST', 'RN:AM', 'RN:NA', '"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6229164', 'primaryIds': ['001MJV-E', 'FIX-US'], 'allIds': ['001MJV-E', 'FIX-US'], 'reportId': '2735606', 'eventId': '1202429651', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Comfort Systems USA, Inc.(FIX-US), Q3 2022 Earnings Call, 27-October-2022 11:30 AM ET', 'storyDateTime': '2022-10-27T15:54:15Z', 'uploadDateTime': '2022-10-28T04:22:53Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.fact",
+  "empty_doc_rows": 2,
   "cusip": {
-   "asked": 6,
-   "found": 0
+   "asked": 3,
+   "found": 1
   }
  },
  "errors": [
-  "calendar 403 x1",
-  "fallback offset 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "targeted chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts",
-  "cusip chunk 0: HTTPError: 403 Client Error: Forbidden for url: https://api.factset.com/content/events/v2/transcripts"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 22,
  "no_transcript": 0,
- "scored": 0
+ "scored": 22
 }
