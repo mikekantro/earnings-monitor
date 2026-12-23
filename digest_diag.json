@@ -4,20 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 83,
+ "universe": 5,
  "raw_events": 0,
- "unique": 79,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 79,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    52
-   ],
-   [
-    50,
-    30
+    5
    ]
   ],
   "sample": {
@@ -26,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HCA-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6286775', 'primaryIds': ['0B6B0X-E', 'HCA-US'], 'allIds': ['0B6B0X-E', 'HCA-US'], 'reportId': '2741763', 'eventId': '1202444275', 'eventDate': '2022-11-17', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: HCA Healthcare, Inc.(HCA-US), Stephens Investment Conference, 17-November-2022 3:00 PM ET', 'storyDateTime': '2022-11-21T05:48:10Z', 'uploadDateTime': '2022-11-22T03:43:48Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GFF-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6286775', 'primaryIds': ['0B6B0X-E', 'HCA-US'], 'allIds': ['0B6B0X-E', 'HCA-US'], 'reportId': '2741763', 'eventId': '1202444275', 'eventDate': '2022-11-17', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: HCA Healthcare, Inc.(HCA-US), Stephens Investment Conference, 17-November-2022 3:00 PM ET', 'storyDateTime': '2022-11-21T05:48:10Z', 'uploadDateTime': '2022-11-22T03:43:48Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=f",
   "empty_doc_rows": 4,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6319713', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2741072', 'eventId': '1202443039', 'eventDate': '2022-12-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Investor Day, 13-December-2022 1:00 PM ET', 'storyDateTime': '2022-12-13T13:00:00Z', 'uploadDateTime': '2022-12-15T13:06:15Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key",
   "cusip": {
-   "asked": 6,
-   "found": 2
+   "asked": 5,
+   "found": 0
   }
  },
  "errors": [
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 79,
- "no_transcript": 1,
- "scored": 78
+ "to_process": 0,
+ "no_transcript": 0,
+ "scored": 0
 }
