@@ -1,23 +1,19 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-09-15T00:00:00Z",
-  "2026-12-23T23:59:59Z"
+  "2022-10-01T00:00:00Z",
+  "2022-12-31T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 5,
  "raw_events": 0,
- "unique": 39,
+ "unique": 5,
  "transcripts_probe": "200",
- "fallback_events": 39,
+ "fallback_events": 5,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    39
+    5
    ]
   ],
   "sample": {
@@ -26,20 +22,19 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ED-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8854894', 'primaryIds': ['001TPD-E', 'ED-US'], 'allIds': ['001TPD-E', 'ED-US'], 'reportId': '3547532', 'eventId': '1204481573', 'eventDate': '2026-10-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET', 'storyDateTime': '2026-10-07T00:36:57Z', 'uploadDateTime': '2026-10-07T02:16:13Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:UTIL', 'RN"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HSII-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6220641', 'primaryIds': ['00253Q-E', 'HSII-US'], 'allIds': ['00253Q-E', 'HSII-US'], 'reportId': '2729999', 'eventId': '1202418201', 'eventDate': '2022-10-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heidrick & Struggles International, Inc.(HSII-US), Q3 2022 Earnings Call, 24-October-2022 5:00 PM ET', 'storyDateTime': '2022-10-24T21:50:11Z', 'uploadDateTime': '2022-10-26T07:53:26Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'RN:AM', 'RN:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8854894', 'primaryIds': ['001TPD-E', 'ED-US'], 'allIds': ['001TPD-E', 'ED-US'], 'reportId': '3547532', 'eventId': '1204481573', 'eventDate': '2026-10-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET', 'storyDateTime': '2026-10-07T00:36:57Z', 'uploadDateTime': '2026-10-07T02:16:13Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:UTIL', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA'], '",
-  "empty_doc_rows": 65,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6220641', 'primaryIds': ['00253Q-E', 'HSII-US'], 'allIds': ['00253Q-E', 'HSII-US'], 'reportId': '2729999', 'eventId': '1202418201', 'eventDate': '2022-10-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heidrick & Struggles International, Inc.(HSII-US), Q3 2022 Earnings Call, 24-October-2022 5:00 PM ET', 'storyDateTime': '2022-10-24T21:50:11Z', 'uploadDateTime': '2022-10-26T07:53:26Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api",
   "cusip": {
-   "asked": 87,
+   "asked": 0,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 39,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 5,
  "no_transcript": 0,
- "scored": 0
+ "scored": 5
 }
