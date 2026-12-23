@@ -1,19 +1,23 @@
 {
  "stage": "calendar",
  "window": [
-  "2022-10-01T00:00:00Z",
-  "2022-12-31T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-23T23:59:59Z"
  ],
- "universe": 5,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 0,
+ "unique": 39,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 39,
  "targeted": {
   "chunks": [
    [
     0,
-    5
+    50
+   ],
+   [
+    50,
+    39
    ]
   ],
   "sample": {
@@ -22,19 +26,19 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GFF-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ED-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8854894', 'primaryIds': ['001TPD-E', 'ED-US'], 'allIds': ['001TPD-E', 'ED-US'], 'reportId': '3547532', 'eventId': '1204481573', 'eventDate': '2026-10-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET', 'storyDateTime': '2026-10-07T00:36:57Z', 'uploadDateTime': '2026-10-07T02:16:13Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:UTIL', 'RN"
   },
-  "empty_doc_rows": 4,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6319713', 'primaryIds': ['000YPP-E', 'GHC-US'], 'allIds': ['000YPP-E', 'GHC-US'], 'reportId': '2741072', 'eventId': '1202443039', 'eventDate': '2022-12-13', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Graham Holdings Co.(GHC-US), Investor Day, 13-December-2022 1:00 PM ET', 'storyDateTime': '2022-12-13T13:00:00Z', 'uploadDateTime': '2022-12-15T13:06:15Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8854894', 'primaryIds': ['001TPD-E', 'ED-US'], 'allIds': ['001TPD-E', 'ED-US'], 'reportId': '3547532', 'eventId': '1204481573', 'eventDate': '2026-10-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Consolidated Edison, Inc.(ED-US), Business Update Call, 6-October-2026 8:30 AM ET', 'storyDateTime': '2026-10-07T00:36:57Z', 'uploadDateTime': '2026-10-07T02:16:13Z', 'eventType': 'SpecialSituation', 'categories': ['LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:UTIL', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA'], '",
+  "empty_doc_rows": 65,
   "cusip": {
-   "asked": 5,
+   "asked": 87,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
+ "already_scored": 39,
  "to_process": 0,
  "no_transcript": 0,
  "scored": 0
