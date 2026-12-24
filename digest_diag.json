@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 5,
+ "universe": 22,
  "raw_events": 0,
- "unique": 5,
+ "unique": 18,
  "transcripts_probe": "200",
- "fallback_events": 5,
+ "fallback_events": 18,
  "targeted": {
   "chunks": [
    [
     0,
-    5
+    22
    ]
   ],
   "sample": {
@@ -22,11 +22,12 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HSII-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6220641', 'primaryIds': ['00253Q-E', 'HSII-US'], 'allIds': ['00253Q-E', 'HSII-US'], 'reportId': '2729999', 'eventId': '1202418201', 'eventDate': '2022-10-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heidrick & Struggles International, Inc.(HSII-US), Q3 2022 Earnings Call, 24-October-2022 5:00 PM ET', 'storyDateTime': '2022-10-24T21:50:11Z', 'uploadDateTime': '2022-10-26T07:53:26Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'RN:AM', 'RN:"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HST-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6248213', 'primaryIds': ['06FMKM-E', 'HST-US'], 'allIds': ['06FMKM-E', 'HST-US'], 'reportId': '2710899', 'eventId': '1202372718', 'eventDate': '2022-11-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Host Hotels & Resorts, Inc.(HST-US), Q3 2022 Earnings Call, 3-November-2022 10:00 AM ET', 'storyDateTime': '2022-11-03T16:18:11Z', 'uploadDateTime': '2022-11-04T04:27:59Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA',"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6220641', 'primaryIds': ['00253Q-E', 'HSII-US'], 'allIds': ['00253Q-E', 'HSII-US'], 'reportId': '2729999', 'eventId': '1202418201', 'eventDate': '2022-10-24', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heidrick & Struggles International, Inc.(HSII-US), Q3 2022 Earnings Call, 24-October-2022 5:00 PM ET', 'storyDateTime': '2022-10-24T21:50:11Z', 'uploadDateTime': '2022-10-26T07:53:26Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6248213', 'primaryIds': ['06FMKM-E', 'HST-US'], 'allIds': ['06FMKM-E', 'HST-US'], 'reportId': '2710899', 'eventId': '1202372718', 'eventDate': '2022-11-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Host Hotels & Resorts, Inc.(HST-US), Q3 2022 Earnings Call, 3-November-2022 10:00 AM ET', 'storyDateTime': '2022-11-03T16:18:11Z', 'uploadDateTime': '2022-11-04T04:27:59Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.fa",
+  "empty_doc_rows": 3,
   "cusip": {
-   "asked": 0,
+   "asked": 4,
    "found": 0
   }
  },
@@ -34,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 5,
+ "to_process": 18,
  "no_transcript": 0,
- "scored": 5
+ "scored": 18
 }
