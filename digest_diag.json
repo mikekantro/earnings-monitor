@@ -4,20 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 88,
+ "universe": 13,
  "raw_events": 0,
- "unique": 75,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 75,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    35
+    13
    ]
   ],
   "sample": {
@@ -26,10 +22,10 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IAA-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6512972', 'primaryIds': ['0JQ4B6-E', 'IAA-US'], 'allIds': ['0JQ4B6-E', 'IAA-US'], 'reportId': '2744320', 'eventId': '1202420488', 'eventDate': '2022-11-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: IAA, Inc.(IAA-US), Acquisition of IAA, Inc by Ritchie Bros. Auctioneers, Inc.Call - RBA Q3 Earnings, 7-November-2022 8:00 AM ET', 'storyDateTime': '2022-11-07T11:46:15Z', 'uploadDateTime': '2023-03-27T08:47:27Z', 'eventType': 'SpecialSituation', 'categories': ['RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EV"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IRBTQ-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6512972', 'primaryIds': ['0JQ4B6-E', 'IAA-US'], 'allIds': ['0JQ4B6-E', 'IAA-US'], 'reportId': '2744320', 'eventId': '1202420488', 'eventDate': '2022-11-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: IAA, Inc.(IAA-US), Acquisition of IAA, Inc by Ritchie Bros. Auctioneers, Inc.Call - RBA Q3 Earnings, 7-November-2022 8:00 AM ET', 'storyDateTime': '2022-11-07T11:46:15Z', 'uploadDateTime': '2023-03-27T08:47:27Z', 'eventType': 'SpecialSituation', 'categories': ['RN:AM', 'RN:NA', 'IN:RETAIL', 'CN:US', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'LN:EN', 'SB:CA_MNA_GEN',",
   "empty_doc_rows": 10,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7377880', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2750948', 'eventId': '1202472874', 'eventDate': '2022-11-29', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Piper Sandler Healthcare Conference, 29-November-2022 4:30 PM ET', 'storyDateTime': '2022-11-29T16:30:00Z', 'uploadDateTime': '2024-06-26T11:27:33Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcr",
   "cusip": {
    "asked": 13,
    "found": 0
@@ -39,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 75,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 75
+ "scored": 0
 }
