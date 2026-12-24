@@ -1,20 +1,41 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-12T00:00:00Z",
-  "2026-12-24T23:59:59Z"
+  "2022-10-01T00:00:00Z",
+  "2022-12-31T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 24,
  "raw_events": 0,
- "unique": 21,
+ "unique": 19,
  "transcripts_probe": "200",
- "fallback_events": 21,
- "targeted": {},
+ "fallback_events": 19,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    24
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'INGR-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '7255249', 'primaryIds': ['001T4T-E', 'INGR-US'], 'allIds': ['001T4T-E', 'INGR-US'], 'reportId': '2783414', 'eventId': '1202551684', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ingredion, Inc.(INGR-US), BMO Growth & ESG Conference, 6-December-2022 8:00 AM ET', 'storyDateTime': '2022-12-06T08:00:00Z', 'uploadDateTime': '2024-04-20T03:41:45Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:FDTOB'"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7255249', 'primaryIds': ['001T4T-E', 'INGR-US'], 'allIds': ['001T4T-E', 'INGR-US'], 'reportId': '2783414', 'eventId': '1202551684', 'eventDate': '2022-12-06', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Ingredion, Inc.(INGR-US), BMO Growth & ESG Conference, 6-December-2022 8:00 AM ET', 'storyDateTime': '2022-12-06T08:00:00Z', 'uploadDateTime': '2024-04-20T03:41:45Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:FDTOB', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&k",
+  "empty_doc_rows": 4,
+  "cusip": {
+   "asked": 5,
+   "found": 0
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
- "already_scored": 21,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 19,
  "no_transcript": 0,
- "scored": 0
+ "scored": 19
 }
