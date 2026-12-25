@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 2,
+ "universe": 20,
  "raw_events": 0,
- "unique": 0,
+ "unique": 19,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 19,
  "targeted": {
   "chunks": [
    [
     0,
-    2
+    19
    ]
   ],
   "sample": {
@@ -22,12 +22,12 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LESLQ-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6305437', 'primaryIds': ['0MY33Y-E', 'LESL-US'], 'allIds': ['0MY33Y-E', 'LESL-US'], 'reportId': '2749487', 'eventId': '1202468570', 'eventDate': '2022-11-30', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: Leslie's, Inc.(LESL-US), Investor Day, 30-November-2022 10:00 AM ET\", 'storyDateTime': '2022-12-05T07:04:07Z', 'uploadDateTime': '2022-12-06T03:36:06Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RETAIL', 'RN:AM', 'RN:NA', 'SB:AN_GEN', "
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LNTH-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6293602', 'primaryIds': ['0CJ670-E', 'LNTH-US'], 'allIds': ['0CJ670-E', 'LNTH-US'], 'reportId': '2746233', 'eventId': '1202455366', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), Jefferies London Healthcare Conference, 16-November-2022 3:00 AM ET', 'storyDateTime': '2022-11-16T07:44:11Z', 'uploadDateTime': '2022-11-26T03:32:45Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', "
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6305437', 'primaryIds': ['0MY33Y-E', 'LESL-US'], 'allIds': ['0MY33Y-E', 'LESL-US'], 'reportId': '2749487', 'eventId': '1202468570', 'eventDate': '2022-11-30', 'transcriptType': 'Corrected', 'headline': \"CORRECTED TRANSCRIPT: Leslie's, Inc.(LESL-US), Investor Day, 30-November-2022 10:00 AM ET\", 'storyDateTime': '2022-12-05T07:04:07Z', 'uploadDateTime': '2022-12-06T03:36:06Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'CN:US', 'IN:RETAIL', 'RN:AM', 'RN:NA', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/tra",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6293602', 'primaryIds': ['0CJ670-E', 'LNTH-US'], 'allIds': ['0CJ670-E', 'LNTH-US'], 'reportId': '2746233', 'eventId': '1202455366', 'eventDate': '2022-11-16', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Lantheus Holdings, Inc.(LNTH-US), Jefferies London Healthcare Conference, 16-November-2022 3:00 AM ET', 'storyDateTime': '2022-11-16T07:44:11Z', 'uploadDateTime': '2022-11-26T03:32:45Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/transc",
   "empty_doc_rows": 1,
   "cusip": {
-   "asked": 2,
+   "asked": 1,
    "found": 0
   }
  },
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 19,
  "no_transcript": 0,
- "scored": 0
+ "scored": 19
 }
