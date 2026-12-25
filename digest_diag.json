@@ -6,14 +6,14 @@
  ],
  "universe": 13,
  "raw_events": 0,
- "unique": 0,
+ "unique": 11,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 11,
  "targeted": {
   "chunks": [
    [
     0,
-    13
+    12
    ]
   ],
   "sample": {
@@ -22,12 +22,12 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'IRBTQ-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LH-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6276335', 'primaryIds': ['0ZJTCR-E', 'LH-US'], 'allIds': ['0ZJTCR-E', 'LH-US'], 'reportId': '2741021', 'eventId': '1202442201', 'eventDate': '2022-11-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Laboratory Corp. of America Holdings(LH-US), Credit Suisse Healthcare Conference, 8-November-2022 4:25 PM ET', 'storyDateTime': '2022-11-09T19:36:13Z', 'uploadDateTime': '2022-11-15T13:15:52Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM'"
   },
-  "empty_doc_rows": 10,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '7377880', 'primaryIds': ['0M794G-E', 'ITOS-US'], 'allIds': ['0M794G-E', 'ITOS-US'], 'reportId': '2750948', 'eventId': '1202472874', 'eventDate': '2022-11-29', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: iTeos Therapeutics, Inc.(ITOS-US), Piper Sandler Healthcare Conference, 29-November-2022 4:30 PM ET', 'storyDateTime': '2022-11-29T16:30:00Z', 'uploadDateTime': '2024-06-26T11:27:33Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BIOTEC', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/transcr",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6276335', 'primaryIds': ['0ZJTCR-E', 'LH-US'], 'allIds': ['0ZJTCR-E', 'LH-US'], 'reportId': '2741021', 'eventId': '1202442201', 'eventDate': '2022-11-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Laboratory Corp. of America Holdings(LH-US), Credit Suisse Healthcare Conference, 8-November-2022 4:25 PM ET', 'storyDateTime': '2022-11-09T19:36:13Z', 'uploadDateTime': '2022-11-15T13:15:52Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/tra",
+  "empty_doc_rows": 1,
   "cusip": {
-   "asked": 13,
+   "asked": 2,
    "found": 0
   }
  },
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 11,
  "no_transcript": 0,
- "scored": 0
+ "scored": 11
 }
