@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 34,
+ "universe": 33,
  "raw_events": 0,
- "unique": 1,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 1,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    34
+    33
    ]
   ],
   "sample": {
@@ -22,10 +22,10 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SW-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6242944', 'primaryIds': ['0YPSJF-E', 'SK3-IE'], 'allIds': ['0YPSJF-E', 'SK3-IE'], 'reportId': '2730490', 'eventId': '1202419335', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Smurfit Kappa Group Plc(SK3-IE), Q3 2022 Sales and Revenue Call - Trading Update, 2-November-2022 4:00 AM ET', 'storyDateTime': '2022-11-02T09:22:16Z', 'uploadDateTime': '2022-11-03T03:53:22Z', 'eventType': 'SalesRevenue', 'categories': ['DT:EVTS', 'DT:EV_GEN', 'DT:FILNS_TS_TR', 'DT:S&R', 'CN:IE', 'RN:EU', 'RN:WE', 'SB:EVTS', 'SB:EV_GE"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NPK-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6242944', 'primaryIds': ['0YPSJF-E', 'SK3-IE'], 'allIds': ['0YPSJF-E', 'SK3-IE'], 'reportId': '2730490', 'eventId': '1202419335', 'eventDate': '2022-11-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Smurfit Kappa Group Plc(SK3-IE), Q3 2022 Sales and Revenue Call - Trading Update, 2-November-2022 4:00 AM ET', 'storyDateTime': '2022-11-02T09:22:16Z', 'uploadDateTime': '2022-11-03T03:53:22Z', 'eventType': 'SalesRevenue', 'categories': ['DT:EVTS', 'DT:EV_GEN', 'DT:FILNS_TS_TR', 'DT:S&R', 'CN:IE', 'RN:EU', 'RN:WE', 'SB:EVTS', 'SB:EV_GEN', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=fe",
   "empty_doc_rows": 22,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6395479', 'primaryIds': ['0GRJYQ-E', 'VIR-US'], 'allIds': ['0GRJYQ-E', 'VIR-US'], 'reportId': '2730264', 'eventId': '1202418674', 'eventDate': '2022-10-18', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Vir Biotechnology, Inc.(VIR-US), H.C. Wainwright Hepatitis B Virus (HBV) Conference, 18-October-2022 1:30 PM ET', 'storyDateTime': '2022-10-18T13:30:00Z', 'uploadDateTime': '2023-02-04T04:08:59Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:BIOTEC', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.",
   "cusip": {
    "asked": 33,
    "found": 0
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 1,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 1
+ "scored": 0
 }
