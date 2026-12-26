@@ -4,16 +4,24 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 7,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 113,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 113,
  "targeted": {
   "chunks": [
    [
     0,
-    7
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    14
    ]
   ],
   "sample": {
@@ -22,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MCY-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NDAQ-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6392603', 'primaryIds': ['06S1MZ-E', 'NDAQ-US'], 'allIds': ['06S1MZ-E', 'NDAQ-US'], 'reportId': '2763938', 'eventId': '1202507663', 'eventDate': '2022-11-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nasdaq, Inc.(NDAQ-US), Naventus Technology Summit, 30-November-2022', 'storyDateTime': '2022-11-30T00:00:00Z', 'uploadDateTime': '2023-02-03T04:09:09Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'I"
   },
-  "empty_doc_rows": 6,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6387496', 'primaryIds': ['000Q0W-E', 'MSEX-US'], 'allIds': ['000Q0W-E', 'MSEX-US'], 'reportId': '2755391', 'eventId': '1202486214', 'eventDate': '2022-12-06', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Middlesex Water Co.(MSEX-US), Bank of America Securities Virtual Water Conference, 6-December-2022 2:15 PM ET', 'storyDateTime': '2022-12-06T14:15:00Z', 'uploadDateTime': '2023-02-01T15:54:13Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:UTIL'], 'transcriptsUrl': 'https://api.factset.com/v2/transcript",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6392603', 'primaryIds': ['06S1MZ-E', 'NDAQ-US'], 'allIds': ['06S1MZ-E', 'NDAQ-US'], 'reportId': '2763938', 'eventId': '1202507663', 'eventDate': '2022-11-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nasdaq, Inc.(NDAQ-US), Naventus Technology Summit, 30-November-2022', 'storyDateTime': '2022-11-30T00:00:00Z', 'uploadDateTime': '2023-02-03T04:09:09Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key",
+  "empty_doc_rows": 5,
   "cusip": {
-   "asked": 7,
-   "found": 0
+   "asked": 9,
+   "found": 2
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 113,
  "no_transcript": 0,
- "scored": 0
+ "scored": 90
 }
