@@ -21233,6 +21233,22 @@
       "ticker": "VC",
       "name": "Visteon Corp.",
       "date": "2026-12-26"
+    },
+    {
+      "new_orders": 72,
+      "output": 68,
+      "employment": 52,
+      "prices": 74,
+      "supply_chains": 45,
+      "demand_breadth": 58,
+      "composite": 65,
+      "sector": "Financials",
+      "confidence": 3,
+      "key_signal": "Commercial lines pricing power remains exceptionally strong with record 10.2% renewal premium change while rising interest rates provide a structural NII tailwind, but personal lines auto and homeowners loss severity driven by goods-price inflation signals a broad macro warning for P&C insurers industry-wide.",
+      "composite_model": 67,
+      "ticker": "TRV",
+      "name": "The Travelers Cos., Inc.",
+      "date": "2026-12-26"
     }
   ]
 }
