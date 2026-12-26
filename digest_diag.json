@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 108,
+ "unique": 103,
  "transcripts_probe": "200",
- "fallback_events": 108,
+ "fallback_events": 103,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    19
+    18
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'OII-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6231401', 'primaryIds': ['000SSJ-E', 'OII-US'], 'allIds': ['000SSJ-E', 'OII-US'], 'reportId': '2724622', 'eventId': '1202399071', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Oceaneering International, Inc.(OII-US), Q3 2022 Earnings Call, 27-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-27T15:40:13Z', 'uploadDateTime': '2022-10-28T15:04:40Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PFS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6232295', 'primaryIds': ['0041GC-E', 'PFS-US'], 'allIds': ['0041GC-E', 'PFS-US'], 'reportId': '2726227', 'eventId': '1202403700', 'eventDate': '2022-10-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Provident Financial Services, Inc.(PFS-US), Q3 2022 Earnings Call, 28-October-2022 10:00 AM ET', 'storyDateTime': '2022-10-28T17:10:07Z', 'uploadDateTime': '2022-10-29T04:14:14Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVT"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6231401', 'primaryIds': ['000SSJ-E', 'OII-US'], 'allIds': ['000SSJ-E', 'OII-US'], 'reportId': '2724622', 'eventId': '1202399071', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Oceaneering International, Inc.(OII-US), Q3 2022 Earnings Call, 27-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-27T15:40:13Z', 'uploadDateTime': '2022-10-28T15:04:40Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.",
-  "empty_doc_rows": 7,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6232295', 'primaryIds': ['0041GC-E', 'PFS-US'], 'allIds': ['0041GC-E', 'PFS-US'], 'reportId': '2726227', 'eventId': '1202403700', 'eventDate': '2022-10-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Provident Financial Services, Inc.(PFS-US), Q3 2022 Earnings Call, 28-October-2022 10:00 AM ET', 'storyDateTime': '2022-10-28T17:10:07Z', 'uploadDateTime': '2022-10-29T04:14:14Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:BANKS', 'CN:US'], 'transcriptsUrl': 'https:/",
+  "empty_doc_rows": 10,
   "cusip": {
-   "asked": 13,
-   "found": 1
+   "asked": 19,
+   "found": 2
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 108,
+ "to_process": 103,
  "no_transcript": 0,
- "scored": 89
+ "scored": 88
 }
