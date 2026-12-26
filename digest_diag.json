@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 113,
+ "unique": 108,
  "transcripts_probe": "200",
- "fallback_events": 113,
+ "fallback_events": 108,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    14
+    19
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NDAQ-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6392603', 'primaryIds': ['06S1MZ-E', 'NDAQ-US'], 'allIds': ['06S1MZ-E', 'NDAQ-US'], 'reportId': '2763938', 'eventId': '1202507663', 'eventDate': '2022-11-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nasdaq, Inc.(NDAQ-US), Naventus Technology Summit, 30-November-2022', 'storyDateTime': '2022-11-30T00:00:00Z', 'uploadDateTime': '2023-02-03T04:09:09Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'I"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'OII-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6231401', 'primaryIds': ['000SSJ-E', 'OII-US'], 'allIds': ['000SSJ-E', 'OII-US'], 'reportId': '2724622', 'eventId': '1202399071', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Oceaneering International, Inc.(OII-US), Q3 2022 Earnings Call, 27-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-27T15:40:13Z', 'uploadDateTime': '2022-10-28T15:04:40Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6392603', 'primaryIds': ['06S1MZ-E', 'NDAQ-US'], 'allIds': ['06S1MZ-E', 'NDAQ-US'], 'reportId': '2763938', 'eventId': '1202507663', 'eventDate': '2022-11-29', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Nasdaq, Inc.(NDAQ-US), Naventus Technology Summit, 30-November-2022', 'storyDateTime': '2022-11-30T00:00:00Z', 'uploadDateTime': '2023-02-03T04:09:09Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?report=feed&key",
-  "empty_doc_rows": 5,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6231401', 'primaryIds': ['000SSJ-E', 'OII-US'], 'allIds': ['000SSJ-E', 'OII-US'], 'reportId': '2724622', 'eventId': '1202399071', 'eventDate': '2022-10-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Oceaneering International, Inc.(OII-US), Q3 2022 Earnings Call, 27-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-27T15:40:13Z', 'uploadDateTime': '2022-10-28T15:04:40Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.",
+  "empty_doc_rows": 7,
   "cusip": {
-   "asked": 9,
-   "found": 2
+   "asked": 13,
+   "found": 1
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 113,
+ "to_process": 108,
  "no_transcript": 0,
- "scored": 90
+ "scored": 89
 }
