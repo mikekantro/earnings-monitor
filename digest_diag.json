@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 98,
+ "unique": 89,
  "transcripts_probe": "200",
- "fallback_events": 98,
+ "fallback_events": 89,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    20
+    19
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PRGS-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'TILE-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6257198', 'primaryIds': ['000N0V-E', 'TILE-US'], 'allIds': ['000N0V-E', 'TILE-US'], 'reportId': '2727862', 'eventId': '1202407554', 'eventDate': '2022-11-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Interface, Inc.(TILE-US), Q3 2022 Earnings Call, 4-November-2022 8:00 AM ET', 'storyDateTime': '2022-11-04T16:16:16Z', 'uploadDateTime': '2022-11-08T10:12:51Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', "
   },
-  "empty_doc_rows": 14,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6316533', 'primaryIds': ['000VK6-E', 'ROG-US'], 'allIds': ['000VK6-E', 'ROG-US'], 'reportId': '2752939', 'eventId': '1202478815', 'eventDate': '2022-12-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Rogers Corp.(ROG-US), Business Update Call, 8-December-2022 4:30 PM ET', 'storyDateTime': '2022-12-12T14:34:11Z', 'uploadDateTime': '2022-12-13T22:25:26Z', 'eventType': 'SpecialSituation', 'categories': ['RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA', 'LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MANDA', 'CN:US', 'IN:CHEMS'], 'transcri",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6257198', 'primaryIds': ['000N0V-E', 'TILE-US'], 'allIds': ['000N0V-E', 'TILE-US'], 'reportId': '2727862', 'eventId': '1202407554', 'eventDate': '2022-11-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Interface, Inc.(TILE-US), Q3 2022 Earnings Call, 4-November-2022 8:00 AM ET', 'storyDateTime': '2022-11-04T16:16:16Z', 'uploadDateTime': '2022-11-08T10:12:51Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:CONST'], 'transcriptsUrl': 'https://api.factset.com/",
+  "empty_doc_rows": 22,
   "cusip": {
-   "asked": 25,
-   "found": 3
+   "asked": 35,
+   "found": 4
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 98,
- "no_transcript": 0,
+ "to_process": 89,
+ "no_transcript": 1,
  "scored": 88
 }
