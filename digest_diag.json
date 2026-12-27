@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 112,
+ "unique": 104,
  "transcripts_probe": "200",
- "fallback_events": 112,
+ "fallback_events": 104,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    19
+    16
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'C-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6158191', 'primaryIds': ['0027L0-E', 'C-US'], 'allIds': ['0027L0-E', 'C-US'], 'reportId': '2711867', 'eventId': '1202374717', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Citigroup, Inc.(C-US), Barclays Global Financial Services Conference, 13-September-2022 2:45 PM ET', 'storyDateTime': '2022-09-13T21:24:07Z', 'uploadDateTime': '2022-09-14T13:08:41Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FNLSVC', 'IN:SECS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS',"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CNP-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6078598', 'primaryIds': ['003DJY-E', 'CNP-US'], 'allIds': ['003DJY-E', 'CNP-US'], 'reportId': '2683384', 'eventId': '1202284448', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: CenterPoint Energy, Inc.(CNP-US), Q2 2022 Earnings Call, 2-August-2022 8:00 AM ET', 'storyDateTime': '2022-08-02T12:32:25Z', 'uploadDateTime': '2022-08-02T21:56:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6158191', 'primaryIds': ['0027L0-E', 'C-US'], 'allIds': ['0027L0-E', 'C-US'], 'reportId': '2711867', 'eventId': '1202374717', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Citigroup, Inc.(C-US), Barclays Global Financial Services Conference, 13-September-2022 2:45 PM ET', 'storyDateTime': '2022-09-13T21:24:07Z', 'uploadDateTime': '2022-09-14T13:08:41Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FNLSVC', 'IN:SECS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/tr",
-  "empty_doc_rows": 9,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6078598', 'primaryIds': ['003DJY-E', 'CNP-US'], 'allIds': ['003DJY-E', 'CNP-US'], 'reportId': '2683384', 'eventId': '1202284448', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: CenterPoint Energy, Inc.(CNP-US), Q2 2022 Earnings Call, 2-August-2022 8:00 AM ET', 'storyDateTime': '2022-08-02T12:32:25Z', 'uploadDateTime': '2022-08-02T21:56:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:UTIL'], 'transcriptsUrl': 'https://api.factset.c",
+  "empty_doc_rows": 17,
   "cusip": {
-   "asked": 11,
-   "found": 3
+   "asked": 20,
+   "found": 4
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 112,
+ "to_process": 104,
  "no_transcript": 0,
  "scored": 91
 }
