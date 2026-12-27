@@ -4,11 +4,11 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 117,
  "raw_events": 0,
- "unique": 96,
+ "unique": 84,
  "transcripts_probe": "200",
- "fallback_events": 96,
+ "fallback_events": 84,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    14
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EOG-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6150421', 'primaryIds': ['002M9F-E', 'EOG-US'], 'allIds': ['002M9F-E', 'EOG-US'], 'reportId': '2711876', 'eventId': '1202374736', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EOG Resources, Inc.(EOG-US), Barclays CEO Energy-Power Conference, 8-September-2022 8:35 AM ET', 'storyDateTime': '2022-09-08T16:40:10Z', 'uploadDateTime': '2022-09-08T19:54:15Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', "
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'FSP-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6084110', 'primaryIds': ['0037L1-E', 'FSP-US'], 'allIds': ['0037L1-E', 'FSP-US'], 'reportId': '2692961', 'eventId': '1202311749', 'eventDate': '2022-08-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Franklin Street Properties Corp.(FSP-US), Q2 2022 Earnings Call, 3-August-2022 11:00 AM ET', 'storyDateTime': '2022-08-03T15:56:17Z', 'uploadDateTime': '2022-08-04T04:27:16Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6150421', 'primaryIds': ['002M9F-E', 'EOG-US'], 'allIds': ['002M9F-E', 'EOG-US'], 'reportId': '2711876', 'eventId': '1202374736', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EOG Resources, Inc.(EOG-US), Barclays CEO Energy-Power Conference, 8-September-2022 8:35 AM ET', 'storyDateTime': '2022-09-08T16:40:10Z', 'uploadDateTime': '2022-09-08T19:54:15Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?repo",
-  "empty_doc_rows": 23,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6084110', 'primaryIds': ['0037L1-E', 'FSP-US'], 'allIds': ['0037L1-E', 'FSP-US'], 'reportId': '2692961', 'eventId': '1202311749', 'eventDate': '2022-08-03', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Franklin Street Properties Corp.(FSP-US), Q2 2022 Earnings Call, 3-August-2022 11:00 AM ET', 'storyDateTime': '2022-08-03T15:56:17Z', 'uploadDateTime': '2022-08-04T04:27:16Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api",
+  "empty_doc_rows": 32,
   "cusip": {
-   "asked": 28,
-   "found": 4
+   "asked": 38,
+   "found": 5
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 96,
+ "to_process": 84,
  "no_transcript": 0,
- "scored": 88
+ "scored": 84
 }
