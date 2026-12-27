@@ -4,16 +4,16 @@
   "2022-10-01T00:00:00Z",
   "2022-12-31T23:59:59Z"
  ],
- "universe": 34,
+ "universe": 1,
  "raw_events": 0,
- "unique": 33,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 33,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    34
+    1
    ]
   ],
   "sample": {
@@ -22,9 +22,8 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'WTFC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6209856', 'primaryIds': ['0016MM-E', 'WTFC-US'], 'allIds': ['0016MM-E', 'WTFC-US'], 'reportId': '2725268', 'eventId': '1202401795', 'eventDate': '2022-10-19', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Wintrust Financial Corp.(WTFC-US), Q3 2022 Earnings Call, 19-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-19T16:46:11Z', 'uploadDateTime': '2022-10-20T06:55:28Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'D"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'Y-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6209856', 'primaryIds': ['0016MM-E', 'WTFC-US'], 'allIds': ['0016MM-E', 'WTFC-US'], 'reportId': '2725268', 'eventId': '1202401795', 'eventDate': '2022-10-19', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Wintrust Financial Corp.(WTFC-US), Q3 2022 Earnings Call, 19-October-2022 11:00 AM ET', 'storyDateTime': '2022-10-19T16:46:11Z', 'uploadDateTime': '2022-10-20T06:55:28Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:BANKS'], 'transcriptsUrl': 'https://api.fa",
   "empty_doc_rows": 1,
   "cusip": {
    "asked": 1,
@@ -35,7 +34,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 33,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 33
+ "scored": 0
 }
