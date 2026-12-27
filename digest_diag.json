@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 104,
+ "unique": 99,
  "transcripts_probe": "200",
- "fallback_events": 104,
+ "fallback_events": 99,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    16
+    17
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'CNP-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6078598', 'primaryIds': ['003DJY-E', 'CNP-US'], 'allIds': ['003DJY-E', 'CNP-US'], 'reportId': '2683384', 'eventId': '1202284448', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: CenterPoint Energy, Inc.(CNP-US), Q2 2022 Earnings Call, 2-August-2022 8:00 AM ET', 'storyDateTime': '2022-08-02T12:32:25Z', 'uploadDateTime': '2022-08-02T21:56:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DFS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6156932', 'primaryIds': ['061F6G-E', 'DFS-US'], 'allIds': ['061F6G-E', 'DFS-US'], 'reportId': '2706662', 'eventId': '1202360965', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Discover Financial Services(DFS-US), Barclays Global Financial Services Conference, 13-September-2022 10:30 AM ET', 'storyDateTime': '2022-09-13T16:26:07Z', 'uploadDateTime': '2022-09-14T04:20:29Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS'"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6078598', 'primaryIds': ['003DJY-E', 'CNP-US'], 'allIds': ['003DJY-E', 'CNP-US'], 'reportId': '2683384', 'eventId': '1202284448', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: CenterPoint Energy, Inc.(CNP-US), Q2 2022 Earnings Call, 2-August-2022 8:00 AM ET', 'storyDateTime': '2022-08-02T12:32:25Z', 'uploadDateTime': '2022-08-02T21:56:13Z', 'eventType': 'Earnings', 'categories': ['RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:UTIL'], 'transcriptsUrl': 'https://api.factset.c",
-  "empty_doc_rows": 17,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6156932', 'primaryIds': ['061F6G-E', 'DFS-US'], 'allIds': ['061F6G-E', 'DFS-US'], 'reportId': '2706662', 'eventId': '1202360965', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Discover Financial Services(DFS-US), Barclays Global Financial Services Conference, 13-September-2022 10:30 AM ET', 'storyDateTime': '2022-09-13T16:26:07Z', 'uploadDateTime': '2022-09-14T04:20:29Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://ap",
+  "empty_doc_rows": 20,
   "cusip": {
-   "asked": 20,
-   "found": 4
+   "asked": 24,
+   "found": 3
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 104,
+ "to_process": 99,
  "no_transcript": 0,
  "scored": 91
 }
