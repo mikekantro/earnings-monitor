@@ -1,19 +1,27 @@
 {
  "stage": "calendar",
  "window": [
-  "2022-10-01T00:00:00Z",
-  "2022-12-31T23:59:59Z"
+  "2022-07-01T00:00:00Z",
+  "2022-09-30T23:59:59Z"
  ],
- "universe": 1,
+ "universe": 120,
  "raw_events": 0,
- "unique": 0,
+ "unique": 117,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 117,
  "targeted": {
   "chunks": [
    [
     0,
-    1
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    18
    ]
   ],
   "sample": {
@@ -22,19 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'Y-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'AMED-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6068190', 'primaryIds': ['0015VP-E', 'AMED-US'], 'allIds': ['0015VP-E', 'AMED-US'], 'reportId': '2685569', 'eventId': '1202298142', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Amedisys, Inc.(AMED-US), Q2 2022 Earnings Call, 28-July-2022 11:00 AM ET', 'storyDateTime': '2022-07-28T16:26:11Z', 'uploadDateTime': '2022-07-29T04:45:49Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN"
   },
-  "empty_doc_rows": 1,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6068190', 'primaryIds': ['0015VP-E', 'AMED-US'], 'allIds': ['0015VP-E', 'AMED-US'], 'reportId': '2685569', 'eventId': '1202298142', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Amedisys, Inc.(AMED-US), Q2 2022 Earnings Call, 28-July-2022 11:00 AM ET', 'storyDateTime': '2022-07-28T16:26:11Z', 'uploadDateTime': '2022-07-29T04:45:49Z', 'eventType': 'Earnings', 'categories': ['DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com/v2/t",
+  "empty_doc_rows": 4,
   "cusip": {
-   "asked": 1,
-   "found": 0
+   "asked": 4,
+   "found": 1
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 0,
+ "to_process": 117,
  "no_transcript": 0,
- "scored": 0
+ "scored": 89
 }
