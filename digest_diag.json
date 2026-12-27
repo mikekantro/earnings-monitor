@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 99,
+ "unique": 96,
  "transcripts_probe": "200",
- "fallback_events": 99,
+ "fallback_events": 96,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    17
+    18
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'DFS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6156932', 'primaryIds': ['061F6G-E', 'DFS-US'], 'allIds': ['061F6G-E', 'DFS-US'], 'reportId': '2706662', 'eventId': '1202360965', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Discover Financial Services(DFS-US), Barclays Global Financial Services Conference, 13-September-2022 10:30 AM ET', 'storyDateTime': '2022-09-13T16:26:07Z', 'uploadDateTime': '2022-09-14T04:20:29Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS'"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'EOG-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6150421', 'primaryIds': ['002M9F-E', 'EOG-US'], 'allIds': ['002M9F-E', 'EOG-US'], 'reportId': '2711876', 'eventId': '1202374736', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EOG Resources, Inc.(EOG-US), Barclays CEO Energy-Power Conference, 8-September-2022 8:35 AM ET', 'storyDateTime': '2022-09-08T16:40:10Z', 'uploadDateTime': '2022-09-08T19:54:15Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', "
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6156932', 'primaryIds': ['061F6G-E', 'DFS-US'], 'allIds': ['061F6G-E', 'DFS-US'], 'reportId': '2706662', 'eventId': '1202360965', 'eventDate': '2022-09-13', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Discover Financial Services(DFS-US), Barclays Global Financial Services Conference, 13-September-2022 10:30 AM ET', 'storyDateTime': '2022-09-13T16:26:07Z', 'uploadDateTime': '2022-09-14T04:20:29Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:FNLSVC', 'IN:SECS', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://ap",
-  "empty_doc_rows": 20,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6150421', 'primaryIds': ['002M9F-E', 'EOG-US'], 'allIds': ['002M9F-E', 'EOG-US'], 'reportId': '2711876', 'eventId': '1202374736', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: EOG Resources, Inc.(EOG-US), Barclays CEO Energy-Power Conference, 8-September-2022 8:35 AM ET', 'storyDateTime': '2022-09-08T16:40:10Z', 'uploadDateTime': '2022-09-08T19:54:15Z', 'eventType': 'ConferencePresentation', 'categories': ['RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL'], 'transcriptsUrl': 'https://api.factset.com/v2/transcripts?repo",
+  "empty_doc_rows": 23,
   "cusip": {
-   "asked": 24,
-   "found": 3
+   "asked": 28,
+   "found": 4
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 99,
+ "to_process": 96,
  "no_transcript": 0,
- "scored": 91
+ "scored": 88
 }
