@@ -4,24 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 36,
  "raw_events": 0,
- "unique": 112,
+ "unique": 28,
  "transcripts_probe": "200",
- "fallback_events": 112,
+ "fallback_events": 28,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    19
+    36
    ]
   ],
   "sample": {
@@ -30,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GNL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6089221', 'primaryIds': ['00DHWL-E', 'GNL-US'], 'allIds': ['00DHWL-E', 'GNL-US'], 'reportId': '2686065', 'eventId': '1202298964', 'eventDate': '2022-08-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Global Net Lease, Inc.(GNL-US), Q2 2022 Earnings Call, 4-August-2022 1:00 PM ET', 'storyDateTime': '2022-08-04T19:00:14Z', 'uploadDateTime': '2022-08-05T04:34:30Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'S"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ILPT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6092952', 'primaryIds': ['0HNKR3-E', 'ILPT-US'], 'allIds': ['0HNKR3-E', 'ILPT-US'], 'reportId': '2683588', 'eventId': '1202284810', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Industrial Logistics Properties Trust(ILPT-US), Q2 2022 Earnings Call, 27-July-2022 10:00 AM ET', 'storyDateTime': '2022-07-27T15:18:11Z', 'uploadDateTime': '2022-08-05T21:51:08Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ER"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6089221', 'primaryIds': ['00DHWL-E', 'GNL-US'], 'allIds': ['00DHWL-E', 'GNL-US'], 'reportId': '2686065', 'eventId': '1202298964', 'eventDate': '2022-08-04', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Global Net Lease, Inc.(GNL-US), Q2 2022 Earnings Call, 4-August-2022 1:00 PM ET', 'storyDateTime': '2022-08-04T19:00:14Z', 'uploadDateTime': '2022-08-05T04:34:30Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:RLEST'], 'transcriptsUrl': 'https://api.factset.co",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6092952', 'primaryIds': ['0HNKR3-E', 'ILPT-US'], 'allIds': ['0HNKR3-E', 'ILPT-US'], 'reportId': '2683588', 'eventId': '1202284810', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Industrial Logistics Properties Trust(ILPT-US), Q2 2022 Earnings Call, 27-July-2022 10:00 AM ET', 'storyDateTime': '2022-07-27T15:18:11Z', 'uploadDateTime': '2022-08-05T21:51:08Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'http",
   "empty_doc_rows": 5,
   "cusip": {
-   "asked": 9,
-   "found": 1
+   "asked": 8,
+   "found": 0
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 112,
+ "to_process": 28,
  "no_transcript": 0,
- "scored": 89
+ "scored": 28
 }
