@@ -4,16 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 36,
+ "universe": 8,
  "raw_events": 0,
- "unique": 28,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 28,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    36
+    8
    ]
   ],
   "sample": {
@@ -22,9 +22,9 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'ILPT-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6092952', 'primaryIds': ['0HNKR3-E', 'ILPT-US'], 'allIds': ['0HNKR3-E', 'ILPT-US'], 'reportId': '2683588', 'eventId': '1202284810', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Industrial Logistics Properties Trust(ILPT-US), Q2 2022 Earnings Call, 27-July-2022 10:00 AM ET', 'storyDateTime': '2022-07-27T15:18:11Z', 'uploadDateTime': '2022-08-05T21:51:08Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ER"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'HTLD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6199700', 'primaryIds': ['000LLP-E', 'HTLD-US'], 'allIds': ['000LLP-E', 'HTLD-US'], 'reportId': '2705681', 'eventId': '1202358481', 'eventDate': '2022-08-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), Business Update Call, 22-August-2022 11:00 AM ET', 'storyDateTime': '2022-08-22T11:00:00Z', 'uploadDateTime': '2022-10-14T04:16:47Z', 'eventType': 'SpecialSituation', 'categories': ['CN:US', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA', 'LN:EN', 'DT:"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6092952', 'primaryIds': ['0HNKR3-E', 'ILPT-US'], 'allIds': ['0HNKR3-E', 'ILPT-US'], 'reportId': '2683588', 'eventId': '1202284810', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Industrial Logistics Properties Trust(ILPT-US), Q2 2022 Earnings Call, 27-July-2022 10:00 AM ET', 'storyDateTime': '2022-07-27T15:18:11Z', 'uploadDateTime': '2022-08-05T21:51:08Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'http",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6199700', 'primaryIds': ['000LLP-E', 'HTLD-US'], 'allIds': ['000LLP-E', 'HTLD-US'], 'reportId': '2705681', 'eventId': '1202358481', 'eventDate': '2022-08-22', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Heartland Express, Inc.(HTLD-US), Business Update Call, 22-August-2022 11:00 AM ET', 'storyDateTime': '2022-08-22T11:00:00Z', 'uploadDateTime': '2022-10-14T04:16:47Z', 'eventType': 'SpecialSituation', 'categories': ['CN:US', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:CA_MNA_GEN', 'SB:CORPS', 'SB:EVTS', 'SB:EV_ME', 'SB:MANDA', 'LN:EN', 'DT:CA_MNA_GEN', 'DT:CORPS', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'DT:M&A', 'DT:MAN",
   "empty_doc_rows": 5,
   "cusip": {
    "asked": 8,
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 28,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 28
+ "scored": 0
 }
