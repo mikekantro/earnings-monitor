@@ -1,16 +1,5 @@
 [
  {
-  "at": "2026-11-25T12:13",
-  "season": "2025q2",
-  "scored": 64,
-  "remaining": 146,
-  "retired": false,
-  "probe": "200",
-  "window": "2025-07-01",
-  "rc": 0,
-  "err": ""
- },
- {
   "at": "2026-11-25T18:41",
   "season": "2025q2",
   "scored": 0,
@@ -2197,6 +2186,17 @@
   "probe": "200",
   "window": "2022-07-01",
   "rc": null,
+  "err": ""
+ },
+ {
+  "at": "2026-12-30T19:39",
+  "season": "2022q2",
+  "scored": 26,
+  "remaining": 691,
+  "retired": false,
+  "probe": "200",
+  "window": "2022-07-01",
+  "rc": 0,
   "err": ""
  }
 ]

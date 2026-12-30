@@ -4,24 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 36,
  "raw_events": 0,
- "unique": 110,
+ "unique": 26,
  "transcripts_probe": "200",
- "fallback_events": 110,
+ "fallback_events": 26,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    16
+    36
    ]
   ],
   "sample": {
@@ -30,20 +22,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LEG-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6079554', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2564887', 'eventId': '1201936152', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q2 2022 Earnings Call, 2-August-2022 8:30 AM ET', 'storyDateTime': '2022-08-02T13:50:15Z', 'uploadDateTime': '2022-08-03T05:56:45Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', '"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LKFN-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6079554', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2564887', 'eventId': '1201936152', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q2 2022 Earnings Call, 2-August-2022 8:30 AM ET', 'storyDateTime': '2022-08-02T13:50:15Z', 'uploadDateTime': '2022-08-03T05:56:45Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.co",
   "empty_doc_rows": 7,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6161311', 'primaryIds': ['002G82-E', 'JNPR-US'], 'allIds': ['002G82-E', 'JNPR-US'], 'reportId': '2707701', 'eventId': '1202363706', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Juniper Networks, Inc.(JNPR-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 1:45 PM ET', 'storyDateTime': '2022-09-15T09:06:07Z', 'uploadDateTime': '2022-09-16T03:35:40Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:TELCOM', 'CN:US'], 'transcriptsUrl': 'https://api.factset.c",
   "cusip": {
    "asked": 10,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 110,
+ "to_process": 26,
  "no_transcript": 0,
- "scored": 89
+ "scored": 26
 }
