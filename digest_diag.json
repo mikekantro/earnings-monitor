@@ -4,16 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 36,
+ "universe": 10,
  "raw_events": 0,
- "unique": 26,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 26,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    36
+    10
    ]
   ],
   "sample": {
@@ -22,10 +22,10 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LKFN-US', 'documents': []}"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'JOE-US', 'documents': []}"
   },
   "empty_doc_rows": 7,
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6161311', 'primaryIds': ['002G82-E', 'JNPR-US'], 'allIds': ['002G82-E', 'JNPR-US'], 'reportId': '2707701', 'eventId': '1202363706', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Juniper Networks, Inc.(JNPR-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 1:45 PM ET', 'storyDateTime': '2022-09-15T09:06:07Z', 'uploadDateTime': '2022-09-16T03:35:40Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:TELCOM', 'CN:US'], 'transcriptsUrl': 'https://api.factset.c",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6159118', 'primaryIds': ['05XCS7-E', 'INVA-US'], 'allIds': ['05XCS7-E', 'INVA-US'], 'reportId': '2716166', 'eventId': '1202382132', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Innoviva, Inc.(INVA-US), Morgan Stanley Global Healthcare Conference, 14-September-2022 11:10 AM ET', 'storyDateTime': '2022-09-15T02:06:07Z', 'uploadDateTime': '2022-09-15T03:35:03Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:HLTH', 'IN:PHARM', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN'], 'transcriptsUrl': 'https://api.factset.com",
   "cusip": {
    "asked": 10,
    "found": 0
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 26,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 26
+ "scored": 0
 }
