@@ -1,20 +1,49 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-18T00:00:00Z",
-  "2026-12-30T23:59:59Z"
+  "2022-07-01T00:00:00Z",
+  "2022-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 120,
  "raw_events": 0,
- "unique": 6,
+ "unique": 110,
  "transcripts_probe": "200",
- "fallback_events": 6,
- "targeted": {},
+ "fallback_events": 110,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    16
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'LEG-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6079554', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2564887', 'eventId': '1201936152', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q2 2022 Earnings Call, 2-August-2022 8:30 AM ET', 'storyDateTime': '2022-08-02T13:50:15Z', 'uploadDateTime': '2022-08-03T05:56:45Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', '"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6079554', 'primaryIds': ['000P2H-E', 'LEG-US'], 'allIds': ['000P2H-E', 'LEG-US'], 'reportId': '2564887', 'eventId': '1201936152', 'eventDate': '2022-08-02', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Leggett & Platt, Inc.(LEG-US), Q2 2022 Earnings Call, 2-August-2022 8:30 AM ET', 'storyDateTime': '2022-08-02T13:50:15Z', 'uploadDateTime': '2022-08-03T05:56:45Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:CONPRD', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.co",
+  "empty_doc_rows": 7,
+  "cusip": {
+   "asked": 10,
+   "found": 0
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x2"
  ],
- "already_scored": 6,
- "to_process": 0,
+ "already_scored": 0,
+ "to_process": 110,
  "no_transcript": 0,
- "scored": 0
+ "scored": 89
 }
