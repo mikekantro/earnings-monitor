@@ -4,16 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 10,
+ "universe": 1,
  "raw_events": 0,
- "unique": 9,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 9,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    10
+    1
    ]
   ],
   "sample": {
@@ -22,9 +22,8 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MAC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6068078', 'primaryIds': ['000PC2-E', 'MAC-US'], 'allIds': ['000PC2-E', 'MAC-US'], 'reportId': '2684191', 'eventId': '1202286057', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Macerich Co.(MAC-US), Q2 2022 Earnings Call, 28-July-2022 1:00 PM ET', 'storyDateTime': '2022-07-28T16:42:12Z', 'uploadDateTime': '2022-07-29T04:26:48Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', '"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MANT-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6068078', 'primaryIds': ['000PC2-E', 'MAC-US'], 'allIds': ['000PC2-E', 'MAC-US'], 'reportId': '2684191', 'eventId': '1202286057', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Macerich Co.(MAC-US), Q2 2022 Earnings Call, 28-July-2022 1:00 PM ET', 'storyDateTime': '2022-07-28T16:42:12Z', 'uploadDateTime': '2022-07-29T04:26:48Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/transc",
   "empty_doc_rows": 1,
   "cusip": {
    "asked": 1,
@@ -35,7 +34,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 9,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 9
+ "scored": 0
 }
