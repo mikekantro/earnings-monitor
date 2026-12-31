@@ -4,24 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 120,
+ "universe": 35,
  "raw_events": 0,
- "unique": 107,
+ "unique": 22,
  "transcripts_probe": "200",
- "fallback_events": 107,
+ "fallback_events": 22,
  "targeted": {
   "chunks": [
    [
     0,
-    50
-   ],
-   [
-    50,
-    50
-   ],
-   [
-    100,
-    16
+    35
    ]
   ],
   "sample": {
@@ -30,9 +22,9 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MMSI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6063114', 'primaryIds': ['0014NP-E', 'MMSI-US'], 'allIds': ['0014NP-E', 'MMSI-US'], 'reportId': '2689208', 'eventId': '1202304624', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Merit Medical Systems, Inc.(MMSI-US), Q2 2022 Earnings Call, 27-July-2022 5:00 PM ET', 'storyDateTime': '2022-07-28T02:00:09Z', 'uploadDateTime': '2022-07-28T03:55:55Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MASI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6101953', 'primaryIds': ['001DY1-E', 'MASI-US'], 'allIds': ['001DY1-E', 'MASI-US'], 'reportId': '2694409', 'eventId': '1202314312', 'eventDate': '2022-08-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Masimo Corp.(MASI-US), Q2 2022 Earnings Call, 9-August-2022 4:30 PM ET', 'storyDateTime': '2022-08-09T19:40:15Z', 'uploadDateTime': '2022-08-10T02:15:27Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_M"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6063114', 'primaryIds': ['0014NP-E', 'MMSI-US'], 'allIds': ['0014NP-E', 'MMSI-US'], 'reportId': '2689208', 'eventId': '1202304624', 'eventDate': '2022-07-27', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Merit Medical Systems, Inc.(MMSI-US), Q2 2022 Earnings Call, 27-July-2022 5:00 PM ET', 'storyDateTime': '2022-07-28T02:00:09Z', 'uploadDateTime': '2022-07-28T03:55:55Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'IN:HLTH', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.fact",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6101953', 'primaryIds': ['001DY1-E', 'MASI-US'], 'allIds': ['001DY1-E', 'MASI-US'], 'reportId': '2694409', 'eventId': '1202314312', 'eventDate': '2022-08-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Masimo Corp.(MASI-US), Q2 2022 Earnings Call, 9-August-2022 4:30 PM ET', 'storyDateTime': '2022-08-09T19:40:15Z', 'uploadDateTime': '2022-08-10T02:15:27Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH'], 'transcriptsUrl': 'https://api.factset.com/v2/tra",
   "empty_doc_rows": 8,
   "cusip": {
    "asked": 13,
@@ -40,10 +32,10 @@
   }
  },
  "errors": [
-  "calendar 403 x2"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 107,
+ "to_process": 22,
  "no_transcript": 0,
- "scored": 89
+ "scored": 22
 }
