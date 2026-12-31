@@ -12497,6 +12497,22 @@
       "ticker": "LZB",
       "name": "La-Z-Boy, Inc.",
       "date": "2026-12-30"
+    },
+    {
+      "new_orders": 38,
+      "output": 55,
+      "employment": 42,
+      "prices": 52,
+      "supply_chains": 40,
+      "demand_breadth": 55,
+      "composite": 46,
+      "sector": "Industrials",
+      "confidence": 3,
+      "key_signal": "Volume demand is normalizing post-pandemic with DIY paint volumes expected to decline low-double digits in H2 2022, confirming the unwinding of the pandemic home improvement surge and signaling a late-cycle demand exhaustion dynamic.",
+      "composite_model": 46,
+      "ticker": "MAS",
+      "name": "Masco Corp.",
+      "date": "2026-12-31"
     }
   ]
 }
