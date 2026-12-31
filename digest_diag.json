@@ -1,19 +1,23 @@
 {
  "stage": "calendar",
  "window": [
-  "2022-07-01T00:00:00Z",
-  "2022-09-30T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2026-12-31T23:59:59Z"
  ],
- "universe": 13,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 0,
+ "unique": 35,
  "transcripts_probe": "200",
- "fallback_events": 0,
+ "fallback_events": 35,
  "targeted": {
   "chunks": [
    [
     0,
-    13
+    50
+   ],
+   [
+    50,
+    39
    ]
   ],
   "sample": {
@@ -22,19 +26,19 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MKC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6150828', 'primaryIds': ['000PLG-E', 'MKC-US'], 'allIds': ['000PLG-E', 'MKC-US'], 'reportId': '2706427', 'eventId': '1202360471', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: McCormick & Co., Inc.(MKC-US), Barclays Global Consumer Staples Conference, 8-September-2022 11:12 AM ET', 'storyDateTime': '2022-09-08T19:08:07Z', 'uploadDateTime': '2022-09-09T06:00:16Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS',"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'GME-US', 'documents': []}"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6150828', 'primaryIds': ['000PLG-E', 'MKC-US'], 'allIds': ['000PLG-E', 'MKC-US'], 'reportId': '2706427', 'eventId': '1202360471', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: McCormick & Co., Inc.(MKC-US), Barclays Global Consumer Staples Conference, 8-September-2022 11:12 AM ET', 'storyDateTime': '2022-09-08T19:08:07Z', 'uploadDateTime': '2022-09-09T06:00:16Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/tran",
-  "empty_doc_rows": 8,
+  "empty_doc_rows": 65,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8893464', 'primaryIds': ['06MRPG-E', 'LXP-US'], 'allIds': ['06MRPG-E', 'LXP-US'], 'reportId': '3567121', 'eventId': '1204529927', 'eventDate': '2026-10-26', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: LXP Industrial Trust(LXP-US), Extraordinary Shareholders Meeting, 26-October-2026 9:00 AM ET', 'storyDateTime': '2026-10-29T09:20:23Z', 'uploadDateTime': '2026-10-29T09:19:27Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['CN:US', 'IN:RLEST', 'RN:AM', 'RN:NA', 'SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'LN:EN', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https:/",
   "cusip": {
-   "asked": 13,
+   "asked": 87,
    "found": 0
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
+ "already_scored": 35,
  "to_process": 0,
  "no_transcript": 0,
  "scored": 0
