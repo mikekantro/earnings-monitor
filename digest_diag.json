@@ -4,16 +4,16 @@
   "2022-07-01T00:00:00Z",
   "2022-09-30T23:59:59Z"
  ],
- "universe": 35,
+ "universe": 13,
  "raw_events": 0,
- "unique": 22,
+ "unique": 0,
  "transcripts_probe": "200",
- "fallback_events": 22,
+ "fallback_events": 0,
  "targeted": {
   "chunks": [
    [
     0,
-    35
+    13
    ]
   ],
   "sample": {
@@ -22,9 +22,9 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MASI-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6101953', 'primaryIds': ['001DY1-E', 'MASI-US'], 'allIds': ['001DY1-E', 'MASI-US'], 'reportId': '2694409', 'eventId': '1202314312', 'eventDate': '2022-08-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Masimo Corp.(MASI-US), Q2 2022 Earnings Call, 9-August-2022 4:30 PM ET', 'storyDateTime': '2022-08-09T19:40:15Z', 'uploadDateTime': '2022-08-10T02:15:27Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_M"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'MKC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6150828', 'primaryIds': ['000PLG-E', 'MKC-US'], 'allIds': ['000PLG-E', 'MKC-US'], 'reportId': '2706427', 'eventId': '1202360471', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: McCormick & Co., Inc.(MKC-US), Barclays Global Consumer Staples Conference, 8-September-2022 11:12 AM ET', 'storyDateTime': '2022-09-08T19:08:07Z', 'uploadDateTime': '2022-09-09T06:00:16Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS',"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6101953', 'primaryIds': ['001DY1-E', 'MASI-US'], 'allIds': ['001DY1-E', 'MASI-US'], 'reportId': '2694409', 'eventId': '1202314312', 'eventDate': '2022-08-09', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Masimo Corp.(MASI-US), Q2 2022 Earnings Call, 9-August-2022 4:30 PM ET', 'storyDateTime': '2022-08-09T19:40:15Z', 'uploadDateTime': '2022-08-10T02:15:27Z', 'eventType': 'Earnings', 'categories': ['CN:US', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH'], 'transcriptsUrl': 'https://api.factset.com/v2/tra",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6150828', 'primaryIds': ['000PLG-E', 'MKC-US'], 'allIds': ['000PLG-E', 'MKC-US'], 'reportId': '2706427', 'eventId': '1202360471', 'eventDate': '2022-09-08', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: McCormick & Co., Inc.(MKC-US), Barclays Global Consumer Staples Conference, 8-September-2022 11:12 AM ET', 'storyDateTime': '2022-09-08T19:08:07Z', 'uploadDateTime': '2022-09-09T06:00:16Z', 'eventType': 'ConferencePresentation', 'categories': ['CN:US', 'IN:FDTOB', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME', 'LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR'], 'transcriptsUrl': 'https://api.factset.com/v2/tran",
   "empty_doc_rows": 8,
   "cusip": {
    "asked": 13,
@@ -35,7 +35,7 @@
   "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 22,
+ "to_process": 0,
  "no_transcript": 0,
- "scored": 22
+ "scored": 0
 }
