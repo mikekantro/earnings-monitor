@@ -14465,6 +14465,54 @@
       "ticker": "NVRI.XX2",
       "name": "Harsco Corp.",
       "date": "2027-01-01"
+    },
+    {
+      "new_orders": 58,
+      "output": 65,
+      "employment": 50,
+      "prices": 62,
+      "supply_chains": 45,
+      "demand_breadth": 48,
+      "composite": 57,
+      "sector": "Communication Services",
+      "confidence": 2,
+      "key_signal": "US housing demand destruction is acute with Realtor.com lead volumes collapsing 39% YoY, providing a stark real-time leading indicator of rate-sensitive consumer retrenchment, even as Dow Jones professional information and compliance businesses show resilient enterprise demand growth.",
+      "composite_model": 58,
+      "ticker": "NWSA",
+      "name": "News Corp.",
+      "date": "2027-01-01"
+    },
+    {
+      "new_orders": 58,
+      "output": 52,
+      "employment": 52,
+      "prices": 54,
+      "supply_chains": 55,
+      "demand_breadth": 60,
+      "composite": 55,
+      "sector": "Utilities",
+      "confidence": 2,
+      "key_signal": "Rate case settlement securing $62.7M revenue requirement increase effective November 2022 provides a constructive regulatory cost recovery path, underpinning stable earnings in an inflationary environment.",
+      "composite_model": 55,
+      "ticker": "NWN",
+      "name": "Northwest Natural Holding Co.",
+      "date": "2027-01-01"
+    },
+    {
+      "new_orders": 52,
+      "output": 62,
+      "employment": 50,
+      "prices": 60,
+      "supply_chains": 48,
+      "demand_breadth": 45,
+      "composite": 55,
+      "sector": "Communication Services",
+      "confidence": 2,
+      "key_signal": "US housing demand destruction is severe \u2014 Realtor.com lead volumes collapsed 39% YoY \u2014 signaling rapid, rate-driven residential real estate contraction as a macro bellwether.",
+      "composite_model": 55,
+      "ticker": "NWS",
+      "name": "News Corp.",
+      "date": "2027-01-01"
     }
   ]
 }

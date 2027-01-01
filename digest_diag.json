@@ -1,20 +1,40 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-12-20T00:00:00Z",
-  "2027-01-01T23:59:59Z"
+  "2022-07-01T00:00:00Z",
+  "2022-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 3,
  "raw_events": 0,
- "unique": 2,
+ "unique": 3,
  "transcripts_probe": "200",
- "fallback_events": 2,
- "targeted": {},
+ "fallback_events": 3,
+ "targeted": {
+  "chunks": [
+   [
+    0,
+    5
+   ]
+  ],
+  "sample": {
+   "keys": [
+    "documents",
+    "requestId",
+    "transcriptResponseType"
+   ],
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NWS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6161434', 'primaryIds': ['00F8BV-E', 'NWSA-US'], 'allIds': ['00F8BV-E', 'NWSA-US'], 'reportId': '2715712', 'eventId': '1202381065', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 12:15 PM ET', 'storyDateTime': '2022-09-15T13:26:07Z', 'uploadDateTime': '2022-09-16T03:59:11Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', '"
+  },
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6161434', 'primaryIds': ['00F8BV-E', 'NWSA-US'], 'allIds': ['00F8BV-E', 'NWSA-US'], 'reportId': '2715712', 'eventId': '1202381065', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 12:15 PM ET', 'storyDateTime': '2022-09-15T13:26:07Z', 'uploadDateTime': '2022-09-16T03:59:11Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:MEDADV', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/trans",
+  "cusip": {
+   "asked": 1,
+   "found": 1
+  }
+ },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x1"
  ],
  "already_scored": 0,
- "to_process": 2,
+ "to_process": 3,
  "no_transcript": 0,
- "scored": 2
+ "scored": 3
 }
