@@ -6821,7 +6821,16 @@
    "quote": "teams across Chrome, Ads, and Search have used Argon to write and optimize code much faster, shipping 35% more code with 30% fewer errors",
    "metric": "35% more code shipped, 30% fewer errors; 18% incremental advertiser value; 1.5B campaign assets generated",
    "event_date": "2026-12-16"
+  },
+  {
+   "ticker": "PAYX",
+   "company": "Paychex, Inc.",
+   "category": "product",
+   "headline": "Paychex embeds WISE AI engine in HR/payroll products; 150K+ payrolls processed autonomously, 750K+ error remediations completed",
+   "quote": "Our WISE agentic payroll has processed more than 150,000 payrolls this fiscal year with no human intervention. As a result, we handled 6% fewer human-assisted service interactions per year",
+   "metric": "150,000+ payrolls processed with no human intervention; 6% fewer human-assisted service interactions; 750,000+ remediations completed",
+   "event_date": "2027-01-01"
   }
  ],
- "updated": "2027-01-01T10:04:11"
+ "updated": "2027-01-01T13:32:01"
 }
