@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 116,
+ "unique": 108,
  "transcripts_probe": "200",
- "fallback_events": 116,
+ "fallback_events": 108,
  "targeted": {
   "chunks": [
    [
@@ -21,7 +21,7 @@
    ],
    [
     100,
-    18
+    19
    ]
   ],
   "sample": {
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PAHC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6163036', 'primaryIds': ['00277C-E', 'PAHC-US'], 'allIds': ['00277C-E', 'PAHC-US'], 'reportId': '2703223', 'eventId': '1202349688', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Phibro Animal Health Corp.(PAHC-US), Morgan Stanley Global Healthcare Conference, 14-September-2022 9:10 AM ET', 'storyDateTime': '2022-09-16T08:34:08Z', 'uploadDateTime': '2022-09-17T03:38:24Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF',"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PXD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6157158', 'primaryIds': ['001P2P-E', 'PXD-US'], 'allIds': ['001P2P-E', 'PXD-US'], 'reportId': '2714676', 'eventId': '1202379062', 'eventDate': '2022-09-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Pioneer Natural Resources Co.(PXD-US), Barclays CEO Energy-Power Conference, 7-September-2022 10:55 AM ET', 'storyDateTime': '2022-09-09T10:42:08Z', 'uploadDateTime': '2022-09-14T06:50:12Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'R"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6163036', 'primaryIds': ['00277C-E', 'PAHC-US'], 'allIds': ['00277C-E', 'PAHC-US'], 'reportId': '2703223', 'eventId': '1202349688', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Phibro Animal Health Corp.(PAHC-US), Morgan Stanley Global Healthcare Conference, 14-September-2022 9:10 AM ET', 'storyDateTime': '2022-09-16T08:34:08Z', 'uploadDateTime': '2022-09-17T03:38:24Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.",
-  "empty_doc_rows": 3,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6157158', 'primaryIds': ['001P2P-E', 'PXD-US'], 'allIds': ['001P2P-E', 'PXD-US'], 'reportId': '2714676', 'eventId': '1202379062', 'eventDate': '2022-09-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Pioneer Natural Resources Co.(PXD-US), Barclays CEO Energy-Power Conference, 7-September-2022 10:55 AM ET', 'storyDateTime': '2022-09-09T10:42:08Z', 'uploadDateTime': '2022-09-14T06:50:12Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/trans",
+  "empty_doc_rows": 7,
   "cusip": {
-   "asked": 4,
-   "found": 0
+   "asked": 13,
+   "found": 1
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 116,
+ "to_process": 108,
  "no_transcript": 0,
- "scored": 90
+ "scored": 91
 }
