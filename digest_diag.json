@@ -1,14 +1,14 @@
 {
  "stage": "calendar",
  "window": [
-  "2026-09-15T00:00:00Z",
-  "2027-01-01T23:59:59Z"
+  "2022-07-01T00:00:00Z",
+  "2022-09-30T23:59:59Z"
  ],
- "universe": 1506,
+ "universe": 120,
  "raw_events": 0,
- "unique": 1415,
+ "unique": 116,
  "transcripts_probe": "200",
- "fallback_events": 1415,
+ "fallback_events": 116,
  "targeted": {
   "chunks": [
    [
@@ -21,115 +21,7 @@
    ],
    [
     100,
-    50
-   ],
-   [
-    150,
-    50
-   ],
-   [
-    200,
-    50
-   ],
-   [
-    250,
-    50
-   ],
-   [
-    300,
-    50
-   ],
-   [
-    350,
-    50
-   ],
-   [
-    400,
-    50
-   ],
-   [
-    450,
-    50
-   ],
-   [
-    500,
-    50
-   ],
-   [
-    550,
-    50
-   ],
-   [
-    600,
-    50
-   ],
-   [
-    650,
-    50
-   ],
-   [
-    700,
-    50
-   ],
-   [
-    750,
-    50
-   ],
-   [
-    800,
-    50
-   ],
-   [
-    850,
-    50
-   ],
-   [
-    900,
-    50
-   ],
-   [
-    950,
-    50
-   ],
-   [
-    1000,
-    50
-   ],
-   [
-    1050,
-    50
-   ],
-   [
-    1100,
-    50
-   ],
-   [
-    1150,
-    50
-   ],
-   [
-    1200,
-    50
-   ],
-   [
-    1250,
-    50
-   ],
-   [
-    1300,
-    50
-   ],
-   [
-    1350,
-    50
-   ],
-   [
-    1400,
-    50
-   ],
-   [
-    1450,
-    24
+    18
    ]
   ],
   "sample": {
@@ -138,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SEZL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8978303', 'primaryIds': ['0G3PVL-E', 'SEZL-US'], 'allIds': ['0G3PVL-E', 'SEZL-US'], 'reportId': '3583143', 'eventId': '1204571220', 'eventDate': '2026-11-19', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Sezzle, Inc.(SEZL-US), Annual General Meeting, 19-November-2026 2:00 PM ET', 'storyDateTime': '2026-11-19T14:28:19Z', 'uploadDateTime': '2026-12-14T08:03:27Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'D"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PAHC-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6163036', 'primaryIds': ['00277C-E', 'PAHC-US'], 'allIds': ['00277C-E', 'PAHC-US'], 'reportId': '2703223', 'eventId': '1202349688', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Phibro Animal Health Corp.(PAHC-US), Morgan Stanley Global Healthcare Conference, 14-September-2022 9:10 AM ET', 'storyDateTime': '2022-09-16T08:34:08Z', 'uploadDateTime': '2022-09-17T03:38:24Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF',"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8978303', 'primaryIds': ['0G3PVL-E', 'SEZL-US'], 'allIds': ['0G3PVL-E', 'SEZL-US'], 'reportId': '3583143', 'eventId': '1204571220', 'eventDate': '2026-11-19', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Sezzle, Inc.(SEZL-US), Annual General Meeting, 19-November-2026 2:00 PM ET', 'storyDateTime': '2026-11-19T14:28:19Z', 'uploadDateTime': '2026-12-14T08:03:27Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api",
-  "empty_doc_rows": 66,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6163036', 'primaryIds': ['00277C-E', 'PAHC-US'], 'allIds': ['00277C-E', 'PAHC-US'], 'reportId': '2703223', 'eventId': '1202349688', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Phibro Animal Health Corp.(PAHC-US), Morgan Stanley Global Healthcare Conference, 14-September-2022 9:10 AM ET', 'storyDateTime': '2022-09-16T08:34:08Z', 'uploadDateTime': '2022-09-17T03:38:24Z', 'eventType': 'ConferencePresentation', 'categories': ['SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:HLTH', 'IN:PHARM', 'CN:US', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api.",
+  "empty_doc_rows": 3,
   "cusip": {
-   "asked": 95,
-   "found": 6
+   "asked": 4,
+   "found": 0
   }
  },
  "errors": [
-  "calendar 403 x16"
+  "calendar 403 x2"
  ],
- "already_scored": 2,
- "to_process": 1413,
+ "already_scored": 0,
+ "to_process": 116,
  "no_transcript": 0,
- "scored": 92
+ "scored": 90
 }
