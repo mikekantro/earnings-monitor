@@ -6,9 +6,9 @@
  ],
  "universe": 120,
  "raw_events": 0,
- "unique": 108,
+ "unique": 104,
  "transcripts_probe": "200",
- "fallback_events": 108,
+ "fallback_events": 104,
  "targeted": {
   "chunks": [
    [
@@ -30,20 +30,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'PXD-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6157158', 'primaryIds': ['001P2P-E', 'PXD-US'], 'allIds': ['001P2P-E', 'PXD-US'], 'reportId': '2714676', 'eventId': '1202379062', 'eventDate': '2022-09-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Pioneer Natural Resources Co.(PXD-US), Barclays CEO Energy-Power Conference, 7-September-2022 10:55 AM ET', 'storyDateTime': '2022-09-09T10:42:08Z', 'uploadDateTime': '2022-09-14T06:50:12Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'R"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SKYW-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6067985', 'primaryIds': ['000WJH-E', 'SKYW-US'], 'allIds': ['000WJH-E', 'SKYW-US'], 'reportId': '2686510', 'eventId': '1202299693', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sky West, Inc.(SKYW-US), Q2 2022 Earnings Call, 28-July-2022 4:30 PM ET', 'storyDateTime': '2022-07-28T23:40:11Z', 'uploadDateTime': '2022-07-29T04:09:21Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA'"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6157158', 'primaryIds': ['001P2P-E', 'PXD-US'], 'allIds': ['001P2P-E', 'PXD-US'], 'reportId': '2714676', 'eventId': '1202379062', 'eventDate': '2022-09-07', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Pioneer Natural Resources Co.(PXD-US), Barclays CEO Energy-Power Conference, 7-September-2022 10:55 AM ET', 'storyDateTime': '2022-09-09T10:42:08Z', 'uploadDateTime': '2022-09-14T06:50:12Z', 'eventType': 'ConferencePresentation', 'categories': ['LN:EN', 'DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:OIL', 'RN:AM', 'RN:NA', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.factset.com/v2/trans",
-  "empty_doc_rows": 7,
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6067985', 'primaryIds': ['000WJH-E', 'SKYW-US'], 'allIds': ['000WJH-E', 'SKYW-US'], 'reportId': '2686510', 'eventId': '1202299693', 'eventDate': '2022-07-28', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: Sky West, Inc.(SKYW-US), Q2 2022 Earnings Call, 28-July-2022 4:30 PM ET', 'storyDateTime': '2022-07-28T23:40:11Z', 'uploadDateTime': '2022-07-29T04:09:21Z', 'eventType': 'Earnings', 'categories': ['LN:EN', 'DT:EARN', 'DT:ERNS', 'DT:ER_GEN', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'CN:US', 'IN:AIRLNS', 'IN:TRNSPT', 'RN:AM', 'RN:NA', 'SB:ERNS', 'SB:ER_GEN', 'SB:EVTS', 'SB:EV_ME'], 'transcriptsUrl': 'https://api.fa",
+  "empty_doc_rows": 10,
   "cusip": {
-   "asked": 13,
-   "found": 1
+   "asked": 18,
+   "found": 2
   }
  },
  "errors": [
   "calendar 403 x2"
  ],
  "already_scored": 0,
- "to_process": 108,
+ "to_process": 104,
  "no_transcript": 0,
- "scored": 91
+ "scored": 89
 }
