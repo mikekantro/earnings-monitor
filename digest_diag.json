@@ -1,19 +1,135 @@
 {
  "stage": "calendar",
  "window": [
-  "2022-07-01T00:00:00Z",
-  "2022-09-30T23:59:59Z"
+  "2026-09-15T00:00:00Z",
+  "2027-01-01T23:59:59Z"
  ],
- "universe": 3,
+ "universe": 1506,
  "raw_events": 0,
- "unique": 3,
+ "unique": 1415,
  "transcripts_probe": "200",
- "fallback_events": 3,
+ "fallback_events": 1415,
  "targeted": {
   "chunks": [
    [
     0,
-    5
+    50
+   ],
+   [
+    50,
+    50
+   ],
+   [
+    100,
+    50
+   ],
+   [
+    150,
+    50
+   ],
+   [
+    200,
+    50
+   ],
+   [
+    250,
+    50
+   ],
+   [
+    300,
+    50
+   ],
+   [
+    350,
+    50
+   ],
+   [
+    400,
+    50
+   ],
+   [
+    450,
+    50
+   ],
+   [
+    500,
+    50
+   ],
+   [
+    550,
+    50
+   ],
+   [
+    600,
+    50
+   ],
+   [
+    650,
+    50
+   ],
+   [
+    700,
+    50
+   ],
+   [
+    750,
+    50
+   ],
+   [
+    800,
+    50
+   ],
+   [
+    850,
+    50
+   ],
+   [
+    900,
+    50
+   ],
+   [
+    950,
+    50
+   ],
+   [
+    1000,
+    50
+   ],
+   [
+    1050,
+    50
+   ],
+   [
+    1100,
+    50
+   ],
+   [
+    1150,
+    50
+   ],
+   [
+    1200,
+    50
+   ],
+   [
+    1250,
+    50
+   ],
+   [
+    1300,
+    50
+   ],
+   [
+    1350,
+    50
+   ],
+   [
+    1400,
+    50
+   ],
+   [
+    1450,
+    24
    ]
   ],
   "sample": {
@@ -22,19 +138,20 @@
     "requestId",
     "transcriptResponseType"
    ],
-   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'NWS-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '6161434', 'primaryIds': ['00F8BV-E', 'NWSA-US'], 'allIds': ['00F8BV-E', 'NWSA-US'], 'reportId': '2715712', 'eventId': '1202381065', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 12:15 PM ET', 'storyDateTime': '2022-09-15T13:26:07Z', 'uploadDateTime': '2022-09-16T03:59:11Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', '"
+   "raw": "{'transcriptResponseType': 'transcriptById', 'requestId': 'SEZL-US', 'documents': [{'transcriptResponseType': 'documentResult', 'versionId': '8978303', 'primaryIds': ['0G3PVL-E', 'SEZL-US'], 'allIds': ['0G3PVL-E', 'SEZL-US'], 'reportId': '3583143', 'eventId': '1204571220', 'eventDate': '2026-11-19', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Sezzle, Inc.(SEZL-US), Annual General Meeting, 19-November-2026 2:00 PM ET', 'storyDateTime': '2026-11-19T14:28:19Z', 'uploadDateTime': '2026-12-14T08:03:27Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'D"
   },
-  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '6161434', 'primaryIds': ['00F8BV-E', 'NWSA-US'], 'allIds': ['00F8BV-E', 'NWSA-US'], 'reportId': '2715712', 'eventId': '1202381065', 'eventDate': '2022-09-14', 'transcriptType': 'Corrected', 'headline': 'CORRECTED TRANSCRIPT: News Corp.(NWSA-US), Goldman Sachs Communacopia Technology Conference, 14-September-2022 12:15 PM ET', 'storyDateTime': '2022-09-15T13:26:07Z', 'uploadDateTime': '2022-09-16T03:59:11Z', 'eventType': 'ConferencePresentation', 'categories': ['DT:CONF', 'DT:EVTS', 'DT:EV_ME', 'DT:FILNS_TS_TR', 'LN:EN', 'SB:EVTS', 'SB:EV_ME', 'RN:AM', 'RN:NA', 'IN:MEDADV', 'CN:US'], 'transcriptsUrl': 'https://api.factset.com/v2/trans",
+  "sample_doc": "{'transcriptResponseType': 'documentResult', 'versionId': '8978303', 'primaryIds': ['0G3PVL-E', 'SEZL-US'], 'allIds': ['0G3PVL-E', 'SEZL-US'], 'reportId': '3583143', 'eventId': '1204571220', 'eventDate': '2026-11-19', 'transcriptType': 'Raw', 'headline': 'RAW TRANSCRIPT: Sezzle, Inc.(SEZL-US), Annual General Meeting, 19-November-2026 2:00 PM ET', 'storyDateTime': '2026-11-19T14:28:19Z', 'uploadDateTime': '2026-12-14T08:03:27Z', 'eventType': 'AnalystsShareholdersMeeting', 'categories': ['SB:AN_GEN', 'SB:EVTS', 'SB:EV_PROX', 'RN:AM', 'RN:NA', 'IN:FNLSVC', 'IN:SECS', 'CN:US', 'DT:AN_GEN', 'DT:CORP', 'DT:EVTS', 'DT:EV_GEN', 'DT:EV_PROX', 'DT:FILNS_TS_TR', 'LN:EN'], 'transcriptsUrl': 'https://api",
+  "empty_doc_rows": 66,
   "cusip": {
-   "asked": 1,
-   "found": 1
+   "asked": 95,
+   "found": 6
   }
  },
  "errors": [
-  "calendar 403 x1"
+  "calendar 403 x16"
  ],
- "already_scored": 0,
- "to_process": 3,
+ "already_scored": 2,
+ "to_process": 1413,
  "no_transcript": 0,
- "scored": 3
+ "scored": 92
 }
